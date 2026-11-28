@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-11-28T13:39:27+00:00",
+  "generated_at": "2026-11-28T21:23:03+00:00",
   "by_date": {
     "2026-12-03": [
       {
@@ -1932,6 +1932,14 @@ window.theBriefEarnings = {
       },
       {
         "ticker": "PRKA",
+        "date": "2026-12-10",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PTIV",
         "date": "2026-12-10",
         "hour": "",
         "eps_estimate": null,

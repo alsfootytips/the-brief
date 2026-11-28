@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-11-28T13:39:27.643306+00:00",
+  "generated_at": "2026-11-28T21:23:03.541352+00:00",
   "gainers": [
     {
       "ticker": "TPL",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI Chip Stocks Roar Back -- Sandisk and Micron Lead the Rally\""
+      "move_reason": "News: \"Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound\""
     },
     {
       "ticker": "AMD",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dan Ives Calls Nvidia\u2019s China and Asia Exposure a \u201cContainable 15% to 20%\u201d of Revenue. Hua...\""
+      "move_reason": "News: \"Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here\u2019s the Oracle Number That Matters\""
     },
     {
       "ticker": "META",
@@ -94,7 +94,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"SpaceX Is \u201ca CoreWeave With Some Rockets,\u201d per Patrick Boyle. Its AI Unit Is Now Over Half...\""
+      "move_reason": "News: \"CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?\""
     },
     {
       "ticker": "APA",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Weekly Indicators: Deterioration To Neutral Spreads Among Short Leading Indicators\""
+      "move_reason": "News: \"The Next Decade Belongs To Boring Cash Flow\""
     },
     {
       "ticker": "XLY",
@@ -190,7 +190,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dow Jones Futures: Stock Market Makes Bullish Move, Tesla Leads 7 New Buys; Nvidia's Jense...\""
+      "move_reason": "News: \"Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capito...\""
     }
   ],
   "watchlist": [
@@ -204,7 +204,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dan Ives Calls Nvidia\u2019s China and Asia Exposure a \u201cContainable 15% to 20%\u201d of Revenue. Hua...\""
+      "move_reason": "News: \"Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here\u2019s the Oracle Number That Matters\""
     },
     {
       "ticker": "APA",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"SpaceX Is \u201ca CoreWeave With Some Rockets,\u201d per Patrick Boyle. Its AI Unit Is Now Over Half...\""
+      "move_reason": "News: \"CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?\""
     },
     {
       "ticker": "DG",
@@ -240,7 +240,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dow Jones Futures: Stock Market Makes Bullish Move, Tesla Leads 7 New Buys; Nvidia's Jense...\""
+      "move_reason": "News: \"Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capito...\""
     },
     {
       "ticker": "GEV",
@@ -264,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Weekly Indicators: Deterioration To Neutral Spreads Among Short Leading Indicators\""
+      "move_reason": "News: \"The Next Decade Belongs To Boring Cash Flow\""
     },
     {
       "ticker": "NBIS",
@@ -276,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI Chip Stocks Roar Back -- Sandisk and Micron Lead the Rally\""
+      "move_reason": "News: \"Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound\""
     },
     {
       "ticker": "NVDA",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of t...\""
+      "move_reason": "News: \"Prediction: This Will Be Anthropic Stock's Price in 1 Year\""
     },
     {
       "ticker": "OSCR",
