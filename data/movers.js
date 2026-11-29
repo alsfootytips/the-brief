@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-11-28T21:23:03.541352+00:00",
+  "generated_at": "2026-11-29T02:28:46.508933+00:00",
   "gainers": [
     {
       "ticker": "TPL",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Prediction: This Will Be Anthropic Stock's Price in 1 Year\""
+      "move_reason": "News: \"Huge Market Rebound Shows Why It Pays to Stay Invested\""
     },
     {
       "ticker": "OSCR",
@@ -674,12 +674,12 @@ window.theBriefMovers = {
       "change_pct": 0.22,
       "score": 4.5,
       "signals": [
-        "3 news items in the last 3 days",
+        "2 news items in the last 3 days",
         "8 insider buys vs 2 sells (last 90 days)",
         "Forward P/E 10.6 (cheap on absolute basis)"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
+        "2 news items in the last 3 days",
         "8 insider buys vs 2 sells (last 90 days)",
         "Forward P/E 10.6 (cheap on absolute basis)"
       ],

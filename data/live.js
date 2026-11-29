@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-11-28T21:23:03.545141+00:00",
+  "generated_at": "2026-11-29T02:28:46.513577+00:00",
   "events": [
     {
       "type": "earnings_upcoming",
@@ -21,7 +21,7 @@ window.theBriefLive = {
       "change_pct": 7.01,
       "price": 279.69,
       "is_watchlist": true,
-      "timestamp": "2026-11-28T21:23:03.543032+00:00",
+      "timestamp": "2026-11-29T02:28:46.510964+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -33,7 +33,7 @@ window.theBriefLive = {
       "change_pct": 5.14,
       "price": 172.0,
       "is_watchlist": false,
-      "timestamp": "2026-11-28T21:23:03.543029+00:00",
+      "timestamp": "2026-11-29T02:28:46.510961+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -45,7 +45,7 @@ window.theBriefLive = {
       "change_pct": 4.78,
       "price": 89.06,
       "is_watchlist": true,
-      "timestamp": "2026-11-28T21:23:03.543026+00:00",
+      "timestamp": "2026-11-29T02:28:46.510958+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -57,7 +57,7 @@ window.theBriefLive = {
       "change_pct": 3.01,
       "price": 736.5,
       "is_watchlist": true,
-      "timestamp": "2026-11-28T21:23:03.543017+00:00",
+      "timestamp": "2026-11-29T02:28:46.510947+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -69,30 +69,90 @@ window.theBriefLive = {
       "change_pct": 4.15,
       "price": 422.9,
       "is_watchlist": true,
-      "timestamp": "2026-11-28T21:23:03.543009+00:00",
+      "timestamp": "2026-11-29T02:28:46.510936+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
     },
     {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
+      "is_watchlist": true,
+      "timestamp": "2026-11-29T02:21:10+00:00",
+      "relevance_score": 7.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
       "type": "news",
       "ticker": null,
-      "headline": "Taiwan\u2019s ruling party gains ground in local elections watched by China",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "source": "NPR Business",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T21:01:45+00:00",
+      "timestamp": "2026-11-29T02:03:19+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Donegal Group CEO Kevin Burke sells $461,424 in common stock",
+      "headline": "College Board cyberattack exposes user data, disrupts account registration",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+      "url": "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T21:00:52+00:00",
+      "timestamp": "2026-11-29T01:38:36+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Health in Tech executive sells $10,733 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
+      "is_watchlist": false,
+      "timestamp": "2026-11-29T01:31:02+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Huge Market Rebound Shows Why It Pays to Stay Invested",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=dfd0e47e14a16f6c1eb1950ca0b84a73a06b434cb830cf35f9dac15716ca09a0",
+      "is_watchlist": true,
+      "timestamp": "2026-11-29T01:22:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saba Capital buys $3,884 in Gabelli Healthcare & WellnessRx Trust",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-3884-in-gabelli-healthcare--wellnessrx-trust-93CH-5054471",
+      "is_watchlist": false,
+      "timestamp": "2026-11-29T01:15:48+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
+      "is_watchlist": false,
+      "timestamp": "2026-11-29T01:15:42+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -103,41 +163,142 @@ window.theBriefLive = {
       "source": "Investing.com News",
       "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T20:54:18+00:00",
+      "timestamp": "2026-11-29T01:12:18+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Nvidia faces a troubling new threat in four countries",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ce8ec92fef47b1637dcea3215a3c6ae1ac8c0df517cf41d8f1fa64f5baab5acd",
+      "is_watchlist": true,
+      "timestamp": "2026-11-29T01:03:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Iran used SpaceX\u2019s Starlink in attacks on U.S. forces - Washington Post",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/iran-used-spacexs-starlink-in-attacks-on-us-forces--washington-post-5054463",
+      "is_watchlist": false,
+      "timestamp": "2026-11-29T00:58:28+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5a9804941f3d7c3d3eb1462b2ac12bd2f8731971ce904424906411955bd71205",
+      "is_watchlist": true,
+      "timestamp": "2026-11-29T00:57:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Angel Oak portfolio manager buys $12,530 in trust stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/angel-oak-portfolio-manager-buys-12530-in-trust-stock-93CH-5054461",
+      "is_watchlist": false,
+      "timestamp": "2026-11-29T00:45:43+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "T Stamp president Andrew Carl Gowasack buys $4,850 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
+      "headline": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T20:00:49+00:00",
+      "timestamp": "2026-11-29T00:05:11+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "5.0 earthquake strikes near Los Angeles, no major damage reported",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
+      "headline": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T19:54:55+00:00",
+      "timestamp": "2026-11-28T23:31:08+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-11-28T22:43:55+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-11-28T22:35:16+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-11-28T22:30:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Thailand eyes EU trade deal by end of 2027, PM says after U.S. pact",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/thailand-eyes-eu-trade-deal-by-end-of-2027-pm-says-after-us-pact-93CH-5054382",
+      "headline": "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T19:40:21+00:00",
+      "timestamp": "2026-11-28T22:15:00+00:00",
       "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "is_watchlist": false,
+      "timestamp": "2026-11-28T21:25:53+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-11-28T20:31:27+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -154,34 +315,39 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Volkswagen stock fights $1.2B India tax demand, citing rival imports, Reuters reports",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T19:17:41+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+      "headline": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T18:54:39+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
+      "timestamp": "2026-11-28T19:34:42+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-11-28T19:33:26+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Saab wins \u20ac450M radar order from Ukraine",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
+      "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T18:52:50+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-11-28T19:30:30+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -197,18 +363,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7e5a377e676d48493ccec1f72939cc914ba2093459d50c6012a381864fba7f1c",
-      "is_watchlist": true,
-      "timestamp": "2026-11-28T18:50:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
       "source": "Reuters",
@@ -220,30 +374,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e82dc2289c18b4452e6e76294887b5ca3c831ec9150377097a35bbb019a4014c",
-      "is_watchlist": true,
-      "timestamp": "2026-11-28T18:41:51+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Nvidia's $950 billion comeback hides a 2028 retirement test",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9ba9ac11d16d4d36eed07e83eaa44742078420ae699abdfef7ddfb219cdca777",
-      "is_watchlist": true,
-      "timestamp": "2026-11-28T18:33:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "American Airlines planes clip wings at Reagan Airport before takeoff",
       "source": "Seeking Alpha Market",
@@ -251,17 +381,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-11-28T18:27:39+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T18:16:09+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -335,6 +454,17 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": null,
+      "headline": "UK pensions department says cyberattack hit services, payments unaffected - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-11-28T17:22:34+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
       "ticker": "CRWV",
       "headline": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
       "source": "Yahoo",
@@ -348,46 +478,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T17:03:43+00:00",
-      "relevance_score": 4.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T17:02:37+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Real estate stocks jump amid broader market optimism",
       "source": "Seeking Alpha Market",
       "url": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
       "timestamp": "2026-11-28T17:00:59+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Student-led protest against government turns violent in Albania - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T16:48:01+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -473,17 +569,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Notable tech headlines for the week: Nvidia, Dell, and CrowdStrike in focus",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4677081-notable-tech-headlines-for-the-week-nvidia-dell-and-crowdstrike-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T15:05:34+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
@@ -495,12 +580,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5",
+      "headline": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T14:35:47+00:00",
-      "relevance_score": 1.0,
+      "timestamp": "2026-11-28T14:34:57+00:00",
+      "relevance_score": -3.0,
       "relevance_tier": "low"
     },
     {
@@ -540,17 +625,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T14:25:38+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "DG",
       "headline": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
       "source": "Yahoo",
@@ -564,13 +638,14 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
       "is_watchlist": false,
-      "timestamp": "2026-11-28T14:01:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
+      "timestamp": "2026-11-28T14:06:43+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -581,28 +656,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-11-28T14:00:01+00:00",
       "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T13:46:46+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T13:30:00+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -621,11 +674,11 @@ window.theBriefLive = {
       "type": "news",
       "ticker": null,
       "headline": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "source": "CNBC",
+      "source": "CNBC Top",
       "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
       "is_watchlist": false,
       "timestamp": "2026-11-28T13:00:02+00:00",
-      "relevance_score": 0.0,
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -711,17 +764,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "is_watchlist": false,
-      "timestamp": "2026-11-28T06:00:01+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -854,21 +896,6 @@ window.theBriefLive = {
       "relevance_label": "Watchlist"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-      "is_watchlist": true,
-      "timestamp": "2026-11-27T15:52:00+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
       "type": "news",
       "ticker": "PWR",
       "headline": "GE Vernova Dropped Another 11% This Month: It Will Gain 95% Within 12 Months Predicts One Wall Street Pro",
@@ -926,17 +953,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "is_watchlist": false,
-      "timestamp": "2026-11-27T13:21:56+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -1210,29 +1226,6 @@ window.theBriefLive = {
       "timestamp": "2026-11-25T10:02:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "In a time of rising costs, one Thanksgiving commodity is cheaper: cannabis",
-      "source": "NPR Business",
-      "url": "https://www.npr.org/2026/11/25/nx-s1-6046173/cannabis-marijuana-prices-retailers-discounts",
-      "is_watchlist": false,
-      "timestamp": "2026-11-25T10:00:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "OSCR",
-      "headline": "Best Growth Stocks to Buy for November 25th",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2a9e98d69251b9048ba32e127811178dfc6a26fdb0293c89a74328e7c95e05bc",
-      "is_watchlist": true,
-      "timestamp": "2026-11-25T06:22:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
