@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-11-29T02:28:46.508933+00:00",
+  "generated_at": "2026-11-29T10:53:55.614932+00:00",
   "gainers": [
     {
       "ticker": "TPL",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here\u2019s the Oracle Number That Matters\""
+      "move_reason": "News: \"AMD Versus NVDA Stock: AMD Is Coming For Nvidia\u2019s AI Crown In 2027, Says Beth Kindig \u2014 Ana...\""
     },
     {
       "ticker": "META",
@@ -94,7 +94,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?\""
+      "move_reason": "News: \"CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access\""
     },
     {
       "ticker": "APA",
@@ -106,7 +106,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"All You Need to Know About APA (APA) Rating Upgrade to Strong Buy\""
+      "move_reason": "News: \"How Strong Buy Upgrade Will Impact APA Stock Investors\""
     },
     {
       "ticker": "QQQ",
@@ -129,7 +129,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"GE Vernova Dropped Another 11% This Month: It Will Gain 95% Within 12 Months Predicts One ...\""
+      "move_reason": "News: \"Quanta Services: 3 Key Takeaways for Long-Term Investors\""
     },
     {
       "ticker": "SOFI",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Next Decade Belongs To Boring Cash Flow\""
+      "move_reason": "News: \"A Successful Retest Of The Correction Low\""
     },
     {
       "ticker": "XLY",
@@ -190,7 +190,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capito...\""
+      "move_reason": "News: \"Dollar General (DG) Stock Looks Undervalued Even As Legal Risks Linger\""
     }
   ],
   "watchlist": [
@@ -204,7 +204,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here\u2019s the Oracle Number That Matters\""
+      "move_reason": "News: \"AMD Versus NVDA Stock: AMD Is Coming For Nvidia\u2019s AI Crown In 2027, Says Beth Kindig \u2014 Ana...\""
     },
     {
       "ticker": "APA",
@@ -216,7 +216,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"All You Need to Know About APA (APA) Rating Upgrade to Strong Buy\""
+      "move_reason": "News: \"How Strong Buy Upgrade Will Impact APA Stock Investors\""
     },
     {
       "ticker": "CRWV",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?\""
+      "move_reason": "News: \"CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access\""
     },
     {
       "ticker": "DG",
@@ -240,7 +240,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capito...\""
+      "move_reason": "News: \"Dollar General (DG) Stock Looks Undervalued Even As Legal Risks Linger\""
     },
     {
       "ticker": "GEV",
@@ -264,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Next Decade Belongs To Boring Cash Flow\""
+      "move_reason": "News: \"A Successful Retest Of The Correction Low\""
     },
     {
       "ticker": "NBIS",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Huge Market Rebound Shows Why It Pays to Stay Invested\""
+      "move_reason": "News: \"Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That C...\""
     },
     {
       "ticker": "OSCR",
@@ -324,7 +324,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"GE Vernova Dropped Another 11% This Month: It Will Gain 95% Within 12 Months Predicts One ...\""
+      "move_reason": "News: \"Quanta Services: 3 Key Takeaways for Long-Term Investors\""
     },
     {
       "ticker": "TPL",
