@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-11-29T10:53:55.614932+00:00",
+  "generated_at": "2026-11-29T19:01:16.885436+00:00",
   "gainers": [
     {
       "ticker": "TPL",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dividend Champion, Contender, And Challenger Highlights: Week November 29\""
+      "move_reason": "News: \"Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially\""
     },
     {
       "ticker": "PLTR",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound\""
+      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
     },
     {
       "ticker": "AMD",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD Versus NVDA Stock: AMD Is Coming For Nvidia\u2019s AI Crown In 2027, Says Beth Kindig \u2014 Ana...\""
+      "move_reason": "News: \"Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Go...\""
     },
     {
       "ticker": "META",
@@ -94,7 +94,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access\""
+      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
     },
     {
       "ticker": "APA",
@@ -106,7 +106,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"How Strong Buy Upgrade Will Impact APA Stock Investors\""
+      "move_reason": "News: \"Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially\""
     },
     {
       "ticker": "QQQ",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"A Successful Retest Of The Correction Low\""
+      "move_reason": "News: \"The November Jobs Report May Hand The Market A Big Surprise\""
     },
     {
       "ticker": "XLY",
@@ -190,7 +190,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dollar General (DG) Stock Looks Undervalued Even As Legal Risks Linger\""
+      "move_reason": "News: \"Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To C...\""
     }
   ],
   "watchlist": [
@@ -204,7 +204,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD Versus NVDA Stock: AMD Is Coming For Nvidia\u2019s AI Crown In 2027, Says Beth Kindig \u2014 Ana...\""
+      "move_reason": "News: \"Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Go...\""
     },
     {
       "ticker": "APA",
@@ -216,7 +216,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"How Strong Buy Upgrade Will Impact APA Stock Investors\""
+      "move_reason": "News: \"Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially\""
     },
     {
       "ticker": "CRWV",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access\""
+      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
     },
     {
       "ticker": "DG",
@@ -240,7 +240,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dollar General (DG) Stock Looks Undervalued Even As Legal Risks Linger\""
+      "move_reason": "News: \"Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To C...\""
     },
     {
       "ticker": "GEV",
@@ -264,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"A Successful Retest Of The Correction Low\""
+      "move_reason": "News: \"The November Jobs Report May Hand The Market A Big Surprise\""
     },
     {
       "ticker": "NBIS",
@@ -276,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound\""
+      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
     },
     {
       "ticker": "NVDA",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That C...\""
+      "move_reason": "News: \"Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this we...\""
     },
     {
       "ticker": "OSCR",
@@ -336,7 +336,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dividend Champion, Contender, And Challenger Highlights: Week November 29\""
+      "move_reason": "News: \"Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially\""
     },
     {
       "ticker": "TTD",
