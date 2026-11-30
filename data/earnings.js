@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-11-30T10:18:30+00:00",
+  "generated_at": "2026-11-30T23:32:48+00:00",
   "by_date": {
     "2026-12-03": [
       {
@@ -477,7 +477,7 @@ window.theBriefEarnings = {
       {
         "ticker": "TRX",
         "date": "2026-11-30",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.0202,
         "revenue_estimate": 36830326,
         "is_watchlist": false
