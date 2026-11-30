@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-11-29T19:01:16.885436+00:00",
+  "generated_at": "2026-11-30T01:21:25.302058+00:00",
   "gainers": [
     {
       "ticker": "TPL",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
+      "move_reason": "News: \"Nebius Is Growing on \u201cZero Cost Customer Cash.\u201d CoreWeave\u2019s Bonds Yield Nearly 18%\""
     },
     {
       "ticker": "AMD",
@@ -94,7 +94,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
+      "move_reason": "News: \"Nebius Is Growing on \u201cZero Cost Customer Cash.\u201d CoreWeave\u2019s Bonds Yield Nearly 18%\""
     },
     {
       "ticker": "APA",
@@ -190,7 +190,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To C...\""
+      "move_reason": "News: \"Dow Jones Futures Rise After Big Market Rally. Nvidia CEO Jensen Huang Heads To Congress.\""
     }
   ],
   "watchlist": [
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
+      "move_reason": "News: \"Nebius Is Growing on \u201cZero Cost Customer Cash.\u201d CoreWeave\u2019s Bonds Yield Nearly 18%\""
     },
     {
       "ticker": "DG",
@@ -240,7 +240,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To C...\""
+      "move_reason": "News: \"Dow Jones Futures Rise After Big Market Rally. Nvidia CEO Jensen Huang Heads To Congress.\""
     },
     {
       "ticker": "GEV",
@@ -276,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI-Driven Hedge Fund Spends $49,315 a Day On Claude \u2014 and Still Lost 65% Last Quarter\""
+      "move_reason": "News: \"Nebius Is Growing on \u201cZero Cost Customer Cash.\u201d CoreWeave\u2019s Bonds Yield Nearly 18%\""
     },
     {
       "ticker": "NVDA",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this we...\""
+      "move_reason": "News: \"Dow Jones Futures Rise After Big Market Rally. Nvidia CEO Jensen Huang Heads To Congress.\""
     },
     {
       "ticker": "OSCR",
@@ -300,7 +300,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's Why Investors Should Stay Neutral on AON Stock for Now\""
+      "move_reason": ""
     },
     {
       "ticker": "OXY",
@@ -312,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"5 Top-Ranked Stocks Likely to Deliver Earnings Beats\""
+      "move_reason": "Tracking XLE sector (+1.66% today)"
     },
     {
       "ticker": "PWR",
@@ -360,7 +360,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Rise Friday Afternoon\""
+      "move_reason": ""
     }
   ],
   "indices": [
@@ -494,16 +494,6 @@ window.theBriefMovers = {
       "price": 92.68,
       "change_pct": 0.41,
       "volume_ratio": 0.52,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities Select Sector",
-      "price": 43.73,
-      "change_pct": 0.28,
-      "volume_ratio": 0.56,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -836,13 +826,6 @@ window.theBriefMovers = {
       "watchlist_members": [
         "DG"
       ]
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities Select Sector",
-      "change_pct": 0.28,
-      "price": 43.73,
-      "watchlist_members": []
     },
     {
       "ticker": "XLV",

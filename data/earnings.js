@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-11-29T19:01:16+00:00",
+  "generated_at": "2026-11-30T01:21:25+00:00",
   "by_date": {
     "2026-12-03": [
       {
@@ -350,16 +350,6 @@ window.theBriefEarnings = {
         "hour": "amc",
         "eps_estimate": 0.0984,
         "revenue_estimate": 96004572,
-        "is_watchlist": false
-      }
-    ],
-    "2026-11-29": [
-      {
-        "ticker": "WILC",
-        "date": "2026-11-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
         "is_watchlist": false
       }
     ],
@@ -2010,6 +2000,264 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": 0.606,
         "revenue_estimate": 5858000,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-14": [
+      {
+        "ticker": "ASPU",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BANX",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BNC",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "DLTH",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": -0.3213,
+        "revenue_estimate": 113143500,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EBZT",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ENRT",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EURK",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GLEI",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GLOO",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": -0.1292,
+        "revenue_estimate": 56176500,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GWOX",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HFUS",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HIHO",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HITC",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HMMR",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "IHT",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "IMPP",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": 1.173,
+        "revenue_estimate": 75276000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "INHD",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MCRAA",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NCPL",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NTZ",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OPTT",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": -0.918,
+        "revenue_estimate": 2891700,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ORCL",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": 1.934,
+        "revenue_estimate": 21747851113,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PLCE",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": 0,
+        "revenue_estimate": 321728400,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RAC",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ROMA",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RSKIA",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RTEZ",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RYES",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SCGY",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SRGZ",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SRGZ",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VALU",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
         "is_watchlist": false
       }
     ]
