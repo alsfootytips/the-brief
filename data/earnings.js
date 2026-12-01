@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-01T00:41:05+00:00",
+  "generated_at": "2026-12-01T10:18:56+00:00",
   "by_date": {
     "2026-12-03": [
       {
@@ -198,14 +198,6 @@ window.theBriefEarnings = {
         "hour": "bmo",
         "eps_estimate": 0.0961,
         "revenue_estimate": 328898570,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "LEE",
-        "date": "2026-12-03",
-        "hour": "",
-        "eps_estimate": 0.0606,
-        "revenue_estimate": null,
         "is_watchlist": false
       },
       {
@@ -1715,6 +1707,14 @@ window.theBriefEarnings = {
         "date": "2026-12-10",
         "hour": "",
         "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "LEE",
+        "date": "2026-12-10",
+        "hour": "",
+        "eps_estimate": 0.0606,
         "revenue_estimate": null,
         "is_watchlist": false
       },
