@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-11-30T23:32:48+00:00",
+  "generated_at": "2026-12-01T00:41:05+00:00",
   "by_date": {
     "2026-12-03": [
       {
@@ -350,152 +350,6 @@ window.theBriefEarnings = {
         "hour": "amc",
         "eps_estimate": 0.0984,
         "revenue_estimate": 96004572,
-        "is_watchlist": false
-      }
-    ],
-    "2026-11-30": [
-      {
-        "ticker": "BOSC",
-        "date": "2026-11-30",
-        "hour": "bmo",
-        "eps_estimate": 0.0643,
-        "revenue_estimate": 11598420,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CANG",
-        "date": "2026-11-30",
-        "hour": "amc",
-        "eps_estimate": -0.1122,
-        "revenue_estimate": 61049040,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CNBX",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CTRN",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": -0.3417,
-        "revenue_estimate": 220079280,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ELLO",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "FEDU",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GORO",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HERE",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HMR",
-        "date": "2026-11-30",
-        "hour": "bmo",
-        "eps_estimate": 0.0404,
-        "revenue_estimate": 21528150,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "MOB",
-        "date": "2026-11-30",
-        "hour": "amc",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NIPG",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NNE",
-        "date": "2026-11-30",
-        "hour": "amc",
-        "eps_estimate": -0.2842,
-        "revenue_estimate": 1590750,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PXS",
-        "date": "2026-11-30",
-        "hour": "amc",
-        "eps_estimate": 0.2394,
-        "revenue_estimate": 12382600,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "RBRK",
-        "date": "2026-11-30",
-        "hour": "amc",
-        "eps_estimate": 0.0838,
-        "revenue_estimate": 439013865,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SLP",
-        "date": "2026-11-30",
-        "hour": "amc",
-        "eps_estimate": 0.0404,
-        "revenue_estimate": 17614400,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "TRX",
-        "date": "2026-11-30",
-        "hour": "bmo",
-        "eps_estimate": 0.0202,
-        "revenue_estimate": 36830326,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "USA",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "XFLT",
-        "date": "2026-11-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
         "is_watchlist": false
       }
     ],
@@ -1237,7 +1091,7 @@ window.theBriefEarnings = {
       {
         "ticker": "MOMO",
         "date": "2026-12-07",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 1.3668,
         "revenue_estimate": 2488232543,
         "is_watchlist": false
@@ -1253,7 +1107,7 @@ window.theBriefEarnings = {
       {
         "ticker": "ODC",
         "date": "2026-12-07",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": null,
         "revenue_estimate": null,
         "is_watchlist": false
@@ -2255,6 +2109,128 @@ window.theBriefEarnings = {
       {
         "ticker": "VALU",
         "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-15": [
+      {
+        "ticker": "AMEN",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AQUC",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ATHR",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": -0.0918,
+        "revenue_estimate": 383520,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BACK",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CSBR",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": 0.0204,
+        "revenue_estimate": 16700460,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FEIM",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": 0.2652,
+        "revenue_estimate": 18793500,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GIS",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": 0.9563,
+        "revenue_estimate": 4759611678,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GNSS",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": -0.0102,
+        "revenue_estimate": 18699996,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HUBC",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JOB",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NDSN",
+        "date": "2026-12-15",
+        "hour": "amc",
+        "eps_estimate": 3.5292,
+        "revenue_estimate": 845543076,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TTC",
+        "date": "2026-12-15",
+        "hour": "amc",
+        "eps_estimate": 0.9831,
+        "revenue_estimate": 1119134873,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VERU",
+        "date": "2026-12-15",
+        "hour": "amc",
+        "eps_estimate": -0.3094,
+        "revenue_estimate": 0,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WOR",
+        "date": "2026-12-15",
+        "hour": "",
+        "eps_estimate": 0.7171,
+        "revenue_estimate": 359545254,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "YI",
+        "date": "2026-12-15",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,

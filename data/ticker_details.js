@@ -1,4 +1,4 @@
 window.theBriefTickerDetails = {
-  "generated_at": "2026-11-30T23:32:48+00:00",
+  "generated_at": "2026-12-01T00:41:05+00:00",
   "entries": {}
 };
