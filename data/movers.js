@@ -1,76 +1,100 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-03T21:17:10.966220+00:00",
+  "generated_at": "2026-12-04T08:18:33.704224+00:00",
   "gainers": [
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 115.4,
-      "change_pct": 12.78,
-      "volume_ratio": 1.14,
+      "price": 116.3,
+      "change_pct": 13.66,
+      "volume_ratio": 1.16,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They\u2019ve \u2018Struck Gold\u2019; IREN R...\""
+      "move_reason": "News: \"Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dyla...\""
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "price": 491.0,
-      "change_pct": 7.26,
+      "price": 492.75,
+      "change_pct": 7.65,
       "volume_ratio": 1.06,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues\""
+      "move_reason": "News: \"NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales T...\""
     },
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 54.5,
-      "change_pct": 4.59,
-      "volume_ratio": 0.93,
+      "price": 55.3,
+      "change_pct": 6.12,
+      "volume_ratio": 0.94,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders\""
+      "move_reason": "News: \"S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang\u2019s Public Testimony \u2014  NVDA, CO...\""
     },
     {
       "ticker": "GEV",
       "name": "GE Vernova",
-      "price": 842.0,
-      "change_pct": 2.77,
-      "volume_ratio": 0.9,
+      "price": 845.0,
+      "change_pct": 3.14,
+      "volume_ratio": 0.91,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027\""
+      "move_reason": "News: \"GE Vernova vs. Eaton: Which Electrification Stock Has the Stronger Backlog?\""
     },
     {
       "ticker": "XLK",
       "name": "Technology Select Sector",
       "price": 167.09,
       "change_pct": 1.84,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.08,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
     },
     {
-      "ticker": "OSCR",
-      "name": "Oscar Health",
-      "price": 25.64,
-      "change_pct": 1.66,
-      "volume_ratio": 1.03,
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "price": 691.79,
+      "change_pct": 1.77,
+      "volume_ratio": 1.15,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "SEC filing (8-K) just dropped \u2014 material disclosure likely behind move."
+      "move_reason": "News: \"EMCOR Stock Trades at a Premium to Industry: Should You Buy or Wait?\""
+    },
+    {
+      "ticker": "OSCR",
+      "name": "Oscar Health",
+      "price": 25.66,
+      "change_pct": 1.74,
+      "volume_ratio": 1.07,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Can Oscar Health Balance Membership Growth With Tighter CMS Rules?\""
+    },
+    {
+      "ticker": "TTD",
+      "name": "The Trade Desk",
+      "price": 14.8,
+      "change_pct": 1.51,
+      "volume_ratio": 1.05,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"AppLovin Is Still Down 39% in a Year. With \u201cEvery Mobile Gaming Company Live,\u201d Is It Time ...\""
     },
     {
       "ticker": "XLB",
@@ -84,23 +108,11 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "TTD",
-      "name": "The Trade Desk",
-      "price": 14.75,
-      "change_pct": 1.17,
-      "volume_ratio": 0.97,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"Can Trade Desk Stock Double From Here?\""
-    },
-    {
       "ticker": "QQQ",
       "name": "Invesco QQQ Trust",
       "price": 672.16,
       "change_pct": 0.89,
-      "volume_ratio": 0.89,
+      "volume_ratio": 0.93,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false,
@@ -111,7 +123,7 @@ window.theBriefMovers = {
       "name": "Industrial Select Sector",
       "price": 172.3,
       "change_pct": 0.83,
-      "volume_ratio": 1.09,
+      "volume_ratio": 1.1,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
@@ -120,9 +132,9 @@ window.theBriefMovers = {
     {
       "ticker": "DG",
       "name": "Dollar General",
-      "price": 134.04,
-      "change_pct": 0.54,
-      "volume_ratio": 1.5,
+      "price": 134.0,
+      "change_pct": 0.51,
+      "volume_ratio": 1.51,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -130,35 +142,11 @@ window.theBriefMovers = {
       "move_reason": "SEC filing (8-K) just dropped \u2014 material disclosure likely behind move."
     },
     {
-      "ticker": "VWRP.L",
-      "name": "VWRP.L",
-      "price": 142.42,
-      "change_pct": 0.54,
-      "volume_ratio": 0.9,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
-      "ticker": "VUAG.L",
-      "name": "VUAG.L",
-      "price": 110.62,
-      "change_pct": 0.34,
-      "volume_ratio": 0.95,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
       "ticker": "XLU",
       "name": "Utilities Select Sector",
       "price": 44.65,
       "change_pct": 0.34,
-      "volume_ratio": 1.17,
+      "volume_ratio": 1.23,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
@@ -169,10 +157,21 @@ window.theBriefMovers = {
       "name": "Real Estate Select Sector",
       "price": 43.89,
       "change_pct": 0.23,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.84,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
+      "move_reason": ""
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "price": 739.18,
+      "change_pct": 0.04,
+      "volume_ratio": 0.86,
+      "is_watchlist": false,
+      "is_index": true,
+      "is_sector": false,
       "move_reason": ""
     }
   ],
@@ -180,21 +179,21 @@ window.theBriefMovers = {
     {
       "ticker": "APA",
       "name": "APA Corp",
-      "price": 46.13,
-      "change_pct": -3.95,
+      "price": 45.33,
+      "change_pct": -5.6,
       "volume_ratio": 1.24,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"4 Stocks Trading Near 52-Week High With More Upside Potential\""
+      "move_reason": "News: \"Zacks.com featured highlights include Kohl's, APA, ConocoPhillips and GigaCloud\""
     },
     {
       "ticker": "META",
       "name": "META",
-      "price": 627.5,
-      "change_pct": -2.91,
-      "volume_ratio": 0.74,
+      "price": 628.4,
+      "change_pct": -2.77,
+      "volume_ratio": 0.77,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -216,9 +215,9 @@ window.theBriefMovers = {
     {
       "ticker": "MSFT",
       "name": "MSFT",
-      "price": 467.15,
-      "change_pct": -1.97,
-      "volume_ratio": 0.77,
+      "price": 466.58,
+      "change_pct": -2.09,
+      "volume_ratio": 0.78,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -228,14 +227,14 @@ window.theBriefMovers = {
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 55.05,
-      "change_pct": -1.84,
-      "volume_ratio": 0.79,
+      "price": 54.98,
+      "change_pct": -1.96,
+      "volume_ratio": 0.84,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Warren Buffett\u2019s Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks\""
+      "move_reason": "News: \"Occidental Announces Total Consideration for its Cash Tender Offers and Consent Solicitati...\""
     },
     {
       "ticker": "XLC",
@@ -249,16 +248,40 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 149.5,
+      "change_pct": -1.47,
+      "volume_ratio": 1.13,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"What\u2019s next for Nvidia after Jensen Huang\u2019s Senate grilling?\""
+    },
+    {
+      "ticker": "PLTR",
+      "name": "PLTR",
+      "price": 181.36,
+      "change_pct": -1.35,
+      "volume_ratio": 0.73,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": ""
+    },
+    {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 62.83,
-      "change_pct": -1.27,
+      "price": 62.86,
+      "change_pct": -1.23,
       "volume_ratio": 0.93,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Rise Wednesday\""
+      "move_reason": "News: \"Sector Update: Energy Stocks Decline Late Afternoon\""
     },
     {
       "ticker": "XLF",
@@ -272,11 +295,11 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "PLTR",
-      "name": "PLTR",
-      "price": 181.9,
-      "change_pct": -1.05,
-      "volume_ratio": 0.72,
+      "ticker": "VWRP.L",
+      "name": "VWRP.L",
+      "price": 141.06,
+      "change_pct": -0.95,
+      "volume_ratio": 0.1,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -284,16 +307,16 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 150.33,
-      "change_pct": -0.92,
-      "volume_ratio": 1.11,
-      "is_watchlist": true,
+      "ticker": "VUAG.L",
+      "name": "VUAG.L",
+      "price": 109.64,
+      "change_pct": -0.89,
+      "volume_ratio": 0.1,
+      "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automatio...\""
+      "move_reason": ""
     },
     {
       "ticker": "XLV",
@@ -320,82 +343,58 @@ window.theBriefMovers = {
     {
       "ticker": "DIA",
       "name": "SPDR Dow Jones Industrial",
-      "price": 511.75,
+      "price": 511.73,
       "change_pct": -0.17,
-      "volume_ratio": 1.03,
+      "volume_ratio": 1.08,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false,
       "move_reason": ""
-    },
-    {
-      "ticker": "TPL",
-      "name": "Texas Pacific Land",
-      "price": 273.79,
-      "change_pct": -0.15,
-      "volume_ratio": 0.76,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"ONEOK shares are trading higher after Jefferies upgraded its rating on the stock from Hold...\""
-    },
-    {
-      "ticker": "IWM",
-      "name": "iShares Russell 2000 ETF",
-      "price": 276.7,
-      "change_pct": -0.1,
-      "volume_ratio": 0.96,
-      "is_watchlist": true,
-      "is_index": true,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"Small Cap Dividend Stocks Built for a Choppy Market\""
     }
   ],
   "watchlist": [
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "price": 491.0,
-      "change_pct": 7.26,
+      "price": 492.75,
+      "change_pct": 7.65,
       "volume_ratio": 1.06,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues\""
+      "move_reason": "News: \"NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales T...\""
     },
     {
       "ticker": "APA",
       "name": "APA Corp",
-      "price": 46.13,
-      "change_pct": -3.95,
+      "price": 45.33,
+      "change_pct": -5.6,
       "volume_ratio": 1.24,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"4 Stocks Trading Near 52-Week High With More Upside Potential\""
+      "move_reason": "News: \"Zacks.com featured highlights include Kohl's, APA, ConocoPhillips and GigaCloud\""
     },
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 54.5,
-      "change_pct": 4.59,
-      "volume_ratio": 0.93,
+      "price": 55.3,
+      "change_pct": 6.12,
+      "volume_ratio": 0.94,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders\""
+      "move_reason": "News: \"S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang\u2019s Public Testimony \u2014  NVDA, CO...\""
     },
     {
       "ticker": "DG",
       "name": "Dollar General",
-      "price": 134.04,
-      "change_pct": 0.54,
-      "volume_ratio": 1.5,
+      "price": 134.0,
+      "change_pct": 0.51,
+      "volume_ratio": 1.51,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -405,81 +404,81 @@ window.theBriefMovers = {
     {
       "ticker": "GEV",
       "name": "GE Vernova",
-      "price": 842.0,
-      "change_pct": 2.77,
-      "volume_ratio": 0.9,
+      "price": 845.0,
+      "change_pct": 3.14,
+      "volume_ratio": 0.91,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027\""
+      "move_reason": "News: \"GE Vernova vs. Eaton: Which Electrification Stock Has the Stronger Backlog?\""
     },
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 276.7,
-      "change_pct": -0.1,
-      "volume_ratio": 0.96,
+      "price": 276.6,
+      "change_pct": -0.13,
+      "volume_ratio": 0.97,
       "is_watchlist": true,
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Small Cap Dividend Stocks Built for a Choppy Market\""
+      "move_reason": "News: \"ETFs to Consider for Broader U.S. Market Exposure in 2027\""
     },
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 115.4,
-      "change_pct": 12.78,
-      "volume_ratio": 1.14,
+      "price": 116.3,
+      "change_pct": 13.66,
+      "volume_ratio": 1.16,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They\u2019ve \u2018Struck Gold\u2019; IREN R...\""
+      "move_reason": "News: \"Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dyla...\""
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 150.33,
-      "change_pct": -0.92,
-      "volume_ratio": 1.11,
+      "price": 149.5,
+      "change_pct": -1.47,
+      "volume_ratio": 1.13,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automatio...\""
+      "move_reason": "News: \"What\u2019s next for Nvidia after Jensen Huang\u2019s Senate grilling?\""
     },
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.64,
-      "change_pct": 1.66,
-      "volume_ratio": 1.03,
+      "price": 25.66,
+      "change_pct": 1.74,
+      "volume_ratio": 1.07,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "SEC filing (8-K) just dropped \u2014 material disclosure likely behind move."
+      "move_reason": "News: \"Can Oscar Health Balance Membership Growth With Tighter CMS Rules?\""
     },
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 55.05,
-      "change_pct": -1.84,
-      "volume_ratio": 0.79,
+      "price": 54.98,
+      "change_pct": -1.96,
+      "volume_ratio": 0.84,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Warren Buffett\u2019s Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks\""
+      "move_reason": "News: \"Occidental Announces Total Consideration for its Cash Tender Offers and Consent Solicitati...\""
     },
     {
       "ticker": "PWR",
       "name": "Quanta Services",
-      "price": 680.28,
-      "change_pct": 0.08,
-      "volume_ratio": 1.1,
+      "price": 691.79,
+      "change_pct": 1.77,
+      "volume_ratio": 1.15,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -489,47 +488,47 @@ window.theBriefMovers = {
     {
       "ticker": "TPL",
       "name": "Texas Pacific Land",
-      "price": 273.79,
-      "change_pct": -0.15,
-      "volume_ratio": 0.76,
+      "price": 273.87,
+      "change_pct": -0.12,
+      "volume_ratio": 0.77,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"ONEOK shares are trading higher after Jefferies upgraded its rating on the stock from Hold...\""
+      "move_reason": "Tracking XLE sector (-1.23% today)"
     },
     {
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "price": 14.75,
-      "change_pct": 1.17,
-      "volume_ratio": 0.97,
+      "price": 14.8,
+      "change_pct": 1.51,
+      "volume_ratio": 1.05,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Can Trade Desk Stock Double From Here?\""
+      "move_reason": "News: \"AppLovin Is Still Down 39% in a Year. With \u201cEvery Mobile Gaming Company Live,\u201d Is It Time ...\""
     },
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 62.83,
-      "change_pct": -1.27,
+      "price": 62.86,
+      "change_pct": -1.23,
       "volume_ratio": 0.93,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Rise Wednesday\""
+      "move_reason": "News: \"Sector Update: Energy Stocks Decline Late Afternoon\""
     }
   ],
   "indices": [
     {
       "ticker": "DIA",
       "name": "SPDR Dow Jones Industrial",
-      "price": 511.75,
+      "price": 511.73,
       "change_pct": -0.17,
-      "volume_ratio": 1.03,
+      "volume_ratio": 1.08,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false
@@ -537,9 +536,9 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 276.7,
-      "change_pct": -0.1,
-      "volume_ratio": 0.96,
+      "price": 276.6,
+      "change_pct": -0.13,
+      "volume_ratio": 0.97,
       "is_watchlist": true,
       "is_index": true,
       "is_sector": false,
@@ -550,7 +549,7 @@ window.theBriefMovers = {
       "name": "Invesco QQQ Trust",
       "price": 672.16,
       "change_pct": 0.89,
-      "volume_ratio": 0.89,
+      "volume_ratio": 0.93,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false
@@ -560,7 +559,7 @@ window.theBriefMovers = {
       "name": "SPDR S&P 500 ETF",
       "price": 739.18,
       "change_pct": 0.04,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.86,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false
@@ -572,7 +571,7 @@ window.theBriefMovers = {
       "name": "Technology Select Sector",
       "price": 167.09,
       "change_pct": 1.84,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.08,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -592,7 +591,7 @@ window.theBriefMovers = {
       "name": "Industrial Select Sector",
       "price": 172.3,
       "change_pct": 0.83,
-      "volume_ratio": 1.09,
+      "volume_ratio": 1.1,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -602,7 +601,7 @@ window.theBriefMovers = {
       "name": "Utilities Select Sector",
       "price": 44.65,
       "change_pct": 0.34,
-      "volume_ratio": 1.17,
+      "volume_ratio": 1.23,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -612,7 +611,7 @@ window.theBriefMovers = {
       "name": "Real Estate Select Sector",
       "price": 43.89,
       "change_pct": 0.23,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.84,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -622,7 +621,7 @@ window.theBriefMovers = {
       "name": "Consumer Staples Select",
       "price": 91.7,
       "change_pct": 0.03,
-      "volume_ratio": 0.92,
+      "volume_ratio": 0.93,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -660,8 +659,8 @@ window.theBriefMovers = {
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 62.83,
-      "change_pct": -1.27,
+      "price": 62.86,
+      "change_pct": -1.23,
       "volume_ratio": 0.93,
       "is_watchlist": true,
       "is_index": false,
@@ -681,37 +680,10 @@ window.theBriefMovers = {
   ],
   "watchlist_radar": [
     {
-      "ticker": "DG",
-      "name": "Dollar General",
-      "price": 134.04,
-      "change_pct": 0.54,
-      "score": 8.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "1 SEC filing in the last 7 days",
-        "Earnings within 7 days",
-        "+2 analyst buy recs added recently"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "1 SEC filing in the last 7 days",
-        "Earnings within 7 days",
-        "+2 analyst buy recs added recently"
-      ],
-      "tags": [
-        "news-flow",
-        "filing",
-        "earnings-soon",
-        "analyst-upgrade"
-      ],
-      "narrative": "<strong>DG</strong> reports earnings within the next 7 days \u2014 the print resolves the thesis.",
-      "sector_etf": "XLP"
-    },
-    {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.64,
-      "change_pct": 1.66,
+      "price": 25.66,
+      "change_pct": 1.74,
       "score": 7.0,
       "signals": [
         "3 news items in the last 3 days",
@@ -735,20 +707,47 @@ window.theBriefMovers = {
       "sector_etf": "XLV"
     },
     {
+      "ticker": "APA",
+      "name": "APA Corp",
+      "price": 45.33,
+      "change_pct": -5.6,
+      "score": 7.0,
+      "signals": [
+        "Moved -5.60% \u2014 a 1.9\u03c3 move vs typical 2.9% daily vol",
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.7 (cheap on absolute basis)"
+      ],
+      "reasons": [
+        "Moved -5.60% \u2014 a 1.9\u03c3 move vs typical 2.9% daily vol",
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.7 (cheap on absolute basis)"
+      ],
+      "tags": [
+        "moderate-move",
+        "news-flow",
+        "insider-buying",
+        "cheap"
+      ],
+      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
+    },
+    {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 115.4,
-      "change_pct": 12.78,
+      "price": 116.3,
+      "change_pct": 13.66,
       "score": 5.5,
       "signals": [
-        "Moved +12.78% \u2014 a 1.3\u03c3 move",
+        "Moved +13.66% \u2014 a 1.4\u03c3 move",
         "3 news items in the last 3 days",
         "9 insider sells vs 1 buys (last 90 days)",
         "Down -45.5% over 3 months \u2014 deep drawdown",
         "-59.9% from 52-week high"
       ],
       "reasons": [
-        "Moved +12.78% \u2014 a 1.3\u03c3 move",
+        "Moved +13.66% \u2014 a 1.4\u03c3 move",
         "3 news items in the last 3 days",
         "9 insider sells vs 1 buys (last 90 days)",
         "Down -45.5% over 3 months \u2014 deep drawdown",
@@ -764,36 +763,34 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
-      "ticker": "APA",
-      "name": "APA Corp",
-      "price": 46.13,
-      "change_pct": -3.95,
+      "ticker": "DG",
+      "name": "Dollar General",
+      "price": 134.0,
+      "change_pct": 0.51,
       "score": 5.5,
       "signals": [
-        "Moved -3.95% \u2014 a 1.4\u03c3 move",
         "3 news items in the last 3 days",
-        "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.7 (cheap on absolute basis)"
+        "1 SEC filing in the last 7 days",
+        "+2 analyst buy recs added recently"
       ],
       "reasons": [
-        "Moved -3.95% \u2014 a 1.4\u03c3 move",
         "3 news items in the last 3 days",
-        "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.7 (cheap on absolute basis)"
+        "1 SEC filing in the last 7 days",
+        "+2 analyst buy recs added recently"
       ],
       "tags": [
         "news-flow",
-        "insider-buying",
-        "cheap"
+        "filing",
+        "analyst-upgrade"
       ],
-      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLE"
+      "narrative": "<strong>DG</strong> just filed material disclosures with the SEC.",
+      "sector_etf": "XLP"
     },
     {
       "ticker": "TPL",
       "name": "Texas Pacific Land",
-      "price": 273.79,
-      "change_pct": -0.15,
+      "price": 273.87,
+      "change_pct": -0.12,
       "score": 5.0,
       "signals": [
         "9 insider buys vs 1 sells (last 90 days)",
@@ -819,8 +816,8 @@ window.theBriefMovers = {
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 54.5,
-      "change_pct": 4.59,
+      "price": 55.3,
+      "change_pct": 6.12,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -846,8 +843,8 @@ window.theBriefMovers = {
     {
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "price": 14.75,
-      "change_pct": 1.17,
+      "price": 14.8,
+      "change_pct": 1.51,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -873,8 +870,8 @@ window.theBriefMovers = {
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 150.33,
-      "change_pct": -0.92,
+      "price": 149.5,
+      "change_pct": -1.47,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -898,25 +895,27 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
-      "ticker": "GEV",
-      "name": "GE Vernova",
-      "price": 842.0,
-      "change_pct": 2.77,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 492.75,
+      "change_pct": 7.65,
       "score": 3.5,
       "signals": [
+        "Moved +7.65% \u2014 a 1.0\u03c3 move",
         "3 news items in the last 3 days",
-        "9 insider buys vs 1 sells (last 90 days)"
+        "10 insider sells vs 0 buys (last 90 days)"
       ],
       "reasons": [
+        "Moved +7.65% \u2014 a 1.0\u03c3 move",
         "3 news items in the last 3 days",
-        "9 insider buys vs 1 sells (last 90 days)"
+        "10 insider sells vs 0 buys (last 90 days)"
       ],
       "tags": [
         "news-flow",
-        "insider-buying"
+        "insider-selling"
       ],
-      "narrative": "<strong>GEV</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLI"
+      "narrative": "<strong>AMD</strong> is accumulating signals worth tracking.",
+      "sector_etf": "XLK"
     }
   ],
   "sectors_radar": [
@@ -941,22 +940,22 @@ window.theBriefMovers = {
       "watchlist_members": []
     },
     {
-      "ticker": "XLE",
-      "name": "Energy Select Sector",
-      "change_pct": -1.27,
-      "price": 62.83,
-      "watchlist_members": [
-        "APA",
-        "TPL",
-        "OXY"
-      ]
-    },
-    {
       "ticker": "XLB",
       "name": "Materials Select Sector",
       "change_pct": 1.24,
       "price": 52.2,
       "watchlist_members": []
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy Select Sector",
+      "change_pct": -1.23,
+      "price": 62.86,
+      "watchlist_members": [
+        "APA",
+        "TPL",
+        "OXY"
+      ]
     },
     {
       "ticker": "XLF",
