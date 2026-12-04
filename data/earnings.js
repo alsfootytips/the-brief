@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-04T08:18:33+00:00",
+  "generated_at": "2026-12-04T10:53:00+00:00",
   "by_date": {
     "2026-12-04": [
       {
@@ -319,6 +319,14 @@ window.theBriefEarnings = {
         "is_watchlist": false
       },
       {
+        "ticker": "SGU",
+        "date": "2026-12-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
         "ticker": "TOL",
         "date": "2026-12-07",
         "hour": "amc",
@@ -444,16 +452,16 @@ window.theBriefEarnings = {
         "ticker": "GLOO",
         "date": "2026-12-08",
         "hour": "amc",
-        "eps_estimate": -0.1292,
-        "revenue_estimate": 56176500,
+        "eps_estimate": null,
+        "revenue_estimate": null,
         "is_watchlist": false
       },
       {
         "ticker": "GLOO",
         "date": "2026-12-08",
         "hour": "amc",
-        "eps_estimate": null,
-        "revenue_estimate": null,
+        "eps_estimate": -0.1292,
+        "revenue_estimate": 56176500,
         "is_watchlist": false
       },
       {
@@ -835,14 +843,6 @@ window.theBriefEarnings = {
         "is_watchlist": false
       },
       {
-        "ticker": "SGU",
-        "date": "2026-12-09",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
         "ticker": "THO",
         "date": "2026-12-09",
         "hour": "",
@@ -973,14 +973,6 @@ window.theBriefEarnings = {
         "is_watchlist": false
       },
       {
-        "ticker": "KMTS",
-        "date": "2026-12-10",
-        "hour": "",
-        "eps_estimate": -0.6164,
-        "revenue_estimate": 32729984,
-        "is_watchlist": false
-      },
-      {
         "ticker": "LAKE",
         "date": "2026-12-10",
         "hour": "amc",
@@ -1077,19 +1069,19 @@ window.theBriefEarnings = {
         "is_watchlist": false
       },
       {
-        "ticker": "SCHL",
-        "date": "2026-12-10",
-        "hour": "",
-        "eps_estimate": 3.5904,
-        "revenue_estimate": 571263750,
-        "is_watchlist": false
-      },
-      {
         "ticker": "SFIX",
         "date": "2026-12-10",
         "hour": "amc",
         "eps_estimate": -0.0775,
         "revenue_estimate": 332220936,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "UEC",
+        "date": "2026-12-10",
+        "hour": "",
+        "eps_estimate": -0.0556,
+        "revenue_estimate": 9596515,
         "is_watchlist": false
       },
       {
@@ -1257,6 +1249,14 @@ window.theBriefEarnings = {
         "is_watchlist": false
       },
       {
+        "ticker": "KMTS",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": -0.6164,
+        "revenue_estimate": 32729984,
+        "is_watchlist": false
+      },
+      {
         "ticker": "MCRAA",
         "date": "2026-12-14",
         "hour": "",
@@ -1374,6 +1374,14 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ZDGE",
+        "date": "2026-12-14",
+        "hour": "",
+        "eps_estimate": 0.0204,
+        "revenue_estimate": 7833600,
         "is_watchlist": false
       }
     ],
@@ -1605,27 +1613,11 @@ window.theBriefEarnings = {
         "is_watchlist": false
       },
       {
-        "ticker": "UEC",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": -0.0556,
-        "revenue_estimate": 9596515,
-        "is_watchlist": false
-      },
-      {
         "ticker": "UXIN",
         "date": "2026-12-16",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ZDGE",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": 0.0204,
-        "revenue_estimate": 7833600,
         "is_watchlist": false
       }
     ],
@@ -1804,6 +1796,14 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SCHL",
+        "date": "2026-12-17",
+        "hour": "",
+        "eps_estimate": 3.5904,
+        "revenue_estimate": 571263750,
         "is_watchlist": false
       },
       {
