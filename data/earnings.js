@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-04T20:06:19+00:00",
+  "generated_at": "2026-12-04T23:58:04+00:00",
   "by_date": {
     "2026-12-04": [
       {
@@ -741,7 +741,7 @@ window.theBriefEarnings = {
       {
         "ticker": "FEIM",
         "date": "2026-12-09",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 0.2652,
         "revenue_estimate": 18793500,
         "is_watchlist": false
@@ -1079,7 +1079,7 @@ window.theBriefEarnings = {
       {
         "ticker": "UEC",
         "date": "2026-12-10",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": -0.0556,
         "revenue_estimate": 9596515,
         "is_watchlist": false
@@ -1113,7 +1113,7 @@ window.theBriefEarnings = {
       {
         "ticker": "JOUT",
         "date": "2026-12-11",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": -0.6018,
         "revenue_estimate": 127631580,
         "is_watchlist": false
