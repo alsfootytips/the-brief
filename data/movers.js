@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-05T16:22:25.501968+00:00",
+  "generated_at": "2026-12-05T22:45:41.088062+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Rivian Set a Delivery Record, and It\u2019s Only Going to Get Better\""
+      "move_reason": "News: \"Nvidia faces major governance and financial transparency risk\""
     },
     {
       "ticker": "AMD",
@@ -153,7 +153,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Forget Nvidia: Cerebras Has More to Lose From OpenAI\u2019s Revenue Stall\""
+      "move_reason": "News: \"Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time t...\""
     },
     {
       "ticker": "GEV",
@@ -273,11 +273,11 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "VWRP.L",
-      "name": "VWRP.L",
-      "price": 140.82,
-      "change_pct": -1.12,
-      "volume_ratio": 1.0,
+      "ticker": "VUAG.L",
+      "name": "VUAG.L",
+      "price": 109.2,
+      "change_pct": -1.28,
+      "volume_ratio": 1.11,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -296,7 +296,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Forget Nvidia: Cerebras Has More to Lose From OpenAI\u2019s Revenue Stall\""
+      "move_reason": "News: \"Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time t...\""
     },
     {
       "ticker": "APA",
@@ -380,7 +380,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Rivian Set a Delivery Record, and It\u2019s Only Going to Get Better\""
+      "move_reason": "News: \"Nvidia faces major governance and financial transparency risk\""
     },
     {
       "ticker": "OSCR",
