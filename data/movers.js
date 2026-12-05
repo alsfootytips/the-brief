@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-05T07:05:54.462009+00:00",
+  "generated_at": "2026-12-05T16:22:25.501968+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?\""
+      "move_reason": "News: \"Top 3 Energy Stocks To Watch In December 2026\""
     },
     {
       "ticker": "XLV",
@@ -103,7 +103,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trade Desk stock rallies on report YouTube could let outside firms sell ads\""
+      "move_reason": "News: \"Trade Desk (TTD), Why Is Fresh Attention Building Around It?\""
     }
   ],
   "losers": [
@@ -117,7 +117,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave borrows like a blue chip as its bonds trade like junk\""
+      "move_reason": "News: \"CoreWeave\u2019s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings\""
     },
     {
       "ticker": "NBIS",
@@ -129,7 +129,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays\""
+      "move_reason": "News: \"5 Most Popular AI Infrastructure Stocks Among Hedge Funds\""
     },
     {
       "ticker": "NVDA",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid Ch...\""
+      "move_reason": "News: \"Rivian Set a Delivery Record, and It\u2019s Only Going to Get Better\""
     },
     {
       "ticker": "AMD",
@@ -153,7 +153,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs\""
+      "move_reason": "News: \"Forget Nvidia: Cerebras Has More to Lose From OpenAI\u2019s Revenue Stall\""
     },
     {
       "ticker": "GEV",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Rothschild & Co Downgrades GE Vernova to Neutral from Buy\""
+      "move_reason": "News: \"Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590\""
     },
     {
       "ticker": "SOFI",
@@ -273,11 +273,11 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "VUAG.L",
-      "name": "VUAG.L",
-      "price": 109.2,
-      "change_pct": -1.28,
-      "volume_ratio": 0.95,
+      "ticker": "VWRP.L",
+      "name": "VWRP.L",
+      "price": 140.82,
+      "change_pct": -1.12,
+      "volume_ratio": 1.0,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -296,7 +296,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs\""
+      "move_reason": "News: \"Forget Nvidia: Cerebras Has More to Lose From OpenAI\u2019s Revenue Stall\""
     },
     {
       "ticker": "APA",
@@ -320,7 +320,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave borrows like a blue chip as its bonds trade like junk\""
+      "move_reason": "News: \"CoreWeave\u2019s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings\""
     },
     {
       "ticker": "DG",
@@ -344,7 +344,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Rothschild & Co Downgrades GE Vernova to Neutral from Buy\""
+      "move_reason": "News: \"Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590\""
     },
     {
       "ticker": "IWM",
@@ -368,7 +368,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays\""
+      "move_reason": "News: \"5 Most Popular AI Infrastructure Stocks Among Hedge Funds\""
     },
     {
       "ticker": "NVDA",
@@ -380,7 +380,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid Ch...\""
+      "move_reason": "News: \"Rivian Set a Delivery Record, and It\u2019s Only Going to Get Better\""
     },
     {
       "ticker": "OSCR",
@@ -428,7 +428,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?\""
+      "move_reason": "News: \"Top 3 Energy Stocks To Watch In December 2026\""
     },
     {
       "ticker": "TTD",
@@ -440,7 +440,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trade Desk stock rallies on report YouTube could let outside firms sell ads\""
+      "move_reason": "News: \"Trade Desk (TTD), Why Is Fresh Attention Building Around It?\""
     },
     {
       "ticker": "XLE",
@@ -758,6 +758,33 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
+      "ticker": "TPL",
+      "name": "Texas Pacific Land",
+      "price": 281.0,
+      "change_pct": 2.61,
+      "score": 5.5,
+      "signals": [
+        "2 news items in the last 3 days",
+        "9 insider buys vs 1 sells (last 90 days)",
+        "Forward P/E 3.8 (cheap on absolute basis)",
+        "-47.9% from 52-week high"
+      ],
+      "reasons": [
+        "2 news items in the last 3 days",
+        "9 insider buys vs 1 sells (last 90 days)",
+        "Forward P/E 3.8 (cheap on absolute basis)",
+        "-47.9% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-buying",
+        "cheap",
+        "off-highs"
+      ],
+      "narrative": "<strong>TPL</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
+    },
+    {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
       "price": 54.65,
@@ -830,30 +857,6 @@ window.theBriefMovers = {
         "cheap"
       ],
       "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLE"
-    },
-    {
-      "ticker": "TPL",
-      "name": "Texas Pacific Land",
-      "price": 281.0,
-      "change_pct": 2.61,
-      "score": 4.0,
-      "signals": [
-        "9 insider buys vs 1 sells (last 90 days)",
-        "Forward P/E 3.8 (cheap on absolute basis)",
-        "-47.9% from 52-week high"
-      ],
-      "reasons": [
-        "9 insider buys vs 1 sells (last 90 days)",
-        "Forward P/E 3.8 (cheap on absolute basis)",
-        "-47.9% from 52-week high"
-      ],
-      "tags": [
-        "insider-buying",
-        "cheap",
-        "off-highs"
-      ],
-      "narrative": "<strong>TPL</strong> has notable insider conviction in the last 90 days.",
       "sector_etf": "XLE"
     },
     {

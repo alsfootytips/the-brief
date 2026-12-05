@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-05T07:05:54.641019+00:00",
+  "generated_at": "2026-12-05T16:22:25.677948+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -818,7 +818,7 @@ window.theBriefPicks = {
       "current_pct": -34.73,
       "change_pct_today": 2.61,
       "name": "Texas Pacific Land",
-      "news_count": 1,
+      "news_count": 2,
       "days_elapsed": 37,
       "days_remaining": 19,
       "closed_at": "2026-08-07",
