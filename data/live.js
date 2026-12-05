@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-05T03:15:15.587475+00:00",
+  "generated_at": "2026-12-05T07:05:54.467923+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -5.49,
       "price": 12.74,
       "is_watchlist": false,
-      "timestamp": "2026-12-05T03:15:15.376035+00:00",
+      "timestamp": "2026-12-05T07:05:54.465264+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -5.18,
       "price": 645.03,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T03:15:15.376033+00:00",
+      "timestamp": "2026-12-05T07:05:54.465261+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": -11.25,
       "price": 133.63,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T03:15:15.376030+00:00",
+      "timestamp": "2026-12-05T07:05:54.465257+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": -14.03,
       "price": 98.73,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T03:15:15.376028+00:00",
+      "timestamp": "2026-12-05T07:05:54.465254+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -56,7 +56,7 @@ window.theBriefLive = {
       "change_pct": -8.39,
       "price": 770.77,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T03:15:15.376020+00:00",
+      "timestamp": "2026-12-05T07:05:54.465244+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -68,7 +68,7 @@ window.theBriefLive = {
       "change_pct": -14.94,
       "price": 46.46,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T03:15:15.376017+00:00",
+      "timestamp": "2026-12-05T07:05:54.465240+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -80,10 +80,183 @@ window.theBriefLive = {
       "change_pct": -10.07,
       "price": 441.1,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T03:15:15.376010+00:00",
+      "timestamp": "2026-12-05T07:05:54.465230+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "TSMC says it has not increased investment in Arizona factory",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T06:36:18+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "AngloGold Ashanti legal chief sells shares for $407,900",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/anglogold-ashanti-legal-chief-sells-shares-for-407900-93CH-5068645",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T06:30:58+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Fastly CTO Artur Bergman sells $138,355 in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-138355-in-company-stock-93CH-5068646",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T06:30:58+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan weighs $18.8 billion annual household support program - Nikkei",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T06:10:38+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T06:00:09+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T06:00:01+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T06:00:01+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "PTC Therapeutics CEO sells $191,695 in stock for taxes",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T05:30:53+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump appoints UN ambassador Mike Waltz as White House press secretary",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T05:30:48+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Docler Holding buys $1.6 million of Playboy stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T05:16:15+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Chime co-founder Ryan King sells $12.5M in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T05:16:12+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a09039e52a782c39b8d34cf370bb993ebd8265c8a88eca58105271f5a7a034ca",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T04:55:39+00:00",
+      "relevance_score": 3.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2fae9cec2845e816104a9eb72a5977b1f45b8730d0cd355590958252d5b3d5f5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T04:13:21+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f3a649a05292175ac93e11055b8e102b3d8e978f7b72bcd27358b20b5c40d56d",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T03:14:35+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NBIS",
+      "headline": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0b9429af20838fb221e78290cf0babbaffd4d316d3f45fa603745fce2962c2a1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T03:12:09+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -98,91 +271,15 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Red Violet CFO Daniel MacLachlan sells $1.8M in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/red-violet-cfo-daniel-maclachlan-sells-18m-in-company-stock-93CH-5068517",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T03:01:05+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Red Violet president James Patrick Reilly sells $1.84M in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/red-violet-president-james-patrick-reilly-sells-184m-in-stock-93CH-5068516",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T03:01:01+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "BJ\u2019s Restaurants COO sells $108,030 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/bjs-restaurants-coo-sells-108030-in-company-stock-93CH-5068515",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T03:01:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Red Violet CEO Derek Dubner sells $1.84 million in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/red-violet-ceo-derek-dubner-sells-184-million-in-stock-93CH-5068514",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T03:00:59+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Cleanspark president and CFO sells $3,197 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/cleanspark-president-and-cfo-sells-3197-in-company-stock-93CH-5068504",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T02:46:16+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Cleanspark EVP Scott Eugene Garrison sells $6,031 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/cleanspark-evp-scott-eugene-garrison-sells-6031-in-company-stock-93CH-5068503",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T02:46:04+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "SPS Commerce officer sells $2.37 million in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/sps-commerce-officer-sells-237-million-in-stock-93CH-5068502",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T02:46:03+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Cleanspark CTO, COO sells $1,340 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/cleanspark-cto-coo-sells-1340-in-company-stock-93CH-5068501",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T02:46:01+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
+      "ticker": "CRWV",
+      "headline": "CoreWeave borrows like a blue chip as its bonds trade like junk",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=913e36f3f273590416c7c0da52c3dec0b7d3f281e6e1e88c7dff980e12038822",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T02:37:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -196,20 +293,15 @@ window.theBriefLive = {
       "relevance_tier": "low"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump",
-        "Iran"
-      ],
+      "type": "news",
       "ticker": null,
-      "headline": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
+      "headline": "Trump touts US industrial revival at defense forum - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T02:24:36+00:00",
-      "relevance_score": 8.0,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T02:19:43+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -248,6 +340,17 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "Militants attack Barrick gold mine in Pakistan, take foreign hostages - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T01:45:44+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
@@ -255,30 +358,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-05T01:45:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Nvidia delays quarterly report over Huang\u2019s affair",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T01:34:49+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T01:34:31+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -290,18 +369,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-05T01:30:04+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T01:29:08+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -503,17 +570,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Militants take hostages at Barrick mining project in Pakistan - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-04T22:49:55+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
@@ -593,18 +649,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "CRWV",
-      "headline": "Bernstein Sees SpaceX Nearly Doubling as Its First Orbital Data Center Launches in Late 2027. Here\u2019s What It Takes",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=25d005eb117130de6c94a08355437912dc058ebafd4d276239f6744007309d51",
-      "is_watchlist": true,
-      "timestamp": "2026-12-04T21:54:22+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
       "source": "CNBC Markets",
@@ -644,17 +688,6 @@ window.theBriefLive = {
       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
       "is_watchlist": false,
       "timestamp": "2026-12-04T21:11:46+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-04T20:52:36+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },
@@ -739,15 +772,14 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NBIS",
-      "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=58c14754a44d6196361e3471d24bab82be8e1cb6da4e3e541e07a74360c0de15",
-      "is_watchlist": true,
-      "timestamp": "2026-12-04T20:38:42+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
+      "ticker": null,
+      "headline": "Oil falls after US employment declines, crude inventories build - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-04T20:16:22+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -782,28 +814,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-04T19:53:37+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-04T19:49:21+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -873,17 +883,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "How cryptography guards what matters most: Visualization",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-04T17:38:35+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -1294,12 +1293,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "headline": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
       "source": "NPR Business",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
       "is_watchlist": false,
       "timestamp": "2026-12-01T10:00:00+00:00",
-      "relevance_score": 0.0,
+      "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {

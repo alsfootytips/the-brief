@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-05T03:15:15.374213+00:00",
+  "generated_at": "2026-12-05T07:05:54.462009+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -117,7 +117,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave (CRWV) Faces Wall Street Reality Check\""
+      "move_reason": "News: \"CoreWeave borrows like a blue chip as its bonds trade like junk\""
     },
     {
       "ticker": "NBIS",
@@ -129,7 +129,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event\""
+      "move_reason": "News: \"Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays\""
     },
     {
       "ticker": "NVDA",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia delays quarterly report over Huang\u2019s affair\""
+      "move_reason": "News: \"Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid Ch...\""
     },
     {
       "ticker": "AMD",
@@ -320,7 +320,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave (CRWV) Faces Wall Street Reality Check\""
+      "move_reason": "News: \"CoreWeave borrows like a blue chip as its bonds trade like junk\""
     },
     {
       "ticker": "DG",
@@ -368,7 +368,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event\""
+      "move_reason": "News: \"Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays\""
     },
     {
       "ticker": "NVDA",
@@ -380,7 +380,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia delays quarterly report over Huang\u2019s affair\""
+      "move_reason": "News: \"Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid Ch...\""
     },
     {
       "ticker": "OSCR",
@@ -817,12 +817,12 @@ window.theBriefMovers = {
       "signals": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.8 (cheap on absolute basis)"
+        "Forward P/E 7.7 (cheap on absolute basis)"
       ],
       "reasons": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.8 (cheap on absolute basis)"
+        "Forward P/E 7.7 (cheap on absolute basis)"
       ],
       "tags": [
         "news-flow",
