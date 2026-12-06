@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-06T03:33:49.604950+00:00",
+  "generated_at": "2026-12-06T12:39:25.281610+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Delivery Is Becoming a Sales Driver for Dollar General\""
+      "move_reason": "News: \"3 US Defensive Stocks With Strong Balance Sheets for Higher Rates\""
     },
     {
       "ticker": "TPL",
@@ -117,7 +117,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave\u2019s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings\""
+      "move_reason": "News: \"1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking\""
     },
     {
       "ticker": "NBIS",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Businesses That Get Better as They Get Bigger. I\u2019d Hold Them for a Decade.\""
+      "move_reason": "News: \"Democrats Just Swept Congress \u2014 Here's What It Means for Marijuana Stocks in 2027\""
     },
     {
       "ticker": "AMD",
@@ -250,6 +250,18 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
+      "ticker": "META",
+      "name": "META",
+      "price": 617.9,
+      "change_pct": -1.53,
+      "volume_ratio": 0.96,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": ""
+    },
+    {
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF",
       "price": 728.08,
@@ -266,18 +278,6 @@ window.theBriefMovers = {
       "price": 109.2,
       "change_pct": -1.28,
       "volume_ratio": 1.11,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
-      "ticker": "VWRP.L",
-      "name": "VWRP.L",
-      "price": 140.82,
-      "change_pct": -1.12,
-      "volume_ratio": 1.0,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -320,7 +320,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave\u2019s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings\""
+      "move_reason": "News: \"1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking\""
     },
     {
       "ticker": "DG",
@@ -332,7 +332,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Delivery Is Becoming a Sales Driver for Dollar General\""
+      "move_reason": "News: \"3 US Defensive Stocks With Strong Balance Sheets for Higher Rates\""
     },
     {
       "ticker": "GEV",
@@ -380,7 +380,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Businesses That Get Better as They Get Bigger. I\u2019d Hold Them for a Decade.\""
+      "move_reason": "News: \"Democrats Just Swept Congress \u2014 Here's What It Means for Marijuana Stocks in 2027\""
     },
     {
       "ticker": "OSCR",
@@ -817,12 +817,12 @@ window.theBriefMovers = {
       "signals": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.8 (cheap on absolute basis)"
+        "Forward P/E 7.7 (cheap on absolute basis)"
       ],
       "reasons": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.8 (cheap on absolute basis)"
+        "Forward P/E 7.7 (cheap on absolute basis)"
       ],
       "tags": [
         "news-flow",
