@@ -1,16 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-05T22:45:41+00:00",
+  "generated_at": "2026-12-06T03:33:49+00:00",
   "by_date": {
-    "2026-12-05": [
-      {
-        "ticker": "ALP",
-        "date": "2026-12-05",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-07": [
       {
         "ticker": "ALZN",

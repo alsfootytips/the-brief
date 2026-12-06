@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-05T22:45:41.217987+00:00",
+  "generated_at": "2026-12-06T03:33:49.776167+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": -0.99,
@@ -55,7 +55,7 @@ window.theBriefFundamentals = {
       "trailing_pe": null,
       "forward_pe": -33.392025,
       "price_to_sales": 13.596461,
-      "price_to_book": 2.4209876,
+      "price_to_book": 2.422199,
       "enterprise_to_ebitda": 62.799,
       "profit_margin": 0.05685,
       "gross_margin": 0.75998,
@@ -164,8 +164,8 @@ window.theBriefFundamentals = {
         "sell_delta": 0
       },
       "insider_recent_90d": {
-        "buys": 8,
-        "sells": 2,
+        "buys": 5,
+        "sells": 5,
         "total": 10
       }
     },
@@ -179,7 +179,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 99.48,
       "realized_vol_30d_pct": 2.92,
       "trailing_pe": 7.37561,
-      "forward_pe": 7.738977,
+      "forward_pe": 7.8271813,
       "price_to_sales": 1.648792,
       "price_to_book": 2.1473205,
       "enterprise_to_ebitda": 3.062,
@@ -355,7 +355,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 136.26,
       "realized_vol_30d_pct": 7.52,
       "trailing_pe": 96.397446,
-      "forward_pe": 25.577368,
+      "forward_pe": 25.622822,
       "price_to_sales": 16.433365,
       "price_to_book": 10.818446,
       "enterprise_to_ebitda": 65.812,
@@ -439,7 +439,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 37.16,
       "realized_vol_30d_pct": 2.72,
       "trailing_pe": 17.944157,
-      "forward_pe": 16.603977,
+      "forward_pe": 16.480848,
       "price_to_sales": 0.68390846,
       "price_to_book": 3.2817137,
       "enterprise_to_ebitda": 12.144,
@@ -466,7 +466,7 @@ window.theBriefFundamentals = {
         "sell_delta": 0
       },
       "insider_recent_90d": {
-        "buys": 4,
+        "buys": 3,
         "sells": 3,
         "total": 10
       }
@@ -480,7 +480,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -16.58,
       "return_52w_low": 58.58,
       "realized_vol_30d_pct": 5.27,
-      "trailing_pe": 51.972218,
+      "trailing_pe": 59.26244,
       "forward_pe": 30.145344,
       "price_to_sales": 2.6461413,
       "price_to_book": 9.362623,
@@ -523,7 +523,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 28.15,
       "realized_vol_30d_pct": 4.59,
       "trailing_pe": 20.613546,
-      "forward_pe": 29.925533,
+      "forward_pe": 30.315819,
       "price_to_sales": 4.7188125,
       "price_to_book": 18.258493,
       "enterprise_to_ebitda": 38.906,

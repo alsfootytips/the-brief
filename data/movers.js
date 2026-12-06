@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-05T22:45:41.088062+00:00",
+  "generated_at": "2026-12-06T03:33:49.604950+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "SEC filing (8-K) just dropped \u2014 material disclosure likely behind move."
+      "move_reason": "News: \"Delivery Is Becoming a Sales Driver for Dollar General\""
     },
     {
       "ticker": "TPL",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia faces major governance and financial transparency risk\""
+      "move_reason": "News: \"3 Businesses That Get Better as They Get Bigger. I\u2019d Hold Them for a Decade.\""
     },
     {
       "ticker": "AMD",
@@ -153,7 +153,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time t...\""
+      "move_reason": "News: \"AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today\""
     },
     {
       "ticker": "GEV",
@@ -250,18 +250,6 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "META",
-      "name": "META",
-      "price": 617.9,
-      "change_pct": -1.53,
-      "volume_ratio": 0.96,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
       "ticker": "SPY",
       "name": "SPDR S&P 500 ETF",
       "price": 728.08,
@@ -283,6 +271,18 @@ window.theBriefMovers = {
       "is_sector": false,
       "market_state": null,
       "move_reason": ""
+    },
+    {
+      "ticker": "VWRP.L",
+      "name": "VWRP.L",
+      "price": 140.82,
+      "change_pct": -1.12,
+      "volume_ratio": 1.0,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": ""
     }
   ],
   "watchlist": [
@@ -296,7 +296,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time t...\""
+      "move_reason": "News: \"AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today\""
     },
     {
       "ticker": "APA",
@@ -332,7 +332,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "SEC filing (8-K) just dropped \u2014 material disclosure likely behind move."
+      "move_reason": "News: \"Delivery Is Becoming a Sales Driver for Dollar General\""
     },
     {
       "ticker": "GEV",
@@ -356,7 +356,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Autocallable ETFs: 15% Yields, But What's the Catch?\""
+      "move_reason": "News: \"IWM Charges 0.19% for Small Caps. BNY Sells a 600-Stock Small-Cap ETF for 0.04%, and It Ho...\""
     },
     {
       "ticker": "NBIS",
@@ -380,7 +380,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia faces major governance and financial transparency risk\""
+      "move_reason": "News: \"3 Businesses That Get Better as They Get Bigger. I\u2019d Hold Them for a Decade.\""
     },
     {
       "ticker": "OSCR",
@@ -676,33 +676,6 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
-      "ticker": "OSCR",
-      "name": "Oscar Health",
-      "price": 25.11,
-      "change_pct": -2.06,
-      "score": 7.0,
-      "signals": [
-        "2 news items in the last 3 days",
-        "1 SEC filing in the last 7 days",
-        "8 insider buys vs 2 sells (last 90 days)",
-        "Forward P/E 10.1 (cheap on absolute basis)"
-      ],
-      "reasons": [
-        "2 news items in the last 3 days",
-        "1 SEC filing in the last 7 days",
-        "8 insider buys vs 2 sells (last 90 days)",
-        "Forward P/E 10.1 (cheap on absolute basis)"
-      ],
-      "tags": [
-        "news-flow",
-        "filing",
-        "insider-buying",
-        "cheap"
-      ],
-      "narrative": "<strong>OSCR</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLV"
-    },
-    {
       "ticker": "DG",
       "name": "Dollar General",
       "price": 137.89,
@@ -844,12 +817,12 @@ window.theBriefMovers = {
       "signals": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.7 (cheap on absolute basis)"
+        "Forward P/E 7.8 (cheap on absolute basis)"
       ],
       "reasons": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.7 (cheap on absolute basis)"
+        "Forward P/E 7.8 (cheap on absolute basis)"
       ],
       "tags": [
         "news-flow",
@@ -879,6 +852,27 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>GEV</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLI"
+    },
+    {
+      "ticker": "OSCR",
+      "name": "Oscar Health",
+      "price": 25.11,
+      "change_pct": -2.06,
+      "score": 3.5,
+      "signals": [
+        "1 SEC filing in the last 7 days",
+        "Forward P/E 10.1 (cheap on absolute basis)"
+      ],
+      "reasons": [
+        "1 SEC filing in the last 7 days",
+        "Forward P/E 10.1 (cheap on absolute basis)"
+      ],
+      "tags": [
+        "filing",
+        "cheap"
+      ],
+      "narrative": "<strong>OSCR</strong> just filed material disclosures with the SEC.",
+      "sector_etf": "XLV"
     },
     {
       "ticker": "AMD",

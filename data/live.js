@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-05T22:45:41.091240+00:00",
+  "generated_at": "2026-12-06T03:33:49.608995+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -5.49,
       "price": 12.74,
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:45:41.089405+00:00",
+      "timestamp": "2026-12-06T03:33:49.606856+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -5.18,
       "price": 645.03,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T22:45:41.089403+00:00",
+      "timestamp": "2026-12-06T03:33:49.606853+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": -11.25,
       "price": 133.63,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T22:45:41.089401+00:00",
+      "timestamp": "2026-12-06T03:33:49.606851+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": -14.03,
       "price": 98.73,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T22:45:41.089399+00:00",
+      "timestamp": "2026-12-06T03:33:49.606848+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -56,7 +56,7 @@ window.theBriefLive = {
       "change_pct": -8.39,
       "price": 770.77,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T22:45:41.089392+00:00",
+      "timestamp": "2026-12-06T03:33:49.606840+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -68,7 +68,7 @@ window.theBriefLive = {
       "change_pct": -14.94,
       "price": 46.46,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T22:45:41.089390+00:00",
+      "timestamp": "2026-12-06T03:33:49.606836+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -80,7 +80,7 @@ window.theBriefLive = {
       "change_pct": -10.07,
       "price": 441.1,
       "is_watchlist": true,
-      "timestamp": "2026-12-05T22:45:41.089384+00:00",
+      "timestamp": "2026-12-06T03:33:49.606829+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -88,79 +88,171 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "airo group holdings COO sells $25,784 in stock to cover taxes",
+      "headline": "Is the tech sell-off creating buying opportunities? UBS highlights key risks",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294",
+      "url": "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:30:59+00:00",
+      "timestamp": "2026-12-06T03:01:15+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Teladoc Health officer sells $2,118 in stock to cover taxes",
+      "headline": "Ciena CEO Gary Smith sells $859,935 in company stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/teladoc-health-officer-sells-2118-in-stock-to-cover-taxes-93CH-5069283",
+      "url": "https://www.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sells-859935-in-company-stock-93CH-5069390",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:16:14+00:00",
+      "timestamp": "2026-12-06T02:30:55+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Teladoc Health executive sells $57,023 in common stock",
+      "headline": "Standard Chartered hit by digital banking outages across Asia and Africa",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/teladoc-health-executive-sells-57023-in-common-stock-93CH-5069282",
+      "url": "https://www.investing.com/news/company-news/standard-chartered-hit-by-digital-banking-outages-across-asia-and-africa-5069384",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:15:50+00:00",
+      "timestamp": "2026-12-06T02:23:22+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Teladoc Health CEO Charles Divita sells $142,037 in company stock",
+      "headline": "Imperial Petroleum earnings beat by $0.57, revenue topped estimates",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/teladoc-health-ceo-charles-divita-sells-142037-in-company-stock-93CH-5069269",
+      "url": "https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:01:47+00:00",
+      "timestamp": "2026-12-06T02:11:29+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Teladoc Health executive Carlos Nueno sells $140,000 in common stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/teladoc-health-executive-carlos-nueno-sells-140000-in-common-stock-93CH-5069268",
+      "headline": "Eight killed after militants take hostages at Barrick mine in Pakistan",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:01:23+00:00",
+      "timestamp": "2026-12-06T01:44:47+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Oklo CFO sells $370,189 in common stock",
+      "headline": "China\u2019s leading fund managers diversify beyond AI after sharp tech selloff",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/oklo-cfo-sells-370189-in-common-stock-93CH-5069267",
+      "url": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:01:01+00:00",
+      "timestamp": "2026-12-06T01:43:35+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "3 Businesses That Get Better as They Get Bigger. I\u2019d Hold Them for a Decade.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=08cbd0f4aa48da9cbad8f62ec0c867401ca4972c0d996d0cbb6cd228b36645ff",
+      "is_watchlist": true,
+      "timestamp": "2026-12-06T01:35:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7f12171700cc4b4c72b35db0ab218df9fc6a00aee7989c222793ed71a841bc40",
+      "is_watchlist": true,
+      "timestamp": "2026-12-06T01:25:02+00:00",
+      "relevance_score": 3.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-06T01:22:17+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Pentagon seeks $45bn to replenish munitions as Hegseth pushes $1.5T budget",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/pentagon-seeks-45bn-to-replenish-munitions-as-hegseth-pushes-15t-budget-5069368",
+      "is_watchlist": false,
+      "timestamp": "2026-12-06T01:07:21+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Karat Packaging CEO Alan Yu buys $1.14M in company stock",
+      "headline": "Exodus Movement CFO sells $19,345 in common stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/karat-packaging-ceo-alan-yu-buys-114m-in-company-stock-93CH-5069266",
+      "url": "https://www.investing.com/news/insider-trading-news/exodus-movement-cfo-sells-19345-in-common-stock-93CH-5069364",
       "is_watchlist": false,
-      "timestamp": "2026-12-05T22:00:52+00:00",
+      "timestamp": "2026-12-06T01:01:08+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Here's What Would Get Me off the Sidelines on Palantir Stock",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=daf66394aa861d4c2f8d9d1cc0d4b15fe66d9866a223c0db0448ab034613f373",
+      "is_watchlist": true,
+      "timestamp": "2026-12-06T01:01:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Matthews International officer sells $266,892 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/matthews-international-officer-sells-266892-in-stock-93CH-5069363",
+      "is_watchlist": false,
+      "timestamp": "2026-12-06T01:00:57+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US defense chief presses for massive Pentagon spending boost - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-06T00:25:18+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=39e906cd6e337bfe8a0835d26f57ff562da93a701fe0efb3921320591970e02d",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T23:15:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -175,29 +267,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Nvidia faces major governance and financial transparency risk",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=751d4caeb6c70c5c9181b9122ca2be554434281e1baf55fa5f4f7ab00e124c1c",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T21:51:33+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Teladoc Health officer Fernando Rodrigues sells $117,810 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/teladoc-health-officer-fernando-rodrigues-sells-117810-in-stock-93CH-5069256",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T21:45:59+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
       "source": "CNBC Top",
@@ -206,30 +275,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-05T21:33:46+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Better AI Stock: Anthropic vs. Nvidia",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4bc4758d3c8973457298d14f9651c66b4867598f5609d12c58ed4d17b8765f69",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T21:30:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Lucid\u2019s Deliveries Slipped. Gravity Gave Investors an Intriguing Silver Lining.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f4eebf4df98ddc40872f12cbe198b2b663f9db08ec8d7e100d9f041e8a24d7b5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T21:25:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -367,35 +412,12 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T18:58:12+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "OXY",
       "headline": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be \u201cRun by Monkeys\u201d",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=406aa12e38cb8167025bca40d65da0db5727d2c9ada435b904e1cf05fc03568f",
       "is_watchlist": true,
       "timestamp": "2026-12-05T18:17:07+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=326db96cf7d8ee86a95c90f701863f390846a002d4991de69c8e3562b8ec014f",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T18:08:52+00:00",
       "relevance_score": 3.5,
       "relevance_tier": "medium",
       "relevance_label": "Watchlist"
@@ -424,14 +446,15 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Anthropic, OpenAI to speed up migration to post-quantum cryptography",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4679772-anthropic-openai-ready-post-quantum-cryptography?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T17:52:57+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
+      "ticker": "IWM",
+      "headline": "IWM Charges 0.19% for Small Caps. BNY Sells a 600-Stock Small-Cap ETF for 0.04%, and It Holds Under $100 Million",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=45160e3ecfcc6649ce25b7259317e36a9353b49d9640c4e19379565c1e57029c",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T17:33:52+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -473,17 +496,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Saudi-led coalition launches response as Houthis threaten Riyadh sites - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T16:15:22+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
@@ -491,21 +503,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-05T16:01:00+00:00",
       "relevance_score": -4.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Iran"
-      ],
-      "ticker": null,
-      "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-05T15:23:42+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -543,34 +540,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T14:03:48+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "AI notetakers are spreading at work. The legal risks are growing",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
       "is_watchlist": false,
       "timestamp": "2026-12-05T14:00:01+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "State Department's new passport agencies \u2014 its first in over a decade \u2014 may save money for last-minute travelers",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-05T13:35:01+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -656,6 +631,17 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": null,
+      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T12:26:28+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
       "ticker": "CRWV",
       "headline": "CoreWeave Sees Under $5 Billion in New Capital Needed for 2027 Backlog as AI Prices Rise",
       "source": "Yahoo",
@@ -665,6 +651,17 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T12:00:01+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -685,6 +682,18 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=b2998194a3147d34ae0df0aef80fe5d9dab5651ad9fad221f1159551a6b32026",
       "is_watchlist": true,
       "timestamp": "2026-12-05T10:20:55+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "2027 S&P 500 Outlook: We've Been Spoiled",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=6f69446539aab24a566d8739a011aea4734d3c475da5c3c40b8e700a1859ae85",
+      "is_watchlist": true,
+      "timestamp": "2026-12-05T08:30:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -783,6 +792,17 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "The Path: A mother's fight to treat Angelman Syndrome",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-05T00:25:32+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -1076,18 +1096,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "IWM",
-      "headline": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=7474ff7d52c11d4f75ef0601c1e37afc1c9e77e241438028ff17363f79ca798b",
-      "is_watchlist": true,
-      "timestamp": "2026-12-04T13:41:40+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Wall Street to launch all-night share trading",
       "source": "BBC Business",
@@ -1108,18 +1116,6 @@ window.theBriefLive = {
       "relevance_score": 3.0,
       "relevance_tier": "medium",
       "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "Defensives Lead Sectors Friday As Cyclicals Trail",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=387ac85329b7fc4232559b174fda668b04e55d7eacfccc65b64caef0d262c966",
-      "is_watchlist": true,
-      "timestamp": "2026-12-04T12:00:22+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -1211,30 +1207,6 @@ window.theBriefLive = {
       "relevance_score": 6.0,
       "relevance_tier": "high",
       "relevance_label": "SEC Filing"
-    },
-    {
-      "type": "news",
-      "ticker": "OSCR",
-      "headline": "Can Oscar Health Balance Membership Growth With Tighter CMS Rules?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=541cbbde57ab3188b9f90ba14e2cbfd270228418865a22e5c864b1e6567eadad",
-      "is_watchlist": true,
-      "timestamp": "2026-12-02T16:45:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "OSCR",
-      "headline": "The Unshrinking Of Obamacare \u2014 Or Trumpcare: What The Blue Wave Means For Healthcare",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=19f397101fa94866e33d24a0b572885ea8ffcd7b2c04cd6ee38c7f035f7f9a11",
-      "is_watchlist": true,
-      "timestamp": "2026-12-02T16:23:16+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
