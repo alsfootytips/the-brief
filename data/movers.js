@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-06T12:39:25.281610+00:00",
+  "generated_at": "2026-12-06T20:57:26.642860+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 US Defensive Stocks With Strong Balance Sheets for Higher Rates\""
+      "move_reason": "News: \"Dollar General admits an important pricing problem\""
     },
     {
       "ticker": "TPL",
@@ -117,7 +117,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking\""
+      "move_reason": "News: \"Applied Digital Is \u201cExistentially Tied\u201d to CoreWeave, Warns Ed Zitron. It Needs $10 Billio...\""
     },
     {
       "ticker": "NBIS",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Democrats Just Swept Congress \u2014 Here's What It Means for Marijuana Stocks in 2027\""
+      "move_reason": "News: \"2 Healthcare Stocks That Keep Raising Guidance \u2014 and Why Many Investors Keep Ignoring Them\""
     },
     {
       "ticker": "AMD",
@@ -153,7 +153,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today\""
+      "move_reason": "News: \"Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a Bigger Threat Than Lo...\""
     },
     {
       "ticker": "GEV",
@@ -262,22 +262,23 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "price": 728.08,
-      "change_pct": -1.5,
-      "volume_ratio": 1.18,
-      "is_watchlist": false,
-      "is_index": true,
-      "is_sector": false,
-      "move_reason": ""
-    },
-    {
       "ticker": "VUAG.L",
       "name": "VUAG.L",
       "price": 109.2,
       "change_pct": -1.28,
       "volume_ratio": 1.11,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": ""
+    },
+    {
+      "ticker": "VWRP.L",
+      "name": "VWRP.L",
+      "price": 140.82,
+      "change_pct": -1.12,
+      "volume_ratio": 1.0,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -296,7 +297,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today\""
+      "move_reason": "News: \"Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a Bigger Threat Than Lo...\""
     },
     {
       "ticker": "APA",
@@ -320,7 +321,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking\""
+      "move_reason": "News: \"Applied Digital Is \u201cExistentially Tied\u201d to CoreWeave, Warns Ed Zitron. It Needs $10 Billio...\""
     },
     {
       "ticker": "DG",
@@ -332,7 +333,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 US Defensive Stocks With Strong Balance Sheets for Higher Rates\""
+      "move_reason": "News: \"Dollar General admits an important pricing problem\""
     },
     {
       "ticker": "GEV",
@@ -380,7 +381,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Democrats Just Swept Congress \u2014 Here's What It Means for Marijuana Stocks in 2027\""
+      "move_reason": "News: \"2 Healthcare Stocks That Keep Raising Guidance \u2014 and Why Many Investors Keep Ignoring Them\""
     },
     {
       "ticker": "OSCR",
@@ -483,16 +484,6 @@ window.theBriefMovers = {
       "price": 654.41,
       "change_pct": -2.64,
       "volume_ratio": 1.15,
-      "is_watchlist": false,
-      "is_index": true,
-      "is_sector": false
-    },
-    {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "price": 728.08,
-      "change_pct": -1.5,
-      "volume_ratio": 1.18,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false
