@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-06T20:57:26.840625+00:00",
+  "generated_at": "2026-12-07T02:21:27.358335+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -511,7 +511,7 @@ window.theBriefPicks = {
       "change_pct_today": -8.39,
       "name": "GE Vernova",
       "news_count": 3,
-      "days_elapsed": 207,
+      "days_elapsed": 208,
       "days_remaining": null
     },
     {
@@ -544,7 +544,7 @@ window.theBriefPicks = {
       "change_pct_today": -5.18,
       "name": "Quanta Services",
       "news_count": 3,
-      "days_elapsed": 207,
+      "days_elapsed": 208,
       "days_remaining": null
     },
     {
@@ -577,7 +577,7 @@ window.theBriefPicks = {
       "change_pct_today": -3.97,
       "name": "PLTR",
       "news_count": 0,
-      "days_elapsed": 207,
+      "days_elapsed": 208,
       "days_remaining": null
     },
     {

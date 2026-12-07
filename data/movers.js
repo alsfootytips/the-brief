@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-06T20:57:26.642860+00:00",
+  "generated_at": "2026-12-07T02:21:27.160197+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -46,7 +46,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"APA (APA) Up 4% Since Last Earnings Report: Can It Continue?\""
+      "move_reason": ""
     },
     {
       "ticker": "XLRE",
@@ -91,7 +91,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Mixed Late Afternoon\""
+      "move_reason": "News: \"2026 In Review - Mr. Market 'I'll Stay With You'\""
     },
     {
       "ticker": "TTD",
@@ -117,7 +117,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Applied Digital Is \u201cExistentially Tied\u201d to CoreWeave, Warns Ed Zitron. It Needs $10 Billio...\""
+      "move_reason": "News: \"Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NB...\""
     },
     {
       "ticker": "NBIS",
@@ -129,7 +129,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"5 Most Popular AI Infrastructure Stocks Among Hedge Funds\""
+      "move_reason": "News: \"Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NB...\""
     },
     {
       "ticker": "NVDA",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"2 Healthcare Stocks That Keep Raising Guidance \u2014 and Why Many Investors Keep Ignoring Them\""
+      "move_reason": "News: \"Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.\""
     },
     {
       "ticker": "AMD",
@@ -153,7 +153,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a Bigger Threat Than Lo...\""
+      "move_reason": "News: \"$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329\""
     },
     {
       "ticker": "GEV",
@@ -262,23 +262,22 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "price": 728.08,
+      "change_pct": -1.5,
+      "volume_ratio": 1.18,
+      "is_watchlist": false,
+      "is_index": true,
+      "is_sector": false,
+      "move_reason": ""
+    },
+    {
       "ticker": "VUAG.L",
       "name": "VUAG.L",
       "price": 109.2,
       "change_pct": -1.28,
       "volume_ratio": 1.11,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
-      "ticker": "VWRP.L",
-      "name": "VWRP.L",
-      "price": 140.82,
-      "change_pct": -1.12,
-      "volume_ratio": 1.0,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -297,7 +296,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a Bigger Threat Than Lo...\""
+      "move_reason": "News: \"$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329\""
     },
     {
       "ticker": "APA",
@@ -309,7 +308,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"APA (APA) Up 4% Since Last Earnings Report: Can It Continue?\""
+      "move_reason": ""
     },
     {
       "ticker": "CRWV",
@@ -321,7 +320,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Applied Digital Is \u201cExistentially Tied\u201d to CoreWeave, Warns Ed Zitron. It Needs $10 Billio...\""
+      "move_reason": "News: \"Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NB...\""
     },
     {
       "ticker": "DG",
@@ -357,7 +356,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"IWM Charges 0.19% for Small Caps. BNY Sells a 600-Stock Small-Cap ETF for 0.04%, and It Ho...\""
+      "move_reason": "News: \"2026 In Review - Mr. Market 'I'll Stay With You'\""
     },
     {
       "ticker": "NBIS",
@@ -369,7 +368,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"5 Most Popular AI Infrastructure Stocks Among Hedge Funds\""
+      "move_reason": "News: \"Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NB...\""
     },
     {
       "ticker": "NVDA",
@@ -381,7 +380,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"2 Healthcare Stocks That Keep Raising Guidance \u2014 and Why Many Investors Keep Ignoring Them\""
+      "move_reason": "News: \"Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.\""
     },
     {
       "ticker": "OSCR",
@@ -405,7 +404,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "SEC filing (8-K) just dropped \u2014 material disclosure likely behind move."
+      "move_reason": "News: \"David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be \u201cRun by Monkeys\u201d\""
     },
     {
       "ticker": "PWR",
@@ -453,7 +452,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Mixed Late Afternoon\""
+      "move_reason": "News: \"2026 In Review - Mr. Market 'I'll Stay With You'\""
     }
   ],
   "indices": [
@@ -484,6 +483,16 @@ window.theBriefMovers = {
       "price": 654.41,
       "change_pct": -2.64,
       "volume_ratio": 1.15,
+      "is_watchlist": false,
+      "is_index": true,
+      "is_sector": false
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "price": 728.08,
+      "change_pct": -1.5,
+      "volume_ratio": 1.18,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false
@@ -808,12 +817,12 @@ window.theBriefMovers = {
       "signals": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.7 (cheap on absolute basis)"
+        "Forward P/E 7.8 (cheap on absolute basis)"
       ],
       "reasons": [
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.7 (cheap on absolute basis)"
+        "Forward P/E 7.8 (cheap on absolute basis)"
       ],
       "tags": [
         "news-flow",
