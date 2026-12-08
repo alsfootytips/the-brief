@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-08T01:24:24+00:00",
+  "generated_at": "2026-12-08T07:22:10+00:00",
   "by_date": {
     "2026-12-08": [
       {
