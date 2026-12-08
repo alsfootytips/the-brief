@@ -1,17 +1,238 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-08T22:50:00.939652+00:00",
+  "generated_at": "2026-12-08T23:33:45.453677+00:00",
   "events": [
     {
       "type": "mover",
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "change_pct": 7.8,
-      "price": 15.3,
+      "change_pct": 7.49,
+      "price": 15.25,
       "is_watchlist": true,
-      "timestamp": "2026-12-08T22:50:00.798702+00:00",
+      "timestamp": "2026-12-08T23:33:45.451034+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. crude stockpiles rose 2.2M barrels last week, API says",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680578-u-s-crude-stockpiles-rose-2_2m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:30:25+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:26:02+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:24:53+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Lululemon says it will exit footwear category, reports declining sales",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:19:51+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Elanco upgraded, Zoetis downgraded at Morgan Stanley",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:17:22+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Congress scrambles to avoid government shutdown looming days away",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:16:52+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Park Dental Partners CFO sells $18,469 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:15:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Kinder Morgan sees 2027 capex up, adjusted EPS down, dividend rising by a penny",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680576-kinder-morgan-sees-2027-capex-up-adjusted-eps-down-dividend-rising-by-a-penny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:15:54+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Workday president Robert Enslin sells $2.9M in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/workday-president-robert-enslin-sells-29m-in-company-stock-93CH-5075020",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:15:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Zeff Capital sells $139,132 of Butler National stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/zeff-capital-sells-139132-of-butler-national-stock-93CH-5075019",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:15:49+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:15:00+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Earnings call transcript: Navan tops Q3 2026 estimates, shares jump after hours",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:12:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Earnings call transcript: Synopsys tops Q4 2026 forecasts, shares jump after hours",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-93CH-5075008",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:12:33+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Earnings call transcript: Veru narrows loss in Q4 2026 as obesity trial advances",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-veru-narrows-loss-in-q4-2026-as-obesity-trial-advances-93CH-5075006",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:08:22+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Ryan Specialty general counsel sells $4.48 million in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/ryan-specialty-general-counsel-sells-448-million-in-stock-93CH-5075000",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:04:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Nordicus outlines 2030 strategy to expand Nordic biotech pipeline",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/company-news/nordicus-outlines-2030-strategy-to-expand-nordic-biotech-pipeline-93CH-5074999",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:04:28+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680577-samsung-to-acquire-modexus-solutions-for-14_5b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:00:13+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Here are the major earnings before the open Wednesday",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680370-here-are-the-major-earnings-before-the-open-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T23:00:06+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T22:56:25+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Academy Sports raises FY2026 outlook to $6.33B-$6.39B in net sales and authorizes new $1B buyback",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680575-academy-sports-raises-fy2026-outlook-to-6_33b-6_39b-in-net-sales-and-authorizes-new-1b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T22:56:24+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -27,177 +248,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Nu Holdings approves new $2B share repurchase program",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680574-nu-holdings-approves-new-2b-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:42:57+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Northrop Grumman wins $134M deal for EA-18, P-8A aircraft support work",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680572-northrop-grumman-wins-134m-deal-for-ea-18-p-8a-aircraft-support-work?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:41:17+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Gold price seen struggling for 3-6 more months amid Fed tightening, Metals Focus says",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680560-gold-price-seen-struggling-for-3minus-6-more-months-amid-fed-tightening-metals-focus-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:40:55+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Lululemon says it will exit footwear category, reports declining sales",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:40:47+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "J.M. Smucker announces pricing terms for debt tender offers",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680573-j-m-smucker-announces-pricing-terms-for-debt-tender-offers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:40:04+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "is_watchlist": false,
       "timestamp": "2026-12-08T22:38:45+00:00",
       "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "V2X Aerospace lands 10-year, $500M contract for Air Force aircraft fleet",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680571-v2x-aerospace-lands-10-year-500m-contract-for-air-force-aircraft-fleet?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:36:07+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "AMD appoints Mark Papermaster as president and CTO, Forrest Norrod to retire",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/sec-filings/amd-appoints-mark-papermaster-as-president-and-cto-forrest-norrod-to-retire-93CH-5074937",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:32:13+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:32:05+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Equinox Gold at John Tumazos conference: growth story meets execution test",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/transcripts/equinox-gold-at-john-tumazos-conference-growth-story-meets-execution-test-93CH-5074936",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:31:49+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Byline Bancorp announces 3M share buyback plan",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680567-byline-bancorp-announces-3m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:31:37+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Fairmount Funds buys $10M in Crescent Biopharma stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/fairmount-funds-buys-10m-in-crescent-biopharma-stock-93CH-5074935",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:30:48+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "EverQuote CFO sells $446,600 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/everquote-cfo-sells-446600-in-company-stock-93CH-5074934",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:30:45+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Gold Royalty at John Tumazos conference: growth paid for, cash flow ahead",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/transcripts/gold-royalty-at-john-tumazos-conference-growth-paid-for-cash-flow-ahead-93CH-5074933",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:30:39+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Brookdale Senior Living stock falls after November occupancy disappoints",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/brookdale-senior-living-stock-falls-after-november-occupancy-disappoints-5074928",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:30:29+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Stocks rise along with tech shares; US dollar up before Fed decision",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:30:22+00:00",
-      "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {
@@ -221,6 +277,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-08T22:24:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T22:20:09+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -264,17 +332,6 @@ window.theBriefLive = {
       "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-08T22:00:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T21:57:43+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -326,6 +383,17 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": null,
+      "headline": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T21:43:23+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
       "ticker": "NVDA",
       "headline": "AutoZone, Inc. Q1 2027 Earnings Call Summary",
       "source": "Yahoo",
@@ -347,28 +415,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Congress scrambles to avoid government shutdown looming days away",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T21:38:30+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T21:30:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -460,17 +506,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T20:29:54+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Why we're raising our J&J price target \u2014 plus, Boeing's latest deliveries",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
@@ -550,17 +585,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "White House communications director Steven Cheung to step down",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T19:52:18+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
@@ -619,29 +643,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T18:41:11+00:00",
-      "relevance_score": 4.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T18:33:07+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
       "source": "NPR Business",
       "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
@@ -660,6 +661,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-08T18:25:02+00:00",
       "relevance_score": 3.5,
       "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "My Market Outlook For 2027: More Bearish Than Most",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=c685bbd020ad98da96a5bef9c63687a50505a1898a8f125ea3d0453874e49a11",
+      "is_watchlist": true,
+      "timestamp": "2026-12-08T18:17:03+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
       "relevance_label": "Watchlist"
     },
     {
@@ -734,22 +747,6 @@ window.theBriefLive = {
       "relevance_label": "Watchlist"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Bessent",
-        "Iran"
-      ],
-      "ticker": null,
-      "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-      "is_watchlist": true,
-      "timestamp": "2026-12-08T16:58:06+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
       "type": "news",
       "ticker": "OXY",
       "headline": "Top Investing Lessons Learned from Warren Buffett",
@@ -806,6 +803,29 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "TPL",
+      "headline": "S&P 500 Gap-Down Stocks in Today's Session",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=b462ea9f1e8ddbfbdb585e84c7f4b740b264f78e53e60856731af68e4d6442fe",
+      "is_watchlist": true,
+      "timestamp": "2026-12-08T15:36:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-08T15:16:12+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -969,18 +989,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-08T11:13:22+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "It's All Fun And Games Until...",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=df4445b0db542a09ae0ce16f2f03b3082c7e18b7c481c3f371094a0647a781a4",
-      "is_watchlist": true,
-      "timestamp": "2026-12-08T10:58:54+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",

@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-08T22:50:00+00:00",
+  "generated_at": "2026-12-08T23:33:45+00:00",
   "by_date": {
     "2026-12-08": [
       {
@@ -359,7 +359,7 @@ window.theBriefEarnings = {
       {
         "ticker": "CULP",
         "date": "2026-12-09",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": -0.0204,
         "revenue_estimate": 55052460,
         "is_watchlist": false
@@ -1079,7 +1079,7 @@ window.theBriefEarnings = {
       {
         "ticker": "GNSS",
         "date": "2026-12-15",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 0.0714,
         "revenue_estimate": 18699996,
         "is_watchlist": false
@@ -1135,7 +1135,7 @@ window.theBriefEarnings = {
       {
         "ticker": "WOR",
         "date": "2026-12-15",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 0.7171,
         "revenue_estimate": 359545254,
         "is_watchlist": false
