@@ -1,200 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-07T11:55:43+00:00",
+  "generated_at": "2026-12-08T00:59:18+00:00",
   "by_date": {
-    "2026-12-07": [
-      {
-        "ticker": "ALZN",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": -0.2346,
-        "revenue_estimate": 0,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ARQQ",
-        "date": "2026-12-07",
-        "hour": "amc",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ASGI",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BCV",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CAL",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": 0.6397,
-        "revenue_estimate": 809110323,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "COE",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CPZ",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CUPR",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "DBI",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": 0.2475,
-        "revenue_estimate": 768226200,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ECF",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GENC",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": 0.1734,
-        "revenue_estimate": 26826000,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GME",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": 0.298,
-        "revenue_estimate": 779332836,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GWLL",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HQH",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "MOMO",
-        "date": "2026-12-07",
-        "hour": "bmo",
-        "eps_estimate": 1.3668,
-        "revenue_estimate": 2488232543,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NMEX",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ODC",
-        "date": "2026-12-07",
-        "hour": "amc",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PLAY",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": -1.4563,
-        "revenue_estimate": 457148424,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PPYA",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SGU",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "TOL",
-        "date": "2026-12-07",
-        "hour": "amc",
-        "eps_estimate": 4.9526,
-        "revenue_estimate": 3550402904,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "VIRC",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": -0.1224,
-        "revenue_estimate": 50490000,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "VNCE",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": 0.3621,
-        "revenue_estimate": 96251280,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "YQ",
-        "date": "2026-12-07",
-        "hour": "",
-        "eps_estimate": -0.0206,
-        "revenue_estimate": 108325100,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-08": [
       {
         "ticker": "ALOT",
@@ -1087,7 +893,7 @@ window.theBriefEarnings = {
       {
         "ticker": "KMTS",
         "date": "2026-12-14",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": -0.6164,
         "revenue_estimate": 32729984,
         "is_watchlist": false
@@ -1127,7 +933,7 @@ window.theBriefEarnings = {
       {
         "ticker": "ORCL",
         "date": "2026-12-14",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 1.9338,
         "revenue_estimate": 21747851113,
         "is_watchlist": false
@@ -1881,6 +1687,56 @@ window.theBriefEarnings = {
       {
         "ticker": "VPLM",
         "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-22": [
+      {
+        "ticker": "CRZY",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EFR",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ENGN",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": -0.472,
+        "revenue_estimate": 0,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EPAC",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": 0.3502,
+        "revenue_estimate": 170217600,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JHS",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MBAI",
+        "date": "2026-12-22",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
