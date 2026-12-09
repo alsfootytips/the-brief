@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-09T06:18:15.838509+00:00",
+  "generated_at": "2026-12-09T07:58:19.081958+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 7.16,
       "price": 15.21,
       "is_watchlist": true,
-      "timestamp": "2026-12-09T06:18:15.702127+00:00",
+      "timestamp": "2026-12-09T07:58:19.079869+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -16,56 +16,223 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "EU to propose diversification, trade strike-back tools to protect critical supplies",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433",
+      "headline": "Spotify to cut workforce by 5%, shut Netherlands office",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680627-spotify-to-cut-workforce-by-5-shut-netherlands-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T06:13:41+00:00",
+      "timestamp": "2026-12-09T07:51:29+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Japan protests US\u00a0demands to fund nuclear reactors, mineral projects, FT reports",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/japan-protests-usdemands-to-fund-nuclear-reactors-mineral-projects-ft-reports-5075402",
+      "headline": "North West Company declares CAD 0.42 dividend",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680632-north-west-company-declares-cad-042-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T06:13:28+00:00",
+      "timestamp": "2026-12-09T07:50:59+00:00",
+      "relevance_score": -4.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Cohort H1 2027 slides: record revenue, SEA charge clouds profit",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/company-news/cohort-h1-2027-slides-record-revenue-sea-charge-clouds-profit-93CH-5075545",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:50:30+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Analysis-Yen\u2019s quiet unraveling set to test Tokyo\u2019s nerve",
+      "headline": "KKR, Blackstone lead race to become Tepco\u2019s strategic partner - Reuters",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440",
+      "url": "https://www.investing.com/news/stock-market-news/kkr-blackstone-lead-race-to-become-tepcos-strategic-partner--reuters-5075542",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T06:13:13+00:00",
+      "timestamp": "2026-12-09T07:49:53+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Wall Street sees the Fed walking a tightrope on rates after hikes",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/wall-street-sees-the-fed-walking-a-tightrope-on-rates-after-hikes-5075437",
+      "headline": "Accor launches \u20ac250M first tranche of share buyback program",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680628-accor-launches-250m-first-tranche-of-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T06:12:32+00:00",
+      "timestamp": "2026-12-09T07:48:12+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Diageo stock rating upgraded by BNP Paribas Exane on cost savings, upside potential",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/analyst-ratings/diageo-stock-rating-upgraded-by-bnp-paribas-exane-on-cost-savings-upside-potential-93CH-5075538",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:47:58+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "FedEx Freight stock gets Equal-weight rating, $110 target from Morgan Stanley",
+      "headline": "Cactus director Gary Rosenthal buys $821,612 in common stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/analyst-ratings/fedex-freight-stock-gets-equalweight-rating-110-target-from-morgan-stanley-93CH-5075436",
+      "url": "https://www.investing.com/news/insider-trading-news/cactus-director-gary-rosenthal-buys-821612-in-common-stock-93CH-5075537",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T06:11:22+00:00",
+      "timestamp": "2026-12-09T07:46:17+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Streamex director buys $35,700 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/streamex-director-buys-35700-in-common-stock-93CH-5075536",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:46:13+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "American Homes 4 Rent CFO sells $83,562 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/american-homes-4-rent-cfo-sells-83562-in-common-stock-93CH-5075534",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:45:50+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Towerview buys $2,767 in Gyrodyne stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/towerview-buys-2767-in-gyrodyne-stock-93CH-5075533",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:45:48+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Why Boeing is struggling to keep 737 MAX production on track amid wing delays - report",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680626-why-boeing-is-struggling-to-keep-737-max-production-on-track-amid-wing-delays---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:45:17+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:42:37+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "KKR, Blackstone target majority stake in TEPCO's non-nuclear businesses - report",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680621-kkr-blackstone-target-majority-stake-in-tepcos-non-nuclear-businesses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:37:46+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:34:38+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Germany\u2019s trade surplus misses expectations as exports decline",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680622-germanys-trade-surplus-misses-expectations-as-exports-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:19:38+00:00",
       "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Mama's Creations expects a material Q4 gross margin improvement after $4.7M Q3 gross profit shortfall",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4680623-mamas-creations-expects-a-material-q4-gross-margin-improvement-after-4_7m-q3-gross-profit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:16:27+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T07:12:51+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T06:36:58+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T06:24:15+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T06:17:46+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -82,34 +249,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Earnings call transcript: Crystal Crop Protection posts strong H1 2027 growth",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-crystal-crop-protection-posts-strong-h1-2027-growth-93CH-5075423",
+      "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T06:01:58+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Beta Bionics officer sells $68,986 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-68986-in-company-stock-93CH-5075422",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T06:01:08+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Beta Bionics officer sells $66,527 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-66527-in-company-stock-93CH-5075421",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T06:01:05+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-09T06:02:41+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -124,19 +269,26 @@ window.theBriefLive = {
       "relevance_tier": "low"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
+      "type": "news",
       "ticker": null,
-      "headline": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680607-trump-presses-fed-governors-by-email-for-rate-cuts-ahead-of-expected-hike---reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": true,
-      "timestamp": "2026-12-09T05:49:54+00:00",
-      "relevance_score": 7.0,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
+      "headline": "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T05:59:12+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Australia's social media ban turns one, but most teens are still online - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaTY0WWMtYm5MNlYxUDhjSEdsRmNtVlkxS2ZmMmhLRFk1WFA3aklwUWxnVC14TzRLZjZEdGtGZUJBdHBmekdjMmZLVjhROXRVOTluM3lxcjhQbWVidlVvZmtSVFNQSGp2VEdvcVFLbXNJbXpFcXBEdXNWOWZoczBJcnRTeEF0M24yZm1MZlpXbVV2TDRXNVlmYzNLYjI2ZlJDUEJYZm5haWdzbVV5OFZUSjRPei1TYUxoZEV3WA?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T05:57:56+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -151,29 +303,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "SOLV Energy prices 10M share public offering at $27.00 per share",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680602-solv-energy-prices-10m-share-public-offering-at-2700-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:42:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680604-chinas-november-cpi-moderates-to-06-yy-ppi-eases-to-53?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:31:49+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
       "ticker": "NVDA",
       "headline": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
       "source": "Yahoo",
@@ -183,61 +312,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Ormat Technologies prices upsized $600M public offering, shares fall",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680606-ormat-technologies-prices-upsized-600m-public-offering-shares-fall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:25:48+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "AECOM, Tetra Tech, Stantec among six firms selected for $249.5M U.S. Army dam safety contract",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680600-aecom-tetra-tech-stantec-among-six-firms-selected-for-2495m-us-army-dam-safety-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:17:57+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Gloo outlines $206M FY2026 revenue outlook as it targets cash flow positive in 2H 2027",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680603-gloo-outlines-206m-fy2026-revenue-outlook-as-it-targets-cash-flow-positive-in-2h-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:16:27+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Apple Music, TV and iTunes outages resolved; App Store still down",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4680597-apple-music-tv-and-itunes-outages-resolved-app-store-still-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:16:18+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T05:10:08+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -262,6 +336,21 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-09T04:47:48+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -324,12 +413,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
+      "headline": "Gold ticks up with Fed rate decision on tap - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-09T04:13:54+00:00",
-      "relevance_score": 1.0,
+      "timestamp": "2026-12-09T04:21:44+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -352,17 +441,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-09T04:08:00+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T03:58:35+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -427,24 +505,24 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-09T01:52:49+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
       "ticker": "CRWV",
       "headline": "Is Cipher Digital (CIFR) Ready For A Tighter AI Infrastructure Funding Cycle?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=1b1bf7fa196e9a34d6aa34d52b523d2afad35e6824e92376f6c8636e503d7897",
       "is_watchlist": true,
       "timestamp": "2026-12-09T01:35:18+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "Trade Deficit Expands 15% In October",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=fba6aeb3761034ae699e33b0d886348fa8718bbbb85c57e8ad5785b72ce67d7e",
+      "is_watchlist": true,
+      "timestamp": "2026-12-09T01:10:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -461,19 +539,15 @@ window.theBriefLive = {
       "relevance_tier": "low"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
+      "type": "news",
       "ticker": null,
-      "headline": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-09T00:35:53+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
+      "headline": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-09T00:43:18+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -546,17 +620,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T23:56:24+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "IWM",
       "headline": "NFIB Small Business Survey: Optimism Drops To 2-Year Low",
       "source": "SeekingAlpha",
@@ -566,28 +629,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24 - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T23:37:40+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T23:26:02+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -644,18 +685,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-08T22:24:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T22:20:09+00:00",
-      "relevance_score": 4.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -848,17 +877,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "World on borrowed time with AI safety, Microsoft warns",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T17:47:05+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "PWR",
       "headline": "EMCOR's Mechanical Data Center Sales Surge 130%: Can AI Fuel More?",
       "source": "Yahoo",
@@ -960,29 +978,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=b462ea9f1e8ddbfbdb585e84c7f4b740b264f78e53e60856731af68e4d6442fe",
       "is_watchlist": true,
       "timestamp": "2026-12-08T15:36:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-08T15:16:12+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e7552d7db3a0c8dfcb2a8484656a4ea3d6373b648e0e9e9ea91b3ad0b4660e1b",
-      "is_watchlist": true,
-      "timestamp": "2026-12-08T14:21:11+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"

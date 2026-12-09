@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-09T06:18:15.699821+00:00",
+  "generated_at": "2026-12-09T07:58:19.077973+00:00",
   "gainers": [
     {
       "ticker": "TTD",
@@ -281,7 +281,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"NFIB Small Business Survey: Optimism Drops To 2-Year Low\""
+      "move_reason": "News: \"Trade Deficit Expands 15% In October\""
     },
     {
       "ticker": "XLP",
@@ -425,7 +425,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"NFIB Small Business Survey: Optimism Drops To 2-Year Low\""
+      "move_reason": "News: \"Trade Deficit Expands 15% In October\""
     },
     {
       "ticker": "NBIS",

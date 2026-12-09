@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-09T06:18:16.357915+00:00",
+  "generated_at": "2026-12-09T07:58:19.224366+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": -3.3,
@@ -220,7 +220,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -50.06,
       "return_52w_low": 6.89,
       "realized_vol_30d_pct": 3.27,
-      "trailing_pe": 31.507637,
+      "trailing_pe": 32.111378,
       "forward_pe": 3.6669858,
       "price_to_sales": 19.108599,
       "price_to_book": 10.262564,
@@ -522,7 +522,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -37.02,
       "return_52w_low": 20.7,
       "realized_vol_30d_pct": 4.66,
-      "trailing_pe": 19.415857,
+      "trailing_pe": 19.204103,
       "forward_pe": 28.186798,
       "price_to_sales": 4.4446397,
       "price_to_book": 17.197638,
