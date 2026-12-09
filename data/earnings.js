@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-09T07:58:19+00:00",
+  "generated_at": "2026-12-09T23:18:03+00:00",
   "by_date": {
     "2026-12-09": [
       {
@@ -125,7 +125,7 @@ window.theBriefEarnings = {
       {
         "ticker": "HNNA",
         "date": "2026-12-09",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": null,
         "revenue_estimate": null,
         "is_watchlist": false
@@ -747,7 +747,7 @@ window.theBriefEarnings = {
       {
         "ticker": "ZDGE",
         "date": "2026-12-14",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.0204,
         "revenue_estimate": 7833600,
         "is_watchlist": false
@@ -903,7 +903,7 @@ window.theBriefEarnings = {
       {
         "ticker": "JBL",
         "date": "2026-12-16",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 4.0907,
         "revenue_estimate": 11029594910,
         "is_watchlist": false
@@ -919,7 +919,7 @@ window.theBriefEarnings = {
       {
         "ticker": "MLKN",
         "date": "2026-12-16",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 0.4641,
         "revenue_estimate": 1006403400,
         "is_watchlist": false
