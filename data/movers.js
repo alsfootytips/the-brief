@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-11T04:36:41.759457+00:00",
+  "generated_at": "2026-12-11T05:00:39.223881+00:00",
   "gainers": [],
   "losers": [
     {

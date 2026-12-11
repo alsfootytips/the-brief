@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-11T04:36:41.963154+00:00",
+  "generated_at": "2026-12-11T05:00:39.890365+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": -9.85,

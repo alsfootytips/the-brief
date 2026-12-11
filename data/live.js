@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-11T04:36:41.766106+00:00",
+  "generated_at": "2026-12-11T05:00:39.370751+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -7.33,
       "price": 14.41,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763466+00:00",
+      "timestamp": "2026-12-11T05:00:39.225631+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -5.78,
       "price": 12.56,
       "is_watchlist": false,
-      "timestamp": "2026-12-11T04:36:41.763463+00:00",
+      "timestamp": "2026-12-11T05:00:39.225628+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": -7.2,
       "price": 594.21,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763460+00:00",
+      "timestamp": "2026-12-11T05:00:39.225625+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": -5.1,
       "price": 178.8,
       "is_watchlist": false,
-      "timestamp": "2026-12-11T04:36:41.763458+00:00",
+      "timestamp": "2026-12-11T05:00:39.225622+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -56,7 +56,7 @@ window.theBriefLive = {
       "change_pct": -5.0,
       "price": 23.73,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763455+00:00",
+      "timestamp": "2026-12-11T05:00:39.225619+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -68,7 +68,7 @@ window.theBriefLive = {
       "change_pct": -5.77,
       "price": 125.15,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763452+00:00",
+      "timestamp": "2026-12-11T05:00:39.225616+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -80,7 +80,7 @@ window.theBriefLive = {
       "change_pct": -11.59,
       "price": 88.51,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763449+00:00",
+      "timestamp": "2026-12-11T05:00:39.225613+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -92,7 +92,7 @@ window.theBriefLive = {
       "change_pct": -3.14,
       "price": 263.89,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763441+00:00",
+      "timestamp": "2026-12-11T05:00:39.225603+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -104,7 +104,7 @@ window.theBriefLive = {
       "change_pct": -7.62,
       "price": 685.0,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763438+00:00",
+      "timestamp": "2026-12-11T05:00:39.225601+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -116,7 +116,7 @@ window.theBriefLive = {
       "change_pct": -8.34,
       "price": 43.03,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763434+00:00",
+      "timestamp": "2026-12-11T05:00:39.225597+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -128,10 +128,87 @@ window.theBriefLive = {
       "change_pct": -7.37,
       "price": 405.6,
       "is_watchlist": true,
-      "timestamp": "2026-12-11T04:36:41.763424+00:00",
+      "timestamp": "2026-12-11T05:00:39.225587+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Balchem boosts annual dividend by 10.4% to $1.06 a share",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4681468-balchem-boosts-annual-dividend-by-104-to-106-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:56:05+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Costco outlines plan for 33 fiscal 2027 warehouse openings while targeting 1,000 by fiscal 2028 end",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4681467-costco-outlines-plan-for-33-fiscal-2027-warehouse-openings-while-targeting-1000-by-fiscal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:48:52+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Gadi Eisenkot to succeed Netanyahu as Israel\u2019s prime minister",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4681466-gadi-eisenkot-to-succeed-netanyahu-as-israels-prime-minister?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:47:42+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Who is Time Person of The Year Dario Amodei?",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:44:15+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Brazil raises $674 million in debut yuan bond issuance in China",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:42:38+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:42:23+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:36:22+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -169,6 +246,41 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "+50%, +48%, +46%: AI\u2019s healthcare picks hold up as stocks slide after CPI",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:28:59+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:27:19+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T04:27:10+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "Why is Haier Smart Home stock rising today?",
       "source": "Investing.com News",
       "url": "https://www.investing.com/news/stock-market-news/why-is-haier-smart-home-stock-rising-today-93CH-5081011",
@@ -191,56 +303,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Stellantis reverses sale of idled Brampton plant in Canada- Globe and Mail",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/stellantis-reverses-sale-of-idled-brampton-plant-in-canada-globe-and-mail-93CH-5081009",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T04:20:01+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Why is Geely Automobile stock rallying today?",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-geely-automobile-stock-rallying-today-93CH-5081008",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T04:19:58+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T04:18:17+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Micron ships first automotive LPDDR6 samples for vehicles, AI",
       "source": "Seeking Alpha Market",
       "url": "https://seekingalpha.com/news/4681464-micron-ships-first-automotive-lpddr6-samples-for-vehicles-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
       "timestamp": "2026-12-11T04:17:09+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Clear Secure CEO Caryn Seidman Becker sells $25.2M in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/clear-secure-ceo-caryn-seidman-becker-sells-252m-in-stock-93CH-5081005",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T04:15:57+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -375,39 +442,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Mitek outlines FY 2027 revenue of $209M-$219M while targeting 18%-22% Fraud and Identity SaaS growth",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4681460-mitek-outlines-fy-2027-revenue-of-209m-219m-while-targeting-18-percentminus-22-percent-fraud?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T01:59:12+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4681459-stitch-fix-outlines-q2-revenue-of-340m-345m-while-maintaining-fy-2027-adjusted-ebitda-of-27m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T01:59:05+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4681458-planet-projects-430m-435m-fy2027-revenue-while-outlining-q4-113m-118m-on-eur-450m-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T01:49:29+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
@@ -473,28 +507,6 @@ window.theBriefLive = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
       "is_watchlist": false,
       "timestamp": "2026-12-11T01:19:56+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Costco keeps its comeback alive, and we\u2019re raising our price target after a solid quarter",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T01:16:12+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T00:56:16+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },
@@ -992,17 +1004,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-10T13:26:22+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
