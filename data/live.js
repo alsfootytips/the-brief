@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-12T11:25:03.784827+00:00",
+  "generated_at": "2026-12-12T11:39:34.162620+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -4.48,
       "price": 59.02,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782709+00:00",
+      "timestamp": "2026-12-12T11:39:33.997834+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -4.05,
       "price": 256.95,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782707+00:00",
+      "timestamp": "2026-12-12T11:39:33.997831+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": -4.36,
       "price": 50.29,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782704+00:00",
+      "timestamp": "2026-12-12T11:39:33.997827+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": -5.64,
       "price": 85.14,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782702+00:00",
+      "timestamp": "2026-12-12T11:39:33.997824+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -56,7 +56,7 @@ window.theBriefLive = {
       "change_pct": 6.18,
       "price": 689.5,
       "is_watchlist": false,
-      "timestamp": "2026-12-12T11:25:03.782699+00:00",
+      "timestamp": "2026-12-12T11:39:33.997820+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -68,7 +68,7 @@ window.theBriefLive = {
       "change_pct": -6.03,
       "price": 41.28,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782690+00:00",
+      "timestamp": "2026-12-12T11:39:33.997809+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -80,7 +80,7 @@ window.theBriefLive = {
       "change_pct": -8.18,
       "price": 40.02,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782688+00:00",
+      "timestamp": "2026-12-12T11:39:33.997806+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -92,10 +92,43 @@ window.theBriefLive = {
       "change_pct": 3.5,
       "price": 421.7,
       "is_watchlist": true,
-      "timestamp": "2026-12-12T11:25:03.782682+00:00",
+      "timestamp": "2026-12-12T11:39:33.997796+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "WisdomTree officer sells $40,950 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
+      "is_watchlist": false,
+      "timestamp": "2026-12-12T11:31:17+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+      "is_watchlist": false,
+      "timestamp": "2026-12-12T11:18:19+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Vivmark residential director sells $6.55 million in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
+      "is_watchlist": false,
+      "timestamp": "2026-12-12T11:16:07+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -116,17 +149,6 @@ window.theBriefLive = {
       "url": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
       "is_watchlist": false,
       "timestamp": "2026-12-12T11:10:31+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
-      "is_watchlist": false,
-      "timestamp": "2026-12-12T11:07:01+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -171,28 +193,6 @@ window.theBriefLive = {
       "url": "https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-buys-8265-in-common-stock-93CH-5083450",
       "is_watchlist": false,
       "timestamp": "2026-12-12T10:45:53+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Extreme Networks director Charles Carinalli sells $43,297 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/extreme-networks-director-charles-carinalli-sells-43297-in-stock-93CH-5083441",
-      "is_watchlist": false,
-      "timestamp": "2026-12-12T10:30:55+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Exclusive-Alice \u2019Boss Huang\u2019 ran a\u00a0Megaspeed-linked Chinese firm for months after her official departure. It didn\u2019t end well",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
-      "is_watchlist": false,
-      "timestamp": "2026-12-12T10:30:23+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -408,6 +408,17 @@ window.theBriefLive = {
       "relevance_score": 4.0,
       "relevance_tier": "medium",
       "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US stocks end mostly higher and bonds gain as oil drops - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-11T23:32:38+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -830,17 +841,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-11T18:52:51+00:00",
       "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "One photo from every week of 2026 - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Z2YzVTVXWUJKRGpSMndQTHdoTFF5R0RhX2FfMWlEaHNtYWxoQ1lxWVJZZWk2WVVfWFFkVXBqc0ZuWWRwSFM0N1JDdGRVSzdTRUotSmp5ZjNSZ01RYzh1RkFzOE5FWmN3S2E4blZqd1NQRU9mSF9jbnF3?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-11T18:40:00+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
