@@ -1,48 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-11T21:28:37+00:00",
+  "generated_at": "2026-12-12T04:49:27+00:00",
   "by_date": {
-    "2026-12-11": [
-      {
-        "ticker": "BEGI",
-        "date": "2026-12-11",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "FWDI",
-        "date": "2026-12-11",
-        "hour": "",
-        "eps_estimate": 0.0374,
-        "revenue_estimate": 12729936,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "JOUT",
-        "date": "2026-12-11",
-        "hour": "bmo",
-        "eps_estimate": -0.6018,
-        "revenue_estimate": 127631580,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NASB",
-        "date": "2026-12-11",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PFX",
-        "date": "2026-12-11",
-        "hour": "bmo",
-        "eps_estimate": 0.606,
-        "revenue_estimate": 5858000,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-14": [
       {
         "ticker": "ASPU",
@@ -727,7 +685,7 @@ window.theBriefEarnings = {
       {
         "ticker": "CCL",
         "date": "2026-12-18",
-        "hour": "amc",
+        "hour": "bmo",
         "eps_estimate": 0.2214,
         "revenue_estimate": 6457063320,
         "is_watchlist": false
@@ -735,7 +693,7 @@ window.theBriefEarnings = {
       {
         "ticker": "DRI",
         "date": "2026-12-18",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 2.2831,
         "revenue_estimate": 3304317010,
         "is_watchlist": false
@@ -751,7 +709,7 @@ window.theBriefEarnings = {
       {
         "ticker": "WGO",
         "date": "2026-12-18",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.3373,
         "revenue_estimate": 651886532,
         "is_watchlist": false
