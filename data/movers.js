@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-12T04:49:27.754860+00:00",
+  "generated_at": "2026-12-12T11:25:03.781059+00:00",
   "gainers": [
     {
       "ticker": "META",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Sharehol...\""
+      "move_reason": "News: \"Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027\""
     },
     {
       "ticker": "XLC",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Best Momentum Stocks to Buy for December 11th\""
+      "move_reason": "News: \"S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers,...\""
     },
     {
       "ticker": "CRWV",
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index\u00ae\""
+      "move_reason": "News: \"Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle\""
     },
     {
       "ticker": "NBIS",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "name": "VWRP.L",
       "price": 137.76,
       "change_pct": -0.07,
-      "volume_ratio": 1.01,
+      "volume_ratio": 1.21,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -374,7 +374,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Best Momentum Stocks to Buy for December 11th\""
+      "move_reason": "News: \"S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers,...\""
     },
     {
       "ticker": "CRWV",
@@ -386,7 +386,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index\u00ae\""
+      "move_reason": "News: \"Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle\""
     },
     {
       "ticker": "DG",
@@ -422,7 +422,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Chip Stocks Bounce But Week's Damage Is Done\""
+      "move_reason": "News: \"2027 Dividend Outlook: Stability In A Vulnerable Market\""
     },
     {
       "ticker": "NBIS",
@@ -446,7 +446,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Sharehol...\""
+      "move_reason": "News: \"Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027\""
     },
     {
       "ticker": "OSCR",
