@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-12T11:39:33.995609+00:00",
+  "generated_at": "2026-12-13T03:08:41.400123+00:00",
   "gainers": [
     {
       "ticker": "META",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"ACV: Expect Continued Weakness Among Many Of The Fund's Holdings\""
+      "move_reason": "News: \"\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia...\""
     },
     {
       "ticker": "DG",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Final Trade: SPX, UNH, RSP, DG\""
+      "move_reason": "News: \"Dollar General takes on Walmart, Amazon with new delivery service\""
     },
     {
       "ticker": "TTD",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027\""
+      "move_reason": "News: \"Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats\""
     },
     {
       "ticker": "XLC",
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle\""
+      "move_reason": "News: \"Oracle Could Be \u201ca Contagion for the Rest\u201d of AI if Funding Tightens, per a Market Analyst...\""
     },
     {
       "ticker": "NBIS",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat\""
+      "move_reason": "News: \"\u201cNo More Jensen Put\u201d for AI. Put Differently: Neoclouds Just Lost Their Safety Net\""
     },
     {
       "ticker": "XLE",
@@ -221,7 +221,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Energy selloff: tactical bounce setup or continued slide?\""
+      "move_reason": "News: \"The Market Is Sleeping On A Major Catalyst For Energy Infrastructure Stocks\""
     },
     {
       "ticker": "OXY",
@@ -302,7 +302,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Did Engine Demand Just Shift GE Stock's Investment Narrative?\""
+      "move_reason": "News: \"3 Defensive Growth Stocks for Investors Looking Past AI Hype\""
     },
     {
       "ticker": "DIA",
@@ -362,7 +362,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"ACV: Expect Continued Weakness Among Many Of The Fund's Holdings\""
+      "move_reason": "News: \"\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia...\""
     },
     {
       "ticker": "APA",
@@ -386,7 +386,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle\""
+      "move_reason": "News: \"Oracle Could Be \u201ca Contagion for the Rest\u201d of AI if Funding Tightens, per a Market Analyst...\""
     },
     {
       "ticker": "DG",
@@ -398,7 +398,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Final Trade: SPX, UNH, RSP, DG\""
+      "move_reason": "News: \"Dollar General takes on Walmart, Amazon with new delivery service\""
     },
     {
       "ticker": "GEV",
@@ -410,7 +410,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Did Engine Demand Just Shift GE Stock's Investment Narrative?\""
+      "move_reason": "News: \"3 Defensive Growth Stocks for Investors Looking Past AI Hype\""
     },
     {
       "ticker": "IWM",
@@ -422,7 +422,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"2027 Dividend Outlook: Stability In A Vulnerable Market\""
+      "move_reason": "News: \"The Neocloud Panic Has Chips Oversold\""
     },
     {
       "ticker": "NBIS",
@@ -434,7 +434,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat\""
+      "move_reason": "News: \"\u201cNo More Jensen Put\u201d for AI. Put Differently: Neoclouds Just Lost Their Safety Net\""
     },
     {
       "ticker": "NVDA",
@@ -446,7 +446,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027\""
+      "move_reason": "News: \"Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats\""
     },
     {
       "ticker": "OSCR",
@@ -518,7 +518,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Energy selloff: tactical bounce setup or continued slide?\""
+      "move_reason": "News: \"The Market Is Sleeping On A Major Catalyst For Energy Infrastructure Stocks\""
     }
   ],
   "indices": [
@@ -688,13 +688,13 @@ window.theBriefMovers = {
         "Moved -8.18% \u2014 a 2.6\u03c3 move vs typical 3.1% daily vol",
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 6.8 (cheap on absolute basis)"
+        "Forward P/E 6.9 (cheap on absolute basis)"
       ],
       "reasons": [
         "Moved -8.18% \u2014 a 2.6\u03c3 move vs typical 3.1% daily vol",
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 6.8 (cheap on absolute basis)"
+        "Forward P/E 6.9 (cheap on absolute basis)"
       ],
       "tags": [
         "big-move",
@@ -704,6 +704,39 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>APA</strong> made a statistically significant decline (-8.18%) but with no obvious news catalyst \u2014 sector pressure or technical move.",
       "sector_etf": "XLE"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 128.29,
+      "change_pct": 2.17,
+      "score": 8.0,
+      "signals": [
+        "3 news items in the last 3 days",
+        "1 SEC filing in the last 7 days",
+        "8 insider sells vs 2 buys (last 90 days)",
+        "Forward P/E 7.7 (cheap on absolute basis)",
+        "Down -39.5% over 3 months \u2014 deep drawdown",
+        "-46.6% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "1 SEC filing in the last 7 days",
+        "8 insider sells vs 2 buys (last 90 days)",
+        "Forward P/E 7.7 (cheap on absolute basis)",
+        "Down -39.5% over 3 months \u2014 deep drawdown",
+        "-46.6% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "filing",
+        "insider-selling",
+        "cheap",
+        "drawdown",
+        "off-highs"
+      ],
+      "narrative": "<strong>NVDA</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
+      "sector_etf": "XLK"
     },
     {
       "ticker": "TPL",
@@ -765,36 +798,6 @@ window.theBriefMovers = {
         "off-highs"
       ],
       "narrative": "<strong>CRWV</strong> just filed material disclosures with the SEC.",
-      "sector_etf": "XLK"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 128.29,
-      "change_pct": 2.17,
-      "score": 7.0,
-      "signals": [
-        "3 news items in the last 3 days",
-        "1 SEC filing in the last 7 days",
-        "Forward P/E 7.7 (cheap on absolute basis)",
-        "Down -39.5% over 3 months \u2014 deep drawdown",
-        "-46.6% from 52-week high"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "1 SEC filing in the last 7 days",
-        "Forward P/E 7.7 (cheap on absolute basis)",
-        "Down -39.5% over 3 months \u2014 deep drawdown",
-        "-46.6% from 52-week high"
-      ],
-      "tags": [
-        "news-flow",
-        "filing",
-        "cheap",
-        "drawdown",
-        "off-highs"
-      ],
-      "narrative": "<strong>NVDA</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
       "sector_etf": "XLK"
     },
     {
