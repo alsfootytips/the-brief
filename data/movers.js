@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-13T03:08:41.400123+00:00",
+  "generated_at": "2026-12-13T17:43:13.567872+00:00",
   "gainers": [
     {
       "ticker": "META",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia...\""
+      "move_reason": "News: \"No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A ...\""
     },
     {
       "ticker": "DG",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dollar General takes on Walmart, Amazon with new delivery service\""
+      "move_reason": "News: \"Dollar General (DG) Stock Could Be A Bargain On Cash Flow\""
     },
     {
       "ticker": "TTD",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Investors Heavily Search The Trade Desk (TTD): Here is What You Need to Know\""
+      "move_reason": "News: \"These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.\""
     },
     {
       "ticker": "NVDA",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats\""
+      "move_reason": "News: \"Should You Buy Tesla Stock After the Failed Merger With SpaceX?\""
     },
     {
       "ticker": "XLC",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers,...\""
+      "move_reason": "News: \"Is APA (APA) Undervalued After Reaffirming Its Quarterly Dividend?\""
     },
     {
       "ticker": "CRWV",
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Could Be \u201ca Contagion for the Rest\u201d of AI if Funding Tightens, per a Market Analyst...\""
+      "move_reason": "News: \"AI\u2019s Leverage Sits \u201cOutside of the Banking System This Time,\u201d per Danny Moses. That Spares...\""
     },
     {
       "ticker": "NBIS",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cNo More Jensen Put\u201d for AI. Put Differently: Neoclouds Just Lost Their Safety Net\""
+      "move_reason": "News: \"Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims\""
     },
     {
       "ticker": "XLE",
@@ -221,7 +221,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"The Market Is Sleeping On A Major Catalyst For Energy Infrastructure Stocks\""
+      "move_reason": "News: \"2 ETFs I Think Can Beat The S&P In 2027\""
     },
     {
       "ticker": "OXY",
@@ -245,7 +245,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dividend Champion, Contender, And Challenger Highlights: Week Of December 13\""
+      "move_reason": "News: \"65 Dividend Contenders Ranked By Quality Scores (December 2026)\""
     },
     {
       "ticker": "XLU",
@@ -302,7 +302,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Defensive Growth Stocks for Investors Looking Past AI Hype\""
+      "move_reason": "News: \"Rolls-Royce Beats GE On Growth And Valuation\""
     },
     {
       "ticker": "DIA",
@@ -325,7 +325,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"TTEK Secures $14M Contract to Upgrade LA Metro's Emergency Systems\""
+      "move_reason": "News: \"Trump's Renewable Energy Pivot Could Be a Boon for These 3 Energy Stocks\""
     },
     {
       "ticker": "XLV",
@@ -362,7 +362,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia...\""
+      "move_reason": "News: \"No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A ...\""
     },
     {
       "ticker": "APA",
@@ -374,7 +374,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers,...\""
+      "move_reason": "News: \"Is APA (APA) Undervalued After Reaffirming Its Quarterly Dividend?\""
     },
     {
       "ticker": "CRWV",
@@ -386,7 +386,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Could Be \u201ca Contagion for the Rest\u201d of AI if Funding Tightens, per a Market Analyst...\""
+      "move_reason": "News: \"AI\u2019s Leverage Sits \u201cOutside of the Banking System This Time,\u201d per Danny Moses. That Spares...\""
     },
     {
       "ticker": "DG",
@@ -398,7 +398,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dollar General takes on Walmart, Amazon with new delivery service\""
+      "move_reason": "News: \"Dollar General (DG) Stock Could Be A Bargain On Cash Flow\""
     },
     {
       "ticker": "GEV",
@@ -410,7 +410,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Defensive Growth Stocks for Investors Looking Past AI Hype\""
+      "move_reason": "News: \"Rolls-Royce Beats GE On Growth And Valuation\""
     },
     {
       "ticker": "IWM",
@@ -422,7 +422,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Neocloud Panic Has Chips Oversold\""
+      "move_reason": "News: \"This Fed Rate Hike May Be A Policy Mistake\""
     },
     {
       "ticker": "NBIS",
@@ -434,7 +434,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cNo More Jensen Put\u201d for AI. Put Differently: Neoclouds Just Lost Their Safety Net\""
+      "move_reason": "News: \"Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims\""
     },
     {
       "ticker": "NVDA",
@@ -446,7 +446,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats\""
+      "move_reason": "News: \"Should You Buy Tesla Stock After the Failed Merger With SpaceX?\""
     },
     {
       "ticker": "OSCR",
@@ -482,7 +482,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"TTEK Secures $14M Contract to Upgrade LA Metro's Emergency Systems\""
+      "move_reason": "News: \"Trump's Renewable Energy Pivot Could Be a Boon for These 3 Energy Stocks\""
     },
     {
       "ticker": "TPL",
@@ -494,7 +494,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dividend Champion, Contender, And Challenger Highlights: Week Of December 13\""
+      "move_reason": "News: \"65 Dividend Contenders Ranked By Quality Scores (December 2026)\""
     },
     {
       "ticker": "TTD",
@@ -506,7 +506,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Investors Heavily Search The Trade Desk (TTD): Here is What You Need to Know\""
+      "move_reason": "News: \"These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.\""
     },
     {
       "ticker": "XLE",
@@ -518,7 +518,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"The Market Is Sleeping On A Major Catalyst For Energy Infrastructure Stocks\""
+      "move_reason": "News: \"2 ETFs I Think Can Beat The S&P In 2027\""
     }
   ],
   "indices": [
