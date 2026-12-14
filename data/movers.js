@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-13T17:43:13.567872+00:00",
+  "generated_at": "2026-12-14T07:12:58.538436+00:00",
   "gainers": [
     {
       "ticker": "META",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A ...\""
+      "move_reason": "News: \"Jim Cramer sends a strong signal to Intel stock investors\""
     },
     {
       "ticker": "DG",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Buy Tesla Stock After the Failed Merger With SpaceX?\""
+      "move_reason": "News: \"\u201cAbout a 70% Increase in Hyperscaler CapEx\u201d Means $1.6 Trillion, per Morgan Stanley. That\u2019...\""
     },
     {
       "ticker": "XLC",
@@ -138,7 +138,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Best Growth Stocks to Buy for December 11th\""
+      "move_reason": ""
     },
     {
       "ticker": "XLRE",
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI\u2019s Leverage Sits \u201cOutside of the Banking System This Time,\u201d per Danny Moses. That Spares...\""
+      "move_reason": "News: \"NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing\""
     },
     {
       "ticker": "NBIS",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims\""
+      "move_reason": "News: \"NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing\""
     },
     {
       "ticker": "XLE",
@@ -233,7 +233,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market\""
+      "move_reason": "News: \"Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo\""
     },
     {
       "ticker": "TPL",
@@ -362,7 +362,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A ...\""
+      "move_reason": "News: \"Jim Cramer sends a strong signal to Intel stock investors\""
     },
     {
       "ticker": "APA",
@@ -386,7 +386,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI\u2019s Leverage Sits \u201cOutside of the Banking System This Time,\u201d per Danny Moses. That Spares...\""
+      "move_reason": "News: \"NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing\""
     },
     {
       "ticker": "DG",
@@ -422,7 +422,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"This Fed Rate Hike May Be A Policy Mistake\""
+      "move_reason": "News: \"Think AI Is A Single Trade? Think Again\""
     },
     {
       "ticker": "NBIS",
@@ -434,7 +434,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims\""
+      "move_reason": "News: \"NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing\""
     },
     {
       "ticker": "NVDA",
@@ -446,7 +446,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Buy Tesla Stock After the Failed Merger With SpaceX?\""
+      "move_reason": "News: \"\u201cAbout a 70% Increase in Hyperscaler CapEx\u201d Means $1.6 Trillion, per Morgan Stanley. That\u2019...\""
     },
     {
       "ticker": "OSCR",
@@ -458,7 +458,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Best Growth Stocks to Buy for December 11th\""
+      "move_reason": ""
     },
     {
       "ticker": "OXY",
@@ -470,7 +470,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market\""
+      "move_reason": "News: \"Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo\""
     },
     {
       "ticker": "PWR",
@@ -688,13 +688,13 @@ window.theBriefMovers = {
         "Moved -8.18% \u2014 a 2.6\u03c3 move vs typical 3.1% daily vol",
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 6.9 (cheap on absolute basis)"
+        "Forward P/E 6.8 (cheap on absolute basis)"
       ],
       "reasons": [
         "Moved -8.18% \u2014 a 2.6\u03c3 move vs typical 3.1% daily vol",
         "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 6.9 (cheap on absolute basis)"
+        "Forward P/E 6.8 (cheap on absolute basis)"
       ],
       "tags": [
         "big-move",
@@ -809,12 +809,12 @@ window.theBriefMovers = {
       "signals": [
         "Moved -4.36% \u2014 a 2.0\u03c3 move vs typical 2.1% daily vol",
         "3 news items in the last 3 days",
-        "Forward P/E 9.5 (cheap on absolute basis)"
+        "Forward P/E 9.6 (cheap on absolute basis)"
       ],
       "reasons": [
         "Moved -4.36% \u2014 a 2.0\u03c3 move vs typical 2.1% daily vol",
         "3 news items in the last 3 days",
-        "Forward P/E 9.5 (cheap on absolute basis)"
+        "Forward P/E 9.6 (cheap on absolute basis)"
       ],
       "tags": [
         "moderate-move",
@@ -948,30 +948,6 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>XLE</strong> is accumulating signals worth tracking.",
       "sector_etf": null
-    },
-    {
-      "ticker": "OSCR",
-      "name": "Oscar Health",
-      "price": 24.07,
-      "change_pct": 0.63,
-      "score": 3.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "Forward P/E 9.3 (cheap on absolute basis)",
-        "Down -29.1% over 3 months \u2014 deep drawdown"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "Forward P/E 9.3 (cheap on absolute basis)",
-        "Down -29.1% over 3 months \u2014 deep drawdown"
-      ],
-      "tags": [
-        "news-flow",
-        "cheap",
-        "drawdown"
-      ],
-      "narrative": "<strong>OSCR</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
-      "sector_etf": "XLV"
     }
   ],
   "sectors_radar": [
