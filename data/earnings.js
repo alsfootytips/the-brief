@@ -1,248 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-14T07:12:58+00:00",
+  "generated_at": "2026-12-15T03:42:22+00:00",
   "by_date": {
-    "2026-12-14": [
-      {
-        "ticker": "ASPU",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BANX",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BNC",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "EBZT",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "EURK",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GLEI",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GWOX",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HFUS",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HIHO",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HITC",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HMMR",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "IHT",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "INHD",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "KMTS",
-        "date": "2026-12-14",
-        "hour": "amc",
-        "eps_estimate": -0.6164,
-        "revenue_estimate": 32729984,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "MCRAA",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NCPL",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NTZ",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "OPTT",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": -0.918,
-        "revenue_estimate": 2891700,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ORCL",
-        "date": "2026-12-14",
-        "hour": "amc",
-        "eps_estimate": 1.9322,
-        "revenue_estimate": 21741804991,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PLCE",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": 0,
-        "revenue_estimate": 321728400,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "RAC",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ROMA",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "RSKIA",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "RTEZ",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "RYES",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SCGY",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SRGZ",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SRGZ",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "VALU",
-        "date": "2026-12-14",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ZDGE",
-        "date": "2026-12-14",
-        "hour": "bmo",
-        "eps_estimate": 0.0204,
-        "revenue_estimate": 7833600,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-15": [
       {
         "ticker": "AMEN",
@@ -1223,6 +981,72 @@ window.theBriefEarnings = {
       {
         "ticker": "WDSP",
         "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-29": [
+      {
+        "ticker": "AIXI",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CHNR",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NRT",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SRL",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TAYD",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": 0.9384,
+        "revenue_estimate": 14280000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VWAV",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VWAV",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WFF",
+        "date": "2026-12-29",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
