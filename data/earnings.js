@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-15T15:53:05+00:00",
+  "generated_at": "2026-12-15T23:52:49+00:00",
   "by_date": {
     "2026-12-15": [
       {
@@ -21,7 +21,7 @@ window.theBriefEarnings = {
       {
         "ticker": "ATHR",
         "date": "2026-12-15",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": -0.0918,
         "revenue_estimate": 383520,
         "is_watchlist": false
