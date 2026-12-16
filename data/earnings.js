@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-16T11:10:37+00:00",
+  "generated_at": "2026-12-16T20:17:59+00:00",
   "by_date": {
     "2026-12-16": [
       {
@@ -101,7 +101,7 @@ window.theBriefEarnings = {
       {
         "ticker": "TOUR",
         "date": "2026-12-16",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": null,
         "revenue_estimate": null,
         "is_watchlist": false
