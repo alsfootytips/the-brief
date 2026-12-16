@@ -1,120 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-15T23:52:49+00:00",
+  "generated_at": "2026-12-16T05:25:17+00:00",
   "by_date": {
-    "2026-12-15": [
-      {
-        "ticker": "AMEN",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "AQUC",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ATHR",
-        "date": "2026-12-15",
-        "hour": "amc",
-        "eps_estimate": -0.0918,
-        "revenue_estimate": 383520,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BACK",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CSBR",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": 0.0204,
-        "revenue_estimate": 16700460,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GIS",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": 0.9441,
-        "revenue_estimate": 4756490717,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "GNSS",
-        "date": "2026-12-15",
-        "hour": "amc",
-        "eps_estimate": 0.0714,
-        "revenue_estimate": 18699996,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HEI",
-        "date": "2026-12-15",
-        "hour": "amc",
-        "eps_estimate": 1.6647,
-        "revenue_estimate": 1446453673,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "HUBC",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "JOB",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NDSN",
-        "date": "2026-12-15",
-        "hour": "amc",
-        "eps_estimate": 3.5324,
-        "revenue_estimate": 845719230,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "TTC",
-        "date": "2026-12-15",
-        "hour": "amc",
-        "eps_estimate": 0.9848,
-        "revenue_estimate": 1120178546,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "WOR",
-        "date": "2026-12-15",
-        "hour": "amc",
-        "eps_estimate": 0.7171,
-        "revenue_estimate": 359545254,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "YI",
-        "date": "2026-12-15",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-16": [
       {
         "ticker": "ABM",
@@ -1047,6 +933,16 @@ window.theBriefEarnings = {
       {
         "ticker": "WFF",
         "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-30": [
+      {
+        "ticker": "YMT",
+        "date": "2026-12-30",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,

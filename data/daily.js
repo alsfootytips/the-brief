@@ -1,5 +1,5 @@
 window.theBriefDaily = {
-  "generated_at": "2026-12-15T15:53:06.172127+00:00",
+  "generated_at": "2026-12-16T05:25:17.718467+00:00",
   "by_issue": {
     "2": [
       {
