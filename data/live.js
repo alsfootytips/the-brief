@@ -1,14 +1,14 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-16T20:17:59.882459+00:00",
+  "generated_at": "2026-12-16T20:37:30.393211+00:00",
   "events": [
     {
       "type": "mover",
       "ticker": "PWR",
       "name": "Quanta Services",
-      "change_pct": 3.92,
-      "price": 604.08,
+      "change_pct": 4.24,
+      "price": 605.93,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880483+00:00",
+      "timestamp": "2026-12-16T20:37:30.328703+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -17,10 +17,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "change_pct": 5.64,
-      "price": 24.07,
+      "change_pct": 5.05,
+      "price": 23.93,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880481+00:00",
+      "timestamp": "2026-12-16T20:37:30.328701+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -29,10 +29,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "change_pct": 3.24,
-      "price": 123.08,
+      "change_pct": 3.72,
+      "price": 123.65,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880480+00:00",
+      "timestamp": "2026-12-16T20:37:30.328699+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -41,10 +41,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "change_pct": 8.32,
-      "price": 92.69,
+      "change_pct": 9.27,
+      "price": 93.5,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880477+00:00",
+      "timestamp": "2026-12-16T20:37:30.328697+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -53,10 +53,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "GEV",
       "name": "GE Vernova",
-      "change_pct": 8.08,
-      "price": 763.24,
+      "change_pct": 8.41,
+      "price": 765.55,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880470+00:00",
+      "timestamp": "2026-12-16T20:37:30.328689+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -65,10 +65,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "change_pct": 12.71,
-      "price": 46.48,
+      "change_pct": 14.83,
+      "price": 47.35,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880468+00:00",
+      "timestamp": "2026-12-16T20:37:30.328687+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -77,13 +77,35 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "change_pct": 9.76,
-      "price": 456.38,
+      "change_pct": 10.28,
+      "price": 458.54,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T20:17:59.880463+00:00",
+      "timestamp": "2026-12-16T20:37:30.328682+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:33:59+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "NN, Inc. gains 13% amid broad rally, humanoid robotics business wins",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683518-nn-inc-gains-13-amid-broad-rally-humanoid-robotics-business-wins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:33:14+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -92,8 +114,173 @@ window.theBriefLive = {
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T20:16:49+00:00",
+      "timestamp": "2026-12-16T20:33:01+00:00",
       "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Navan & Abercrombie top mid-cap consumer discretionary stocks with A+ Momentum Grade",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683084-navan-abercrombie-top-mid-cap-consumer-discretionary-stocks-with-a-momentum-grade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:30:48+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Kosmos Energy advances 11%, rebounding after recent slide",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683517-kosmos-energy-advances-11-rebounding-after-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:29:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:24:41+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Why we don't agree with a Salesforce sell call \u2014 plus, can the market hang on here",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:23:36+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "I\u2019m an ER doctor. Here\u2019s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:23:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "8x8 sheds 11% amid new term-loan facility announcement",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683512-8x8-sheds-11-percent-amid-new-term-loan-facility-announcement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:21:29+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Toro forecasts 2027 adjusted EPS of $4.90-$5.20 with 3%-5% organic sales growth",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683538-toro-forecasts-2027-adjusted-eps-of-4_90-5_20-with-3-percentminus-5-percent-organic-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:21:11+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Upbound Group with over 80% YTD returns top small-cap consumer discretionary Momentum Grade list",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4682946-upbound-group-with-over-80-ytd-returns-top-small-cap-consumer-discretionary-momentum-grade-list?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:20:28+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Vicor gains 7% as part of broader tech advance",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683528-vicor-gains-7-as-part-of-broader-tech-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:19:41+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Italy joins global crackdown on children\u2019s social media use",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/italy-joins-global-crackdown-on-childrens-social-media-use-5090835",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:19:02+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:18:45+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "SKYX Platforms at Noble Capital Markets conference: merger, code push",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/transcripts/skyx-platforms-at-noble-capital-markets-conference-merger-code-push-93CH-5090833",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:18:23+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Amtech Systems at GeoInvesting and MS Microcaps Virtual Conference: AI growth push",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/transcripts/amtech-systems-at-geoinvesting-and-ms-microcaps-virtual-conference-ai-growth-push-93CH-5090832",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:18:22+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "ZIM stock hits 52-week high at 32.84 USD",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/company-news/zim-stock-hits-52week-high-at-3284-usd-93CH-5090831",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:17:23+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Elauwit at GeoInvesting and MS Microcaps virtual conference: growth, dilution focus",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/transcripts/elauwit-at-geoinvesting-and-ms-microcaps-virtual-conference-growth-dilution-focus-93CH-5090826",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T20:15:02+00:00",
+      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -125,78 +312,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Xcel Energy declares $0.5925 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683533-xcel-energy-declares-0_5925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "headline": "Indonesia central bank surprises with rate hike to defend \u2019too cheap\u2019 rupiah",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T20:12:18+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Semtech pushes 8% higher on tech strength, Piper Sandler initiation",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683524-semtech-pushes-8-higher-on-tech-strength-piper-sandler-initiation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:11:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Altria declares $1.11 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683532-altria-declares-1_11-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:11:35+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Vornado Realty Trust declares $0.74 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683531-vornado-realty-trust-declares-0_74-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:11:09+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Power Integrations gains 8% as semiconductor stocks rally",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683507-power-integrations-gains-8-as-semiconductor-stocks-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:09:44+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Cohu climbs 8% as chip stocks rally broadly",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683513-cohu-climbs-8-percent-as-chip-stocks-rally-broadly?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:08:34+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Rambus climbs 7% as semiconductor shares rally",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683508-rambus-climbs-7-as-semiconductor-shares-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:07:32+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-16T20:12:38+00:00",
+      "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {
@@ -213,77 +334,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Old Republic executive sells $960,769 in company shares",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/old-republic-executive-sells-960769-in-company-shares-93CH-5090816",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:00:58+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "US stocks jump, powered by tech shares",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap-5089522",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T20:00:24+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "\u2018I cannot get my head around spending\u2019: I retired at 45 with $5 million and no kids \u2014 yet I only splurge on business-class flights",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-16T20:00:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Maersk Line to modernize, add capacity to fleet shipping US military, humanitarian cargo",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/maersk-line-to-modernize-add-capacity-to-fleet-shipping-us-military-humanitarian-cargo-5090810",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T19:54:35+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T19:54:22+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T19:53:48+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T19:48:17+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -298,28 +353,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Adaptive Biotechnologies stock hits 52-week high at 32.24 USD",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/adaptive-biotechnologies-stock-hits-52week-high-at-3224-usd-93CH-5090807",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T19:47:10+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "S&P 500 and Nasdaq rise more than 1% each as tech rebound strengthens",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T19:46:44+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -368,6 +401,18 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "NBIS",
+      "headline": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird\u2019s Target Cut",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f0d9d6b30d85a706e9b328e5f6f6df3521b5225fa3a1c215276229a7364ea1f6",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T19:38:58+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
       "source": "CNBC Top",
@@ -411,6 +456,30 @@ window.theBriefLive = {
       "timestamp": "2026-12-16T19:28:56+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "CoreWeave Soars 12% as Jabil\u2019s AI Beat Sparks Rebound in Battered AI Stocks",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=52d40b702fd98c715f19fbc1d83776d58ee630309512d412bbcde72e0a3afa5d",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T19:28:26+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "Neocloud Capex Forecast Cut \u201cFrom $1.2 Trillion Down to $700 Billion,\u201d per George Noble. CoreWeave\u2019s Landlords Feel It First",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8b37bebfd40173b21b59747adf188a1b3d79fa98f811f875a7ed4c814ecc79b3",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T19:17:25+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -467,6 +536,17 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T18:49:31+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -539,15 +619,43 @@ window.theBriefLive = {
       "relevance_label": "Market Mover"
     },
     {
-      "type": "news",
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
       "ticker": null,
-      "headline": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
+      "headline": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management' - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T18:24:14+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T18:26:27+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "Inside a $115.8 Billion Quarter: The Vera Rubin Ramp and the Partners Building Around It",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9b4f9beddfff42090d47614e5872dc632cea7c2119e4dd224123358312592880",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T18:23:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NBIS",
+      "headline": "Inside a $115.8 Billion Quarter: The Vera Rubin Ramp and the Partners Building Around It",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9b4f9beddfff42090d47614e5872dc632cea7c2119e4dd224123358312592880",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T18:23:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -586,28 +694,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Don\u2019t blame your doctor for being burned out and distracted. Take these steps instead to make sure you\u2019re heard.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T18:19:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Use 5 phrases to respond to family 'guilt traps' during the holidays\u2014without causing a fight, says Harvard-trained psychologist",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T18:15:01+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
@@ -641,28 +727,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T18:01:41+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Cuba to pardon 709 prisoners before Christmas - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0dRTWNJM0xZeGdZR1NlM3BWVjJ3U0hTb2FhNjRZYkJ5a3hBbEFJRHFKRkF1Y0hzN0F6a3JlZzl4SnRqV0FuYTN4aGh4LWMzUm5xUFdkWHhxVFdkNHB0UWczM0lCUXhMZnZmMHB5SEJlMU9QbzZabDdVVFpOWnJnMjlEbHAtTTkyR2c3VUhaZU5sNVVhWkJNaQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T17:59:43+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "GEV",
       "headline": "GE Vernova, Bloom Energy Jump As AI Infrastructure Stocks Power Up",
       "source": "Yahoo",
@@ -683,18 +747,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-16T17:52:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "CRWV",
-      "headline": "Flox Lets Enterprises Own and Secure their Software Supply Chain With Launch of Flox Enterprise",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5ab8c895d88985e589009c10c0efa21a2837993c95cefb558f11cb754e73fcec",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T17:03:00+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
       "relevance_label": "Watchlist"
     },
     {
@@ -728,30 +780,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=022978b9d2b69d4a83b638181256b21973057bf61e964031eaf598749ac03ac9",
       "is_watchlist": true,
       "timestamp": "2026-12-16T16:19:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "CRWV",
-      "headline": "Citizens JMP\u2019s $180 Target Says CoreWeave\u2019s 70% Selloff Went Too Far",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=67747bf7893e65b88f3a281d4fa1141fef16f0d7a3ad4c11c73e4cf2a938208a",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T16:07:43+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "CRWV",
-      "headline": "Oracle Stock Jumped 10% To $108. Its Last 10 Big Jumps All Faded. Will This One?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2c5686034bb5cfd9db1bc19f942c492c4910ed4589e15307a85da4e164966457",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T15:54:47+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -793,36 +821,12 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NBIS",
-      "headline": "Palantir, Chevron upgraded: Wall Street's top analyst calls",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c2a6fba140873409e3a6d36bf473847ba984473d3641a25461bdc2f68fa1d183",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T15:19:35+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "DG",
       "headline": "How Investors Should Play Costco Stock After Its Q1 Earnings Report",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=3d183cb01bcc61561d30fc27101bfd54d87dac012922bb495edbcf225e5eb4f4",
       "is_watchlist": true,
       "timestamp": "2026-12-16T15:14:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NBIS",
-      "headline": "Nebius Group (NBIS) Secures Permits For 50 MW Spartanburg AI Data Center",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5b2a912471528388bed507cd8003272f84c4ab6df8c9ec6354e1b89cdfb25015",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T15:13:19+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
