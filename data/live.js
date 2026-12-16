@@ -1,26 +1,38 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-16T05:25:17.253998+00:00",
+  "generated_at": "2026-12-16T09:40:38.901182+00:00",
   "events": [
     {
       "type": "mover",
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "change_pct": -3.9,
-      "price": 14.04,
+      "change_pct": -3.7,
+      "price": 14.07,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T05:25:17.101062+00:00",
+      "timestamp": "2026-12-16T09:40:38.761204+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
     },
     {
       "type": "mover",
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "change_pct": -4.78,
-      "price": 117.72,
+      "ticker": "TPL",
+      "name": "Texas Pacific Land",
+      "change_pct": 3.54,
+      "price": 264.02,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T05:25:17.101056+00:00",
+      "timestamp": "2026-12-16T09:40:38.761201+00:00",
+      "relevance_score": 4.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Big Move"
+    },
+    {
+      "type": "mover",
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "change_pct": 3.08,
+      "price": 87.0,
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T09:40:38.761197+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -29,22 +41,22 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "change_pct": 3.41,
-      "price": 40.9,
+      "change_pct": 7.69,
+      "price": 42.59,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T05:25:17.101044+00:00",
+      "timestamp": "2026-12-16T09:40:38.761186+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
     },
     {
       "type": "mover",
-      "ticker": "APA",
-      "name": "APA Corp",
-      "change_pct": -4.57,
-      "price": 37.8,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "change_pct": 4.69,
+      "price": 427.65,
       "is_watchlist": true,
-      "timestamp": "2026-12-16T05:25:17.101036+00:00",
+      "timestamp": "2026-12-16T09:40:38.761177+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -52,107 +64,33 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Taiwan Fund declares $18.2429 dividend",
+      "headline": "UK flash composite PMI signals sharp slowdown in private sector growth in December",
       "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683104-taiwan-fund-declares-18_2429-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "url": "https://seekingalpha.com/news/4683135-uk-flash-composite-pmi-signals-sharp-slowdown-in-private-sector-growth-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T05:10:50+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump says Nvidia\u2019s Jensen Huang is 10 years ahead of rivals, warns against pushing him toward China",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683098-trump-says-nvidias-jensen-huang-is-10-years-ahead-of-rivals-warns-against-pushing-him-toward-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T05:10:24+00:00",
-      "relevance_score": 7.0,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Ready Capital declares $0.10 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683103-ready-capital-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T05:09:19+00:00",
+      "timestamp": "2026-12-16T09:36:11+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Skydance Corporation declares $0.05 dividend",
+      "headline": "Eurozone Composite PMI falls to 51.3 in December, signaling slowest private sector growth since June",
       "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683101-skydance-corporation-declares-0_05-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "url": "https://seekingalpha.com/news/4683133-eurozone-composite-pmi-falls-to-513-in-december-signaling-slowest-private-sector-growth-since-june?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T05:08:45+00:00",
+      "timestamp": "2026-12-16T09:34:06+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "The Eastern Company declares $0.11 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683102-the-eastern-company-declares-0_11-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T05:08:42+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "GE Vernova doubles dividend to $1 per share",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4683100-ge-vernova-doubles-dividend-to-1-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T05:06:27+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump says U.S. willing to export more chips to China, Xinhua reports",
+      "headline": "Volkswagen plans to adjust its China-made car software for European market, source says",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T05:04:56+00:00",
-      "relevance_score": 7.0,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "AJB Investment Fund II buys $9,714 in Jewett Cameron stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/ajb-investment-fund-ii-buys-9714-in-jewett-cameron-stock-93CH-5088903",
+      "url": "https://www.investing.com/news/stock-market-news/volkswagen-plans-to-adjust-its-chinamade-car-software-for-european-market-source-says-5089298",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T05:01:17+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T05:00:38+00:00",
+      "timestamp": "2026-12-16T09:24:38+00:00",
       "relevance_score": 3.0,
       "relevance_tier": "medium",
       "relevance_label": "Macro"
@@ -160,13 +98,269 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Oil rebounds on US inventory draw, shipping tensions",
+      "headline": "Factbox-Major brokerages expect S&P 500 index to extend gains in 2027",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
+      "url": "https://www.investing.com/news/economy-news/factboxmajor-brokerages-expect-sp-500-index-to-extend-gains-in-2027-5086810",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T05:00:26+00:00",
+      "timestamp": "2026-12-16T09:24:19+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Rothschild Redburn initiates Flywire stock at Neutral, sets $27.09 target",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/analyst-ratings/rothschild-redburn-initiates-flywire-stock-at-neutral-sets-2709-target-93CH-5089296",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:23:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Rothschild Redburn initiates Corpay stock with Buy, sets $586 target",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/analyst-ratings/rothschild-redburn-initiates-corpay-stock-with-buy-sets-586-target-93CH-5089297",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:23:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:23:00+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Stock futures rise as investors eye rebound after selloff",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683169-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:21:34+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Jefferies initiates Idorsia coverage with Buy rating. Here is the price target",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/analyst-ratings/jefferies-initiates-idorsia-coverage-with-buy-rating-here-is-the-price-target-5089294",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:19:47+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Indonesia central bank surprises with rate hike to defend \u2019too cheap\u2019 rupiah",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:18:40+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Euro zone growth slows to six-month low in December but new orders, confidence improve, PMI shows",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economic-indicators/euro-zone-growth-slows-to-sixmonth-low-in-december-but-new-orders-confidence-improve-pmi-shows-5089289",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:18:24+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Wayfair CEO Niraj Shah sells $2.72 million in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/wayfair-ceo-niraj-shah-sells-272-million-in-company-stock-93CH-5089288",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:16:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Biggest stock movers Wednesday: STM, WOR, and more",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683168-biggest-stock-movers-wednesday-stm-wor-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:15:50+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UK inflation rate remains at 3.6%",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:11:30+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "European indexes retreat ahead of ECB policy decision",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683134-european-stocks-retreat-ahead-of-ecb-policy-decision?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:09:44+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Government to propose \u00a3150 fee on all households to fund BBC",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T09:09:25+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Nvidia chips worth more than $200M recovered from stolen trucks in California",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683120-nvidia-chips-worth-more-than-200m-recovered-from-stolen-trucks-in-california?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T08:51:30+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T08:42:13+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4683167-enbridge-completes-exchange-of-westcoast-energy-medium-term-notes-for-enbridge-notes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T08:41:03+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T07:58:06+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": "AMD",
+      "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T07:44:36+00:00",
+      "relevance_score": 7.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": "NVDA",
+      "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T07:44:36+00:00",
+      "relevance_score": 7.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Tesco plans grocery deliveries by drone",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T07:44:32+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "PWR",
+      "headline": "Citi names top U.S. Engineering & Construction and Industrials Stocks",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ed6bb041c9fd59c2cc1ea710798dc6be1531827331fdcbf055fcdf424c516ed1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T07:35:09+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T07:34:44+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Nvidia\u2019s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight \u2014 Lutnick Defends Export Controls",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T07:27:21+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -175,69 +369,14 @@ window.theBriefLive = {
         "Putin"
       ],
       "ticker": null,
-      "headline": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+      "headline": "\u2018Putin wants to make a deal,\u2019 Trump says, but Zelenskyy likely does not",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
       "is_watchlist": true,
-      "timestamp": "2026-12-16T05:00:22+00:00",
+      "timestamp": "2026-12-16T07:26:47+00:00",
       "relevance_score": 8.0,
       "relevance_tier": "high",
       "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Wednesday's Economic Calendar",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4682771-wednesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T05:00:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-fall-on-report-of-imperial-brands-rejecting-takeover-bid-5088891",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T04:54:10+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Accenture completes \u00a5108.1B tender offer for Japan\u2019s GSX",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/accenture-completes-1081b-tender-offer-for-japans-gsx-93CH-5088887",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T04:48:47+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Ezra Jack Cattan sells $29,054 in NextNRG stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/ezra-jack-cattan-sells-29054-in-nextnrg-stock-93CH-5088886",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T04:46:14+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Precipio director buys $179,609 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/precipio-director-buys-179609-in-stock-93CH-5088884",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T04:45:55+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -246,32 +385,102 @@ window.theBriefLive = {
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T04:13:32+00:00",
+      "timestamp": "2026-12-16T07:25:17+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": "NVDA",
-      "headline": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
+      "headline": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=80ca3d8baf8e9ff80071939edd9537ac19771efff5fd465dd60e508e54ca7531",
+      "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3",
       "is_watchlist": true,
-      "timestamp": "2026-12-16T03:45:51+00:00",
+      "timestamp": "2026-12-16T07:00:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3725fef53d05f20b8bc9f90377936a0f564b39b9fc133e6374a812dbf959cb40",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T03:03:00+00:00",
-      "relevance_score": 3.5,
+      "ticker": null,
+      "headline": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T06:09:03+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T05:55:59+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-16T04:30:09+00:00",
+      "relevance_score": 4.0,
       "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": "DG",
+      "headline": "Wealthy Shoppers Are Trading Down. These 3 Discount Retailers Are Cashing In.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=879c1a8175dde1614b74745cf980f0dd7e03eac16e787326abf4e12a394f084f",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T04:20:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "Selling AI Because Of Democrat Tax Hikes Is Absurd",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=edfe2e1cc16990e62b33e55aa044a228b47eaa4e75d5e04016c2ca60b366e175",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T04:07:20+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1f11c3389b91b82f3fa759a3d395bc0ddf4edc07c2d61be4177e1be3108117e1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T03:57:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "Different Bubble, Same Results",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=d3203bfbd1a8afb653ed031d3b1e2bb3eae6e3d7c4123eb167ccca379ca6b827",
+      "is_watchlist": true,
+      "timestamp": "2026-12-16T03:20:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
       "relevance_label": "Watchlist"
     },
     {
@@ -284,33 +493,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-16T03:00:46+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T02:54:29+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Michael Burry Says 2027 Bear Market Warning \u2018Sounds Familiarish\u2019 \u2014 Jim Cramer Shares 3 Rules To Survive The Rout",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ea11b0e2989ed6e0dccf886f4a81895b5c91eeb3a2c2f2d1eb047cb16849340e",
-      "is_watchlist": true,
-      "timestamp": "2026-12-16T02:45:41+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -399,17 +581,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-16T00:17:43+00:00",
       "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Tesco plans grocery deliveries by drone",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T00:16:03+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -515,17 +686,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T22:20:53+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
@@ -559,28 +719,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T21:46:32+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T21:44:00+00:00",
-      "relevance_score": -4.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "CRWV",
       "headline": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
       "source": "Yahoo",
@@ -590,17 +728,6 @@ window.theBriefLive = {
       "relevance_score": 3.5,
       "relevance_tier": "medium",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T21:23:39+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -625,29 +752,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "CRWV",
-      "headline": "Dear CoreWeave Stock Fans, Mark Your Calendars for December 21",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f7406de27ad5a1effb0525b08c6dd5590ae582699362561eac6278b346c90528",
-      "is_watchlist": true,
-      "timestamp": "2026-12-15T21:09:03+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T21:01:24+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -736,18 +840,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "AMD",
-      "headline": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3d6aa57ff48c8b72aca4b59bad45cefaf2f4d961a0c8c960f3ab9ade36369ee0",
-      "is_watchlist": true,
-      "timestamp": "2026-12-15T19:02:25+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "XLE",
       "headline": "Sector Update: Energy Stocks Fall Tuesday Afternoon",
       "source": "Yahoo",
@@ -820,18 +912,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "PWR",
-      "headline": "Quanta Services Is Up 39% in 2026, and the Build-Out Runs \u201cWell Past 2030,\u201d Says Its CEO. Time to Buy?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=aeac9c7bba5d8d123a12c0b662e919536241d8d4bb7be7c8d4c2f677bd69d919",
-      "is_watchlist": true,
-      "timestamp": "2026-12-15T16:51:03+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
       "source": "BBC Business",
@@ -855,18 +935,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "IWM",
-      "headline": "Treasury Bond Diversification In This High Risk Environment",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=f4ea585f3db7894cc52c691684889a298ad2e3ceefd54f8c337578eefaf93a92",
-      "is_watchlist": true,
-      "timestamp": "2026-12-15T16:30:06+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "TTD",
       "headline": "Trade Desk (TTD) Stock May Be 30% Undervalued As YouTube Ad Access Looms",
       "source": "Yahoo",
@@ -875,18 +943,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-15T16:08:26+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "Longest Negative Market Signal Since 2018:\u00a0 How The Fed Will Unlock The Next Big Breakout",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=01a4876169cbd16704128710e0854b45c227bcc72cc1564f09e726c506cb974e",
-      "is_watchlist": true,
-      "timestamp": "2026-12-15T15:34:17+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
       "relevance_label": "Watchlist"
     },
     {
@@ -900,17 +956,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Meet the supermarket bargain hunters doing Christmas dinner for under \u00a320",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T15:14:24+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -944,29 +989,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=3bf7300acd5570a0ae10a903f3ab60ff83ad11b3f51e71e70d35b61ec1af9fdd",
       "is_watchlist": true,
       "timestamp": "2026-12-15T15:00:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Tesla's self-driving system approved for whole of EU",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T14:06:38+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "DG",
-      "headline": "Squarespace Introduces Cash Acceptance in Partnership with Stripe, Allowing Merchants to Add Cash at Thousands of Retailers Nationwide",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=257e1bbe9ca17905a37548bd25d54ab87f382da3c6a139706e55cef33b9822fa",
-      "is_watchlist": true,
-      "timestamp": "2026-12-15T14:03:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -1098,17 +1120,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-15T08:44:20+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
