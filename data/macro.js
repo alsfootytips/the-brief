@@ -1,62 +1,62 @@
 window.theBriefMacro = {
-  "generated_at": "2026-12-17T14:54:25.524726+00:00",
+  "generated_at": "2026-12-17T17:28:00.390857+00:00",
   "snapshot": {
     "^TNX": {
       "name": "10Y Treasury yield",
-      "value": 4.96,
-      "change_pct_1d": 1.39,
-      "change_pct_1w": 1.64
+      "value": 4.97,
+      "change_pct_1d": 1.63,
+      "change_pct_1w": 1.88
     },
     "^FVX": {
       "name": "5Y Treasury yield",
-      "value": 4.8,
-      "change_pct_1d": 1.48,
-      "change_pct_1w": 1.29
+      "value": 4.81,
+      "change_pct_1d": 1.82,
+      "change_pct_1w": 1.63
     },
     "^IRX": {
       "name": "13W T-Bill yield",
       "value": 4.28,
-      "change_pct_1d": 0.12,
-      "change_pct_1w": 0.82
+      "change_pct_1d": 0.16,
+      "change_pct_1w": 0.87
     },
     "^TYX": {
       "name": "30Y Treasury yield",
       "value": 5.36,
-      "change_pct_1d": 1.11,
-      "change_pct_1w": 1.71
+      "change_pct_1d": 1.23,
+      "change_pct_1w": 1.82
     },
     "^VIX": {
       "name": "VIX (volatility)",
-      "value": 21.72,
-      "change_pct_1d": -8.62,
-      "change_pct_1w": -6.58
+      "value": 20.87,
+      "change_pct_1d": -12.2,
+      "change_pct_1w": -10.24
     },
     "GC=F": {
       "name": "Gold futures",
-      "value": 3694.0,
-      "change_pct_1d": 1.52,
-      "change_pct_1w": -1.33
+      "value": 3708.6,
+      "change_pct_1d": 1.92,
+      "change_pct_1w": -0.94
     },
     "CL=F": {
       "name": "WTI Crude futures",
-      "value": 80.58,
-      "change_pct_1d": 2.86,
-      "change_pct_1w": 4.38
+      "value": 81.08,
+      "change_pct_1d": 3.5,
+      "change_pct_1w": 5.03
     },
     "DX-Y.NYB": {
       "name": "US Dollar Index",
-      "value": 106.33,
-      "change_pct_1d": -0.27,
-      "change_pct_1w": 0.78
+      "value": 106.17,
+      "change_pct_1d": -0.42,
+      "change_pct_1w": 0.62
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "value": 45801.11,
-      "change_pct_1d": 4.12,
-      "change_pct_1w": -3.75
+      "value": 46231.42,
+      "change_pct_1d": 5.1,
+      "change_pct_1w": -2.85
     },
     "_yield_curve": {
-      "spread_10y_13w_bps": 68,
+      "spread_10y_13w_bps": 69,
       "inverted": false
     }
   }
