@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-17T01:31:57.683622+00:00",
+  "generated_at": "2026-12-17T02:00:01.866796+00:00",
   "gainers": [
     {
       "ticker": "CRWV",

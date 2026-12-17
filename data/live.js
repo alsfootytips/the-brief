@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-17T01:31:57.687098+00:00",
+  "generated_at": "2026-12-17T02:00:01.943846+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 4.94,
       "price": 610.0,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685123+00:00",
+      "timestamp": "2026-12-17T02:00:01.869005+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": 5.62,
       "price": 24.06,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685121+00:00",
+      "timestamp": "2026-12-17T02:00:01.869002+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": 4.66,
       "price": 124.78,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685119+00:00",
+      "timestamp": "2026-12-17T02:00:01.868999+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": 9.2,
       "price": 93.44,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685117+00:00",
+      "timestamp": "2026-12-17T02:00:01.868996+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -56,7 +56,7 @@ window.theBriefLive = {
       "change_pct": 9.01,
       "price": 769.76,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685110+00:00",
+      "timestamp": "2026-12-17T02:00:01.868970+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -68,7 +68,7 @@ window.theBriefLive = {
       "change_pct": 14.57,
       "price": 47.25,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685108+00:00",
+      "timestamp": "2026-12-17T02:00:01.868965+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -80,10 +80,146 @@ window.theBriefLive = {
       "change_pct": 10.17,
       "price": 458.07,
       "is_watchlist": true,
-      "timestamp": "2026-12-17T01:31:57.685102+00:00",
+      "timestamp": "2026-12-17T02:00:01.868956+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Stocks rally ahead on cues from Wall Street, central banks loom",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:42:31+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "TSMC confirms new $22.6 billion factory in Texas",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:42:18+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:39:29+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Australia\u2019s opposition plans to summon Woolworths executives over cyberattack",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack-5091427",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:37:05+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Brazilian director\u2019s death at 30 puts mpox outbreak in spotlight",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:36:38+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
+      "is_watchlist": true,
+      "timestamp": "2026-12-17T01:36:23+00:00",
+      "relevance_score": 5.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:34:16+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Delek US Holdings executive sells over $266,000 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/delek-us-holdings-executive-sells-over-266000-in-common-stock-93CH-5091418",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:31:11+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Paysign chief legal officer sells $473,350 in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/paysign-chief-legal-officer-sells-473350-in-company-stock-93CH-5091417",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:31:08+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Tenet Healthcare director sells $1.43M in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/tenet-healthcare-director-sells-143m-in-stock-93CH-5091416",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:30:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:30:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T01:22:57+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -93,28 +229,6 @@ window.theBriefLive = {
       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "is_watchlist": false,
       "timestamp": "2026-12-17T01:19:32+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Australia unemployment dips in November, market still seeks rate cuts",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/australia-unemployment-dips-in-november-market-still-seeks-rate-cuts-5091407",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T01:18:20+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Cricut CEO Ashish Arora sells $2.03M in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/cricut-ceo-ashish-arora-sells-203m-in-company-stock-93CH-5091406",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T01:16:19+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -132,60 +246,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Ryan Specialty CHRO sells $124k in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/ryan-specialty-chro-sells-124k-in-company-stock-93CH-5091405",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T01:16:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-17T01:15:00+00:00",
       "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump says Microsoft, Amazon to join White House AI accord",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393",
-      "is_watchlist": true,
-      "timestamp": "2026-12-17T01:01:37+00:00",
-      "relevance_score": 5.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Arista Networks COO sells $243,750 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/arista-networks-coo-sells-243750-in-company-stock-93CH-5091392",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T01:01:11+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "MannKind executive sells $156,104 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/mannkind-executive-sells-156104-in-company-stock-93CH-5091391",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T01:01:09+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -202,34 +268,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Analysis-NYC safety bill could disrupt Amazon\u2019s low-cost delivery model",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/analysisnyc-safety-bill-could-disrupt-amazons-lowcost-delivery-model-5090574",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T00:54:20+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
       "is_watchlist": false,
       "timestamp": "2026-12-17T00:52:38+00:00",
       "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Australia jobs rise below forecasts in Nov; unemployment rate falls to 4.8%",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economic-indicators/australia-jobs-rise-below-forecasts-in-nov-unemployment-rate-falls-to-48-5091383",
-      "is_watchlist": false,
-      "timestamp": "2026-12-17T00:51:05+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -254,6 +298,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-17T00:18:13+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T00:15:25+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -288,6 +344,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-17T00:07:29+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-17T00:01:01+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -381,12 +449,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "headline": "Lawmakers' year-end dilemma: How to pass 'must-pass' US defense bill - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUhxUVB0Snd2S2FWYk9wYTBnS1BrTWhRQkNhbW94OUN2NGJDWkwwWGdHRm9NV3U2YkhSeWg4ZWlleTMyRHJOOV9WclVZN1RNZkx0Ym9zakNJOEthY3d1Mng5U2V1NUE2QlRSZktXNzBwQ2o5LTg2ZFkwaUtOSUZISktVR3NkV0NGQWNjWmxZX0VHZ2hybFBWTUMwUzJhSGhwQ0NsRmpoWTJUQjgxczBPQ3ROSXU?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-16T23:10:02+00:00",
-      "relevance_score": 2.5,
+      "timestamp": "2026-12-16T23:08:26+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -410,18 +478,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-16T23:00:44+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T22:56:01+00:00",
-      "relevance_score": 4.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -696,17 +752,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T21:15:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "XLE",
       "headline": "Energy ETF holdings and concentration: XLE and VDE compared after the selloff",
       "source": "Yahoo",
@@ -728,28 +773,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T21:06:02+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Disney\u2019s ABC renews \u2018Jimmy Kimmel Live!\u2019 for one year",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T21:00:15+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -955,17 +978,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T15:27:07+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "TTD",
       "headline": "Palantir, Chevron upgraded: Wall Street's top analyst calls",
       "source": "Yahoo",
@@ -1011,17 +1023,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T12:55:28+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
