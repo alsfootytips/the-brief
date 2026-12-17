@@ -1,120 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-16T20:37:30+00:00",
+  "generated_at": "2026-12-17T01:31:57+00:00",
   "by_date": {
-    "2026-12-16": [
-      {
-        "ticker": "ABM",
-        "date": "2026-12-16",
-        "hour": "bmo",
-        "eps_estimate": 1.2575,
-        "revenue_estimate": 2394401071,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BLIN",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": 0.0102,
-        "revenue_estimate": 5049000,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "FCEL",
-        "date": "2026-12-16",
-        "hour": "amc",
-        "eps_estimate": -0.3999,
-        "revenue_estimate": 47714916,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "JBL",
-        "date": "2026-12-16",
-        "hour": "bmo",
-        "eps_estimate": 4.0907,
-        "revenue_estimate": 11029594910,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "LEN",
-        "date": "2026-12-16",
-        "hour": "amc",
-        "eps_estimate": 1.4935,
-        "revenue_estimate": 8905113126,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "MLKN",
-        "date": "2026-12-16",
-        "hour": "amc",
-        "eps_estimate": 0.4641,
-        "revenue_estimate": 1006403400,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NKE",
-        "date": "2026-12-16",
-        "hour": "amc",
-        "eps_estimate": 0.3852,
-        "revenue_estimate": 11210844601,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PKTX",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PMCB",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PURE",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "RFL",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SDCH",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "TOUR",
-        "date": "2026-12-16",
-        "hour": "bmo",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "UXIN",
-        "date": "2026-12-16",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-17": [
       {
         "ticker": "ACN",
@@ -943,6 +829,32 @@ window.theBriefEarnings = {
       {
         "ticker": "YMT",
         "date": "2026-12-30",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-31": [
+      {
+        "ticker": "BRW",
+        "date": "2026-12-31",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OWPC",
+        "date": "2026-12-31",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SABA",
+        "date": "2026-12-31",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
