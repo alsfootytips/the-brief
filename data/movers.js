@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-18T01:07:02.840339+00:00",
+  "generated_at": "2026-12-18T02:20:21.536541+00:00",
   "gainers": [
     {
       "ticker": "AMD",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVD...\""
+      "move_reason": "News: \"Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt\""
     },
     {
       "ticker": "NVDA",
@@ -23,13 +23,13 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Nvidia Stock a Bargain or a Falling Knife?\""
+      "move_reason": "News: \"Top 5 Debt Free Stocks to Buy for 2027\""
     },
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.77,
-      "change_pct": 7.12,
+      "price": 25.68,
+      "change_pct": 6.75,
       "volume_ratio": 1.05,
       "is_watchlist": true,
       "is_index": false,
@@ -167,7 +167,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Was Last Week's Flirt With A Market Correction Just A Pause En Route To Bear Market?\""
+      "move_reason": "News: \"Sector Update: Energy Stocks Gain Late Afternoon\""
     },
     {
       "ticker": "XLK",
@@ -227,7 +227,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVD...\""
+      "move_reason": "News: \"Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt\""
     },
     {
       "ticker": "APA",
@@ -280,8 +280,8 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 264.7,
-      "change_pct": 2.38,
+      "price": 264.71,
+      "change_pct": 2.39,
       "volume_ratio": 1.01,
       "is_watchlist": true,
       "is_index": true,
@@ -311,13 +311,13 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Nvidia Stock a Bargain or a Falling Knife?\""
+      "move_reason": "News: \"Top 5 Debt Free Stocks to Buy for 2027\""
     },
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.77,
-      "change_pct": 7.12,
+      "price": 25.68,
+      "change_pct": 6.75,
       "volume_ratio": 1.05,
       "is_watchlist": true,
       "is_index": false,
@@ -383,7 +383,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Was Last Week's Flirt With A Market Correction Just A Pause En Route To Bear Market?\""
+      "move_reason": "News: \"Sector Update: Energy Stocks Gain Late Afternoon\""
     }
   ],
   "indices": [
@@ -400,8 +400,8 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 264.7,
-      "change_pct": 2.38,
+      "price": 264.71,
+      "change_pct": 2.39,
       "volume_ratio": 1.01,
       "is_watchlist": true,
       "is_index": true,
@@ -664,16 +664,16 @@ window.theBriefMovers = {
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.77,
-      "change_pct": 7.12,
+      "price": 25.68,
+      "change_pct": 6.75,
       "score": 5.0,
       "signals": [
-        "Moved +7.12% \u2014 a 1.7\u03c3 move vs typical 4.3% daily vol",
+        "Moved +6.75% \u2014 a 1.6\u03c3 move vs typical 4.3% daily vol",
         "3 news items in the last 3 days",
         "Forward P/E 9.9 (cheap on absolute basis)"
       ],
       "reasons": [
-        "Moved +7.12% \u2014 a 1.7\u03c3 move vs typical 4.3% daily vol",
+        "Moved +6.75% \u2014 a 1.6\u03c3 move vs typical 4.3% daily vol",
         "3 news items in the last 3 days",
         "Forward P/E 9.9 (cheap on absolute basis)"
       ],
