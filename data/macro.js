@@ -1,5 +1,5 @@
 window.theBriefMacro = {
-  "generated_at": "2026-12-18T15:21:48.712893+00:00",
+  "generated_at": "2026-12-18T17:08:23.289820+00:00",
   "snapshot": {
     "^TNX": {
       "name": "10Y Treasury yield",
@@ -10,8 +10,8 @@ window.theBriefMacro = {
     "^FVX": {
       "name": "5Y Treasury yield",
       "value": 4.82,
-      "change_pct_1d": 0.27,
-      "change_pct_1w": 2.4
+      "change_pct_1d": 0.31,
+      "change_pct_1w": 2.44
     },
     "^IRX": {
       "name": "13W T-Bill yield",
@@ -21,39 +21,39 @@ window.theBriefMacro = {
     },
     "^TYX": {
       "name": "30Y Treasury yield",
-      "value": 5.38,
-      "change_pct_1d": 0.21,
-      "change_pct_1w": 2.54
+      "value": 5.37,
+      "change_pct_1d": 0.19,
+      "change_pct_1w": 2.52
     },
     "^VIX": {
       "name": "VIX (volatility)",
-      "value": 19.48,
-      "change_pct_1d": -4.42,
-      "change_pct_1w": -20.85
+      "value": 18.04,
+      "change_pct_1d": -11.48,
+      "change_pct_1w": -26.7
     },
     "GC=F": {
       "name": "Gold futures",
-      "value": 3654.4,
-      "change_pct_1d": -2.15,
-      "change_pct_1w": -0.95
+      "value": 3668.5,
+      "change_pct_1d": -1.77,
+      "change_pct_1w": -0.57
     },
     "CL=F": {
       "name": "WTI Crude futures",
-      "value": 81.06,
-      "change_pct_1d": -0.55,
-      "change_pct_1w": 4.57
+      "value": 80.8,
+      "change_pct_1d": -0.87,
+      "change_pct_1w": 4.23
     },
     "DX-Y.NYB": {
       "name": "US Dollar Index",
-      "value": 106.4,
-      "change_pct_1d": 0.33,
-      "change_pct_1w": 0.46
+      "value": 106.25,
+      "change_pct_1d": 0.19,
+      "change_pct_1w": 0.31
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "value": 44999.64,
-      "change_pct_1d": 0.51,
-      "change_pct_1w": -1.53
+      "value": 45330.9,
+      "change_pct_1d": 1.25,
+      "change_pct_1w": -0.8
     },
     "_yield_curve": {
       "spread_10y_13w_bps": 69,
