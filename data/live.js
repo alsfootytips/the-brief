@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-19T00:58:45.074274+00:00",
+  "generated_at": "2026-12-19T02:30:50.289991+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 5.69,
       "price": 15.5,
       "is_watchlist": true,
-      "timestamp": "2026-12-19T00:58:45.071973+00:00",
+      "timestamp": "2026-12-19T02:30:50.288250+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -17,10 +17,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "SOFI",
       "name": "SOFI",
-      "change_pct": 5.16,
-      "price": 13.26,
+      "change_pct": 5.22,
+      "price": 13.27,
       "is_watchlist": false,
-      "timestamp": "2026-12-19T00:58:45.071970+00:00",
+      "timestamp": "2026-12-19T02:30:50.288248+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -29,10 +29,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "PLTR",
       "name": "PLTR",
-      "change_pct": 5.21,
-      "price": 204.94,
+      "change_pct": 5.29,
+      "price": 205.1,
       "is_watchlist": false,
-      "timestamp": "2026-12-19T00:58:45.071966+00:00",
+      "timestamp": "2026-12-19T02:30:50.288246+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -41,10 +41,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "change_pct": 4.26,
-      "price": 106.7,
+      "change_pct": 4.44,
+      "price": 106.88,
       "is_watchlist": true,
-      "timestamp": "2026-12-19T00:58:45.071962+00:00",
+      "timestamp": "2026-12-19T02:30:50.288243+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -53,10 +53,10 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "change_pct": 9.05,
-      "price": 56.28,
+      "change_pct": 9.41,
+      "price": 56.47,
       "is_watchlist": true,
-      "timestamp": "2026-12-19T00:58:45.071952+00:00",
+      "timestamp": "2026-12-19T02:30:50.288236+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -68,10 +68,134 @@ window.theBriefLive = {
       "change_pct": 3.04,
       "price": 40.33,
       "is_watchlist": true,
-      "timestamp": "2026-12-19T00:58:45.071943+00:00",
+      "timestamp": "2026-12-19T02:30:50.288231+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Grindr director sells $8.7 million in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/grindr-director-sells-87-million-in-company-stock-93CH-5096087",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:16:13+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Adaptive Biotechnologies CFO sells $1.74 million in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/adaptive-biotechnologies-cfo-sells-174-million-in-stock-93CH-5096086",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:16:12+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "agilon health president Benjamin Shaker sells $1.19M in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/agilon-health-president-benjamin-shaker-sells-119m-in-stock-93CH-5096085",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:16:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Anthropic expands Claude safeguards, to block pretraining research",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:06:21+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Ethereum Climbs 10% In Bullish Trade",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:05:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Ciena director Devinder Kumar reports $6,716 stock sale",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/ciena-director-devinder-kumar-reports-6716-stock-sale-93CH-5096070",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:01:17+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saba Capital buys $1.13M of BlackRock TCP Capital stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-113m-of-blackrock-tcp-capital-stock-93CH-5096069",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:01:07+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Tutor Perini executive sells $389,440 in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/tutor-perini-executive-sells-389440-in-company-stock-93CH-5096067",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T02:00:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Review & Preview: Santa\u2019s Coming!",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=63e74dc0ef01a9657d8e6c8d8d2e4e886a1f6d08ce521bd29a886043e226fd7a",
+      "is_watchlist": true,
+      "timestamp": "2026-12-19T00:55:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e7b098ca10467712b1ab85a07c4c4ff1e71050b0d1694c5fb2b01576d54f82e6",
+      "is_watchlist": true,
+      "timestamp": "2026-12-19T00:53:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Nvidia Stock\u2019s Recovery Is an Uphill Battle",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=80cc8fcdb1527c2748d8c9fc878c6ac1fa75a8836965653ef1e8c3aabfe5b04b",
+      "is_watchlist": true,
+      "timestamp": "2026-12-19T00:49:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -87,99 +211,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Russia accuses Ukraine of Black Sea escalation",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:36:36+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Butterfly Network director sells $9.8 million in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/butterfly-network-director-sells-98-million-in-company-stock-93CH-5095979",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:31:05+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Arista Networks director Giancarlo sells $1M in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/arista-networks-director-giancarlo-sells-1m-in-stock-93CH-5095978",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:30:55+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Stocks close higher for third day but Micron weighs on chip rally",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:30:21+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "PhenixFIN CEO David Lorber buys $197K in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/phenixfin-ceo-david-lorber-buys-197k-in-company-stock-93CH-5095965",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:15:55+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Via Transportation CEO sells $2.2M in stock for taxes",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/via-transportation-ceo-sells-22m-in-stock-for-taxes-93CH-5095963",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:15:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Okta CFO Brett Tighe sells $11.8M in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/okta-cfo-brett-tighe-sells-118m-in-company-stock-93CH-5095964",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:15:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-19T00:15:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "V2X appoints Ernst & Young as new auditor, replacing RSM US",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/sec-filings/v2x-appoints-ernst--young-as-new-auditor-replacing-rsm-us-93CH-5095955",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T00:10:44+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -251,18 +287,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a75bb9b176bf94d81ead992f3c5b57578c2786783b7dbfb6a500000a9696ecf2",
-      "is_watchlist": true,
-      "timestamp": "2026-12-18T22:55:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Quest Diagnostics data breach impacts 2.45M customers",
       "source": "Seeking Alpha Market",
@@ -271,18 +295,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-18T22:49:40+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Forget Nvidia: SpaceX Has More to Lose From Anthropic\u2019s Possible $17 Billion Chip Borrowing",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=445b0f7cf5b1b0e5e0b59f799fa63603632a3b91b4114a9227e9b7cf820f530e",
-      "is_watchlist": true,
-      "timestamp": "2026-12-18T22:48:36+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -316,18 +328,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-18T22:40:19+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Hedge Funds\u2019 5 Favorite Stocks Right Now",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=374fbbf9ccfbcf812dee34691e235a9916a4d6cd2851393b03ccf9846ce0650b",
-      "is_watchlist": true,
-      "timestamp": "2026-12-18T22:37:39+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -521,6 +521,18 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=5d9fbe75207733867051aaae6de7762d4cbcb0b24fcd23464b149cb600c69e61",
       "is_watchlist": true,
       "timestamp": "2026-12-18T21:01:54+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "TTD",
+      "headline": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing \u201cEncouraging Signs of Life\u201d",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ff01a538bc52e75b392e53f0bb4efbafdc17c16a017bec193354979759c282f8",
+      "is_watchlist": true,
+      "timestamp": "2026-12-18T20:53:17+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -826,6 +838,18 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "TTD",
+      "headline": "Has Trade Desk Stock Become A Different Bet?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3a7e09d6ed8f7378afe8bde71186f994464e6c9c25524672a9b89668ec7ea3d5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-18T15:35:11+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
       "source": "CNBC Top",
@@ -850,11 +874,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": "IWM",
-      "headline": "S&P 500 And Banking Stocks: An Unusual 2026 Divergence And Our 2027 Outlook",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7dca5dcd2eb64dbd3765c7d5b1044ed9f78c792b0b6d315ffb2f03cbb9660a51",
+      "headline": "S&P 500 Today: What Investors Need to Know at the Stock Market\u2019s Open",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e18c6b0597c8fb0f6144e31e22daebd16adf3999631315fd5cba7e4b1f352308",
       "is_watchlist": true,
-      "timestamp": "2026-12-18T15:06:23+00:00",
+      "timestamp": "2026-12-18T15:09:52+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -862,11 +886,23 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": "IWM",
-      "headline": "My 2027 Outlook: 6 Stocks I Would Buy As The Market Changes",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=95d10d61372c33b40fac7b8bec4acf30dc8fa125c7c8f0a33e87bcde77627b17",
+      "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=57fa236c48861299b5507a946060a1fe1a242d7490d86c5042605f090ca257a1",
       "is_watchlist": true,
-      "timestamp": "2026-12-18T15:02:33+00:00",
+      "timestamp": "2026-12-18T15:08:07+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "S&P 500 And Banking Stocks: An Unusual 2026 Divergence And Our 2027 Outlook",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=7dca5dcd2eb64dbd3765c7d5b1044ed9f78c792b0b6d315ffb2f03cbb9660a51",
+      "is_watchlist": true,
+      "timestamp": "2026-12-18T15:06:23+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -908,18 +944,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "IWM",
-      "headline": "No More New Wars (Except With Cuba)",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=cf5d4c6137268e6d601a31afc86075cedd8c3ffb255e5c667bdc389bf4ad08d2",
-      "is_watchlist": true,
-      "timestamp": "2026-12-18T14:39:52+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "OXY",
       "headline": "OPEC Sees \u201cAbsolutely Not\u201d Any Sign of a 2027 Oil Glut. Exxon Holders Should Hope It\u2019s Right",
       "source": "Yahoo",
@@ -928,6 +952,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-18T14:06:25+00:00",
       "relevance_score": 3.5,
       "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "OSCR",
+      "headline": "Best Growth Stocks to Buy for December 18th",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b171ae854e90e97a22f995b758c2871930df4907d7bd62b228d4e70720af1064",
+      "is_watchlist": true,
+      "timestamp": "2026-12-18T12:35:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
       "relevance_label": "Watchlist"
     },
     {
@@ -986,18 +1022,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-18T10:28:56+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "TTD",
-      "headline": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=971ef9137bd8212468bd8b9546b0fb42cecd2b4d24ccb2adf95e500d7d10415b",
-      "is_watchlist": true,
-      "timestamp": "2026-12-18T08:15:57+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -1075,18 +1099,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-17T18:25:13+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "TTD",
-      "headline": "APP Stock Sinks 36% in a Year: Buy, Hold or Sell the Stock?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=840416d9b57d2c51a97ea0d639d022fd1fe79296ae4bb9e3936451d7fc3cebde",
-      "is_watchlist": true,
-      "timestamp": "2026-12-17T17:36:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
