@@ -1,40 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-18T23:27:56+00:00",
+  "generated_at": "2026-12-19T00:58:45+00:00",
   "by_date": {
-    "2026-12-18": [
-      {
-        "ticker": "CCL",
-        "date": "2026-12-18",
-        "hour": "bmo",
-        "eps_estimate": 0.224,
-        "revenue_estimate": 6460486563,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "DRI",
-        "date": "2026-12-18",
-        "hour": "bmo",
-        "eps_estimate": 2.283,
-        "revenue_estimate": 3304962672,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SIF",
-        "date": "2026-12-18",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "WGO",
-        "date": "2026-12-18",
-        "hour": "bmo",
-        "eps_estimate": 0.3373,
-        "revenue_estimate": 651886532,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-21": [
       {
         "ticker": "AIMUF",

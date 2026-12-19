@@ -1,5 +1,5 @@
 window.theBriefMacro = {
-  "generated_at": "2026-12-18T23:27:56.673692+00:00",
+  "generated_at": "2026-12-19T00:58:45.615082+00:00",
   "snapshot": {
     "^TNX": {
       "name": "10Y Treasury yield",
@@ -51,9 +51,9 @@ window.theBriefMacro = {
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "value": 45657.5,
-      "change_pct_1d": 1.98,
-      "change_pct_1w": -0.09
+      "value": 46147.36,
+      "change_pct_1d": 3.07,
+      "change_pct_1w": 0.99
     },
     "_yield_curve": {
       "spread_10y_13w_bps": 69,

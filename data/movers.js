@@ -1,11 +1,11 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-18T23:27:56.463751+00:00",
+  "generated_at": "2026-12-19T00:58:45.070317+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 55.92,
-      "change_pct": 8.36,
+      "price": 56.28,
+      "change_pct": 9.05,
       "volume_ratio": 1.39,
       "is_watchlist": true,
       "is_index": false,
@@ -16,8 +16,8 @@ window.theBriefMovers = {
     {
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "price": 15.45,
-      "change_pct": 5.32,
+      "price": 15.5,
+      "change_pct": 5.69,
       "volume_ratio": 1.82,
       "is_watchlist": true,
       "is_index": false,
@@ -28,8 +28,8 @@ window.theBriefMovers = {
     {
       "ticker": "PLTR",
       "name": "PLTR",
-      "price": 204.85,
-      "change_pct": 5.16,
+      "price": 204.94,
+      "change_pct": 5.21,
       "volume_ratio": 1.92,
       "is_watchlist": false,
       "is_index": false,
@@ -40,8 +40,8 @@ window.theBriefMovers = {
     {
       "ticker": "SOFI",
       "name": "SOFI",
-      "price": 13.19,
-      "change_pct": 4.59,
+      "price": 13.26,
+      "change_pct": 5.16,
       "volume_ratio": 1.08,
       "is_watchlist": false,
       "is_index": false,
@@ -52,20 +52,20 @@ window.theBriefMovers = {
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 106.02,
-      "change_pct": 3.6,
+      "price": 106.7,
+      "change_pct": 4.26,
       "volume_ratio": 0.87,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"IREN Stock\u2019s Massive Sell-Off May Be Overlooking One Key Detail\""
+      "move_reason": "News: \"Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWea...\""
     },
     {
       "ticker": "MSFT",
       "name": "MSFT",
-      "price": 452.85,
-      "change_pct": 3.11,
+      "price": 454.44,
+      "change_pct": 3.47,
       "volume_ratio": 1.66,
       "is_watchlist": false,
       "is_index": false,
@@ -86,6 +86,18 @@ window.theBriefMovers = {
       "move_reason": "News: \"Equinor & Eni Secure 10-Year Gas Supply Deal for the French Market\""
     },
     {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.51,
+      "change_pct": 2.71,
+      "volume_ratio": 1.18,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.\""
+    },
+    {
       "ticker": "XLC",
       "name": "Communication Services Select",
       "price": 113.99,
@@ -97,28 +109,16 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.17,
-      "change_pct": 2.47,
-      "volume_ratio": 1.18,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"Darden Restaurants, Inc. Q2 2027 Earnings Call Summary\""
-    },
-    {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 60.07,
-      "change_pct": 2.35,
+      "price": 60.09,
+      "change_pct": 2.39,
       "volume_ratio": 1.29,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"I'm Betting Big On A Major Market Rotation: 2027 S&P 500 Sector Outlook\""
+      "move_reason": "News: \"Sector Update: Energy Stocks Higher Late Afternoon\""
     },
     {
       "ticker": "XLY",
@@ -134,8 +134,8 @@ window.theBriefMovers = {
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 50.21,
-      "change_pct": 1.97,
+      "price": 50.18,
+      "change_pct": 1.91,
       "volume_ratio": 1.31,
       "is_watchlist": true,
       "is_index": false,
@@ -144,11 +144,23 @@ window.theBriefMovers = {
       "move_reason": "News: \"OPEC Sees \u201cAbsolutely Not\u201d Any Sign of a 2027 Oil Glut. Exxon Holders Should Hope It\u2019s Rig...\""
     },
     {
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "price": 820.0,
+      "change_pct": 1.84,
+      "volume_ratio": 1.11,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Jim Cramer: AI Suppliers From Chips to Gas Turbines \u201cMore Than Quadrupled Their Earnings.\u201d...\""
+    },
+    {
       "ticker": "VUAG.L",
       "name": "VUAG.L",
       "price": 110.68,
       "change_pct": 1.82,
-      "volume_ratio": 1.1,
+      "volume_ratio": 0.96,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -165,46 +177,34 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova",
-      "price": 818.0,
-      "change_pct": 1.59,
-      "volume_ratio": 1.11,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind\""
     }
   ],
   "losers": [
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.05,
-      "change_pct": -2.04,
+      "price": 25.1,
+      "change_pct": -1.84,
       "volume_ratio": 1.16,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Health Insurers for 2027 as Pricing Discipline Eases Cost Pressures\""
+      "move_reason": ""
     }
   ],
   "watchlist": [
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "price": 513.44,
-      "change_pct": 1.23,
+      "price": 514.3,
+      "change_pct": 1.4,
       "volume_ratio": 1.22,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth\""
+      "move_reason": "News: \"Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom ...\""
     },
     {
       "ticker": "APA",
@@ -221,8 +221,8 @@ window.theBriefMovers = {
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 55.92,
-      "change_pct": 8.36,
+      "price": 56.28,
+      "change_pct": 9.05,
       "volume_ratio": 1.39,
       "is_watchlist": true,
       "is_index": false,
@@ -245,20 +245,20 @@ window.theBriefMovers = {
     {
       "ticker": "GEV",
       "name": "GE Vernova",
-      "price": 818.0,
-      "change_pct": 1.59,
+      "price": 820.0,
+      "change_pct": 1.84,
       "volume_ratio": 1.11,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind\""
+      "move_reason": "News: \"Jim Cramer: AI Suppliers From Chips to Gas Turbines \u201cMore Than Quadrupled Their Earnings.\u201d...\""
     },
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 266.97,
-      "change_pct": 0.77,
+      "price": 267.08,
+      "change_pct": 0.82,
       "volume_ratio": 1.21,
       "is_watchlist": true,
       "is_index": true,
@@ -269,44 +269,44 @@ window.theBriefMovers = {
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 106.02,
-      "change_pct": 3.6,
+      "price": 106.7,
+      "change_pct": 4.26,
       "volume_ratio": 0.87,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"IREN Stock\u2019s Massive Sell-Off May Be Overlooking One Key Detail\""
+      "move_reason": "News: \"Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWea...\""
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 141.17,
-      "change_pct": 2.47,
+      "price": 141.51,
+      "change_pct": 2.71,
       "volume_ratio": 1.18,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Darden Restaurants, Inc. Q2 2027 Earnings Call Summary\""
+      "move_reason": "News: \"Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.\""
     },
     {
       "ticker": "OSCR",
       "name": "Oscar Health",
-      "price": 25.05,
-      "change_pct": -2.04,
+      "price": 25.1,
+      "change_pct": -1.84,
       "volume_ratio": 1.16,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Health Insurers for 2027 as Pricing Discipline Eases Cost Pressures\""
+      "move_reason": ""
     },
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 50.21,
-      "change_pct": 1.97,
+      "price": 50.18,
+      "change_pct": 1.91,
       "volume_ratio": 1.31,
       "is_watchlist": true,
       "is_index": false,
@@ -341,8 +341,8 @@ window.theBriefMovers = {
     {
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "price": 15.45,
-      "change_pct": 5.32,
+      "price": 15.5,
+      "change_pct": 5.69,
       "volume_ratio": 1.82,
       "is_watchlist": true,
       "is_index": false,
@@ -353,32 +353,22 @@ window.theBriefMovers = {
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 60.07,
-      "change_pct": 2.35,
+      "price": 60.09,
+      "change_pct": 2.39,
       "volume_ratio": 1.29,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"I'm Betting Big On A Major Market Rotation: 2027 S&P 500 Sector Outlook\""
+      "move_reason": "News: \"Sector Update: Energy Stocks Higher Late Afternoon\""
     }
   ],
   "indices": [
     {
-      "ticker": "DIA",
-      "name": "SPDR Dow Jones Industrial",
-      "price": 495.34,
-      "change_pct": 1.04,
-      "volume_ratio": 1.27,
-      "is_watchlist": false,
-      "is_index": true,
-      "is_sector": false
-    },
-    {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 266.97,
-      "change_pct": 0.77,
+      "price": 267.08,
+      "change_pct": 0.82,
       "volume_ratio": 1.21,
       "is_watchlist": true,
       "is_index": true,
@@ -420,8 +410,8 @@ window.theBriefMovers = {
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 60.07,
-      "change_pct": 2.35,
+      "price": 60.09,
+      "change_pct": 2.39,
       "volume_ratio": 1.29,
       "is_watchlist": true,
       "is_index": false,
@@ -523,8 +513,8 @@ window.theBriefMovers = {
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 55.92,
-      "change_pct": 8.36,
+      "price": 56.28,
+      "change_pct": 9.05,
       "score": 7.0,
       "signals": [
         "3 news items in the last 3 days",
@@ -583,18 +573,18 @@ window.theBriefMovers = {
     {
       "ticker": "TTD",
       "name": "The Trade Desk",
-      "price": 15.45,
-      "change_pct": 5.32,
+      "price": 15.5,
+      "change_pct": 5.69,
       "score": 5.5,
       "signals": [
-        "Moved +5.32% \u2014 a 1.1\u03c3 move",
+        "Moved +5.69% \u2014 a 1.2\u03c3 move",
         "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 13.0 (cheap on absolute basis)",
         "-61.4% from 52-week high"
       ],
       "reasons": [
-        "Moved +5.32% \u2014 a 1.1\u03c3 move",
+        "Moved +5.69% \u2014 a 1.2\u03c3 move",
         "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 13.0 (cheap on absolute basis)",
@@ -638,8 +628,8 @@ window.theBriefMovers = {
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 141.17,
-      "change_pct": 2.47,
+      "price": 141.51,
+      "change_pct": 2.71,
       "score": 5.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -668,8 +658,8 @@ window.theBriefMovers = {
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 106.02,
-      "change_pct": 3.6,
+      "price": 106.7,
+      "change_pct": 4.26,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -719,16 +709,16 @@ window.theBriefMovers = {
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 50.21,
-      "change_pct": 1.97,
+      "price": 50.18,
+      "change_pct": 1.91,
       "score": 3.5,
       "signals": [
-        "Moved +1.97% \u2014 a 1.0\u03c3 move",
+        "Moved +1.91% \u2014 a 1.0\u03c3 move",
         "3 news items in the last 3 days",
         "Forward P/E 9.7 (cheap on absolute basis)"
       ],
       "reasons": [
-        "Moved +1.97% \u2014 a 1.0\u03c3 move",
+        "Moved +1.91% \u2014 a 1.0\u03c3 move",
         "3 news items in the last 3 days",
         "Forward P/E 9.7 (cheap on absolute basis)"
       ],
@@ -751,8 +741,8 @@ window.theBriefMovers = {
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "change_pct": 2.35,
-      "price": 60.07,
+      "change_pct": 2.39,
+      "price": 60.09,
       "watchlist_members": [
         "APA",
         "TPL",
