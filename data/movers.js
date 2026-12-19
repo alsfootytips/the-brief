@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-19T18:52:15.707616+00:00",
+  "generated_at": "2026-12-19T21:54:46.248844+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Goldman Sees $225 Billion of \u201cShell Financing\u201d Next Year. Chips Are Easy to Borrow Against...\""
+      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
     },
     {
       "ticker": "TTD",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon I...\""
+      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
     },
     {
       "ticker": "MSFT",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.\""
+      "move_reason": "News: \"BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore\""
     },
     {
       "ticker": "XLC",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Goldman Sees $225 Billion of \u201cShell Financing\u201d Next Year. Chips Are Easy to Borrow Against...\""
+      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
     },
     {
       "ticker": "DG",
@@ -240,7 +240,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of \"A 'Grocery' ...\""
+      "move_reason": "News: \"3 Retail Stocks That Could Benefit From Higher For Longer Rates\""
     },
     {
       "ticker": "GEV",
@@ -276,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon I...\""
+      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
     },
     {
       "ticker": "NVDA",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.\""
+      "move_reason": "News: \"BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore\""
     },
     {
       "ticker": "OSCR",
