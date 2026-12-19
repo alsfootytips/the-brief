@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-19T08:28:56.902402+00:00",
+  "generated_at": "2026-12-19T14:31:25.844121+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -130,9 +130,9 @@ window.theBriefPicks = {
       "status": "hit",
       "horizon_label": "Medium-term",
       "direction": "long",
-      "current_price": 619.98,
-      "current_pct": 40.27,
-      "change_pct_today": 10.75,
+      "current_price": 514.52,
+      "current_pct": 16.41,
+      "change_pct_today": 1.45,
       "name": "Advanced Micro Devices",
       "news_count": 3,
       "days_elapsed": 14,

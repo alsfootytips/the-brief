@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-19T08:28:56.694833+00:00",
+  "generated_at": "2026-12-19T14:31:25.673271+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100\""
+      "move_reason": "News: \"Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners\u2019 GPUs. That\u2019s a Squeeze o...\""
     },
     {
       "ticker": "TTD",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing \u201cEncouraging Signs of ...\""
+      "move_reason": "News: \"Trade Desk (TTD) Retires Solimar As Kokai Takes Over And Valuation Questions Return\""
     },
     {
       "ticker": "PLTR",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWea...\""
+      "move_reason": "News: \"People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon I...\""
     },
     {
       "ticker": "MSFT",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Taiwan\u2019s record AI fundraising boom faces growing risks in 2027\""
+      "move_reason": "News: \"Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.\""
     },
     {
       "ticker": "XLC",
@@ -195,6 +195,18 @@ window.theBriefMovers = {
   ],
   "watchlist": [
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 514.52,
+      "change_pct": 1.45,
+      "volume_ratio": 1.22,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Breakfast News: Two Fools Duel Over AMD\""
+    },
+    {
       "ticker": "APA",
       "name": "APA Corp",
       "price": 40.33,
@@ -216,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100\""
+      "move_reason": "News: \"Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners\u2019 GPUs. That\u2019s a Squeeze o...\""
     },
     {
       "ticker": "DG",
@@ -252,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"ASG: Good For Diversification, But Tech Could Weigh On Performance In 2027\""
+      "move_reason": "News: \"The AI Trade May Have Bottomed- 3 Stocks I'm Buying\""
     },
     {
       "ticker": "NBIS",
@@ -264,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Renting GPUs Now Means Paying \u201cas Much as 40% or 50%\u201d Upfront. That\u2019s Bad News for CoreWea...\""
+      "move_reason": "News: \"People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon I...\""
     },
     {
       "ticker": "NVDA",
@@ -276,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Taiwan\u2019s record AI fundraising boom faces growing risks in 2027\""
+      "move_reason": "News: \"Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.\""
     },
     {
       "ticker": "OSCR",
@@ -336,7 +348,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing \u201cEncouraging Signs of ...\""
+      "move_reason": "News: \"Trade Desk (TTD) Retires Solimar As Kokai Takes Over And Valuation Questions Return\""
     },
     {
       "ticker": "XLE",
