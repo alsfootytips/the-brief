@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-19T14:31:25.673271+00:00",
+  "generated_at": "2026-12-19T18:52:15.707616+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners\u2019 GPUs. That\u2019s a Squeeze o...\""
+      "move_reason": "News: \"Goldman Sees $225 Billion of \u201cShell Financing\u201d Next Year. Chips Are Easy to Borrow Against...\""
     },
     {
       "ticker": "TTD",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.\""
+      "move_reason": "News: \"Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.\""
     },
     {
       "ticker": "XLC",
@@ -118,7 +118,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Higher Late Afternoon\""
+      "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
     },
     {
       "ticker": "XLY",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jim Cramer: AI Suppliers From Chips to Gas Turbines \u201cMore Than Quadrupled Their Earnings.\u201d...\""
+      "move_reason": "News: \"AI Is \u201cDriving a Third of the Growth of the Economy,\u201d per Rick Rieder. A Capex Pause Hits ...\""
     },
     {
       "ticker": "VUAG.L",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"OPEC Sees \u201cAbsolutely Not\u201d Any Sign of a 2027 Oil Glut. Exxon Holders Should Hope It\u2019s Rig...\""
+      "move_reason": "News: \"4 IDEAL 'Safer' DiviDogs Lead Barron's Pix Pack Of 26/27\""
     },
     {
       "ticker": "XLK",
@@ -204,7 +204,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Breakfast News: Two Fools Duel Over AMD\""
+      "move_reason": "News: \"The Top Stocks to Double Up on for 2027\""
     },
     {
       "ticker": "APA",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners\u2019 GPUs. That\u2019s a Squeeze o...\""
+      "move_reason": "News: \"Goldman Sees $225 Billion of \u201cShell Financing\u201d Next Year. Chips Are Easy to Borrow Against...\""
     },
     {
       "ticker": "DG",
@@ -252,7 +252,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jim Cramer: AI Suppliers From Chips to Gas Turbines \u201cMore Than Quadrupled Their Earnings.\u201d...\""
+      "move_reason": "News: \"AI Is \u201cDriving a Third of the Growth of the Economy,\u201d per Rick Rieder. A Capex Pause Hits ...\""
     },
     {
       "ticker": "IWM",
@@ -264,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The AI Trade May Have Bottomed- 3 Stocks I'm Buying\""
+      "move_reason": "News: \"The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027\""
     },
     {
       "ticker": "NBIS",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.\""
+      "move_reason": "News: \"Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.\""
     },
     {
       "ticker": "OSCR",
@@ -312,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"OPEC Sees \u201cAbsolutely Not\u201d Any Sign of a 2027 Oil Glut. Exxon Holders Should Hope It\u2019s Rig...\""
+      "move_reason": "News: \"4 IDEAL 'Safer' DiviDogs Lead Barron's Pix Pack Of 26/27\""
     },
     {
       "ticker": "PWR",
@@ -360,7 +360,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Higher Late Afternoon\""
+      "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
     }
   ],
   "indices": [
