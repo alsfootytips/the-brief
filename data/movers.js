@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-19T21:54:46.248844+00:00",
+  "generated_at": "2026-12-20T00:30:32.053082+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore\""
+      "move_reason": "News: \"Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According...\""
     },
     {
       "ticker": "XLC",
@@ -119,17 +119,6 @@ window.theBriefMovers = {
       "is_sector": true,
       "market_state": null,
       "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary Select",
-      "price": 117.67,
-      "change_pct": 2.0,
-      "volume_ratio": 1.49,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true,
-      "move_reason": ""
     },
     {
       "ticker": "GEV",
@@ -176,6 +165,18 @@ window.theBriefMovers = {
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
+      "move_reason": ""
+    },
+    {
+      "ticker": "META",
+      "name": "META",
+      "price": 714.99,
+      "change_pct": 1.59,
+      "volume_ratio": 1.26,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
       "move_reason": ""
     }
   ],
@@ -288,7 +289,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore\""
+      "move_reason": "News: \"Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According...\""
     },
     {
       "ticker": "OSCR",
@@ -429,16 +430,6 @@ window.theBriefMovers = {
       "market_state": null
     },
     {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary Select",
-      "price": 117.67,
-      "change_pct": 2.0,
-      "volume_ratio": 1.49,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true
-    },
-    {
       "ticker": "XLK",
       "name": "Technology Select Sector",
       "price": 168.27,
@@ -530,7 +521,7 @@ window.theBriefMovers = {
         "Moved +9.41% \u2014 a 1.0\u03c3 move",
         "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
-        "7 insider sells vs 3 buys (last 90 days)",
+        "10 insider sells vs 0 buys (last 90 days)",
         "Down -35.0% over 3 months \u2014 deep drawdown",
         "-59.8% from 52-week high"
       ],
@@ -538,7 +529,7 @@ window.theBriefMovers = {
         "Moved +9.41% \u2014 a 1.0\u03c3 move",
         "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
-        "7 insider sells vs 3 buys (last 90 days)",
+        "10 insider sells vs 0 buys (last 90 days)",
         "Down -35.0% over 3 months \u2014 deep drawdown",
         "-59.8% from 52-week high"
       ],
@@ -737,13 +728,6 @@ window.theBriefMovers = {
         "TPL",
         "OXY"
       ]
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary Select",
-      "change_pct": 2.0,
-      "price": 117.67,
-      "watchlist_members": []
     },
     {
       "ticker": "XLK",

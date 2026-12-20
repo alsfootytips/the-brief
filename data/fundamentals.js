@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-19T21:54:46.443745+00:00",
+  "generated_at": "2026-12-20T00:30:32.243026+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": 16.06,
@@ -38,8 +38,8 @@ window.theBriefFundamentals = {
         "sell_delta": 0
       },
       "insider_recent_90d": {
-        "buys": 3,
-        "sells": 7,
+        "buys": 0,
+        "sells": 10,
         "total": 10
       }
     },
