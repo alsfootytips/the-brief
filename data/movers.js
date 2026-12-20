@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-20T05:34:00.705242+00:00",
+  "generated_at": "2026-12-20T11:11:24.494736+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development\""
+      "move_reason": "News: \"Oracle Is Down 33% in a Year. What Will It Take to Get ORCL Stock Back to $175?\""
     },
     {
       "ticker": "TTD",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?\""
+      "move_reason": "News: \"Here's the Nvidia Stock Price I Expect When 2031 Ends\""
     },
     {
       "ticker": "XLC",
@@ -204,7 +204,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Top Stocks to Double Up on for 2027\""
+      "move_reason": "News: \"Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindi...\""
     },
     {
       "ticker": "APA",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development\""
+      "move_reason": "News: \"Oracle Is Down 33% in a Year. What Will It Take to Get ORCL Stock Back to $175?\""
     },
     {
       "ticker": "DG",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?\""
+      "move_reason": "News: \"Here's the Nvidia Stock Price I Expect When 2031 Ends\""
     },
     {
       "ticker": "OSCR",
