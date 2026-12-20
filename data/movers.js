@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-20T11:11:24.494736+00:00",
+  "generated_at": "2026-12-20T16:10:18.848463+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's the Nvidia Stock Price I Expect When 2031 Ends\""
+      "move_reason": "News: \"Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win\""
     },
     {
       "ticker": "XLC",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI Is \u201cDriving a Third of the Growth of the Economy,\u201d per Rick Rieder. A Capex Pause Hits ...\""
+      "move_reason": "News: \"NuScale Is Down 21% in a Month. What Will It Take to Get SMR Stock Back to $3.91?\""
     },
     {
       "ticker": "VUAG.L",
@@ -204,7 +204,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindi...\""
+      "move_reason": "News: \"Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 202...\""
     },
     {
       "ticker": "APA",
@@ -252,7 +252,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI Is \u201cDriving a Third of the Growth of the Economy,\u201d per Rick Rieder. A Capex Pause Hits ...\""
+      "move_reason": "News: \"NuScale Is Down 21% in a Month. What Will It Take to Get SMR Stock Back to $3.91?\""
     },
     {
       "ticker": "IWM",
@@ -264,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027\""
+      "move_reason": "News: \"This Week's Stock Market Rally May Not Last For Very Long\""
     },
     {
       "ticker": "NBIS",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's the Nvidia Stock Price I Expect When 2031 Ends\""
+      "move_reason": "News: \"Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win\""
     },
     {
       "ticker": "OSCR",

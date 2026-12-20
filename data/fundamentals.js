@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-20T11:11:24.695291+00:00",
+  "generated_at": "2026-12-20T16:10:18.982950+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": 16.06,
@@ -53,7 +53,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 43.73,
       "realized_vol_30d_pct": 9.51,
       "trailing_pe": null,
-      "forward_pe": -36.530483,
+      "forward_pe": -36.38264,
       "price_to_sales": 14.201044,
       "price_to_book": 2.5286398,
       "enterprise_to_ebitda": 64.962,
