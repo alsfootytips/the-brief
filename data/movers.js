@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-20T00:30:32.053082+00:00",
+  "generated_at": "2026-12-20T05:34:00.705242+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
+      "move_reason": "News: \"In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development\""
     },
     {
       "ticker": "TTD",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According...\""
+      "move_reason": "News: \"Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?\""
     },
     {
       "ticker": "XLC",
@@ -119,6 +119,17 @@ window.theBriefMovers = {
       "is_sector": true,
       "market_state": null,
       "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary Select",
+      "price": 117.67,
+      "change_pct": 2.0,
+      "volume_ratio": 1.49,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true,
+      "move_reason": ""
     },
     {
       "ticker": "GEV",
@@ -165,18 +176,6 @@ window.theBriefMovers = {
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
-      "move_reason": ""
-    },
-    {
-      "ticker": "META",
-      "name": "META",
-      "price": 714.99,
-      "change_pct": 1.59,
-      "volume_ratio": 1.26,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
       "move_reason": ""
     }
   ],
@@ -229,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
+      "move_reason": "News: \"In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development\""
     },
     {
       "ticker": "DG",
@@ -289,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According...\""
+      "move_reason": "News: \"Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?\""
     },
     {
       "ticker": "OSCR",
@@ -428,6 +427,16 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary Select",
+      "price": 117.67,
+      "change_pct": 2.0,
+      "volume_ratio": 1.49,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true
     },
     {
       "ticker": "XLK",
@@ -728,6 +737,13 @@ window.theBriefMovers = {
         "TPL",
         "OXY"
       ]
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary Select",
+      "change_pct": 2.0,
+      "price": 117.67,
+      "watchlist_members": []
     },
     {
       "ticker": "XLK",

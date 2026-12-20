@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-20T00:30:32.243026+00:00",
+  "generated_at": "2026-12-20T05:34:00.841050+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": 16.06,
@@ -178,7 +178,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -23.74,
       "return_52w_low": 77.14,
       "realized_vol_30d_pct": 2.72,
-      "trailing_pe": 6.549593,
+      "trailing_pe": 6.363349,
       "forward_pe": 7.1201425,
       "price_to_sales": 1.464139,
       "price_to_book": 1.9068357,
@@ -355,7 +355,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 168.57,
       "realized_vol_30d_pct": 6.96,
       "trailing_pe": 109.58121,
-      "forward_pe": 29.12846,
+      "forward_pe": 29.071508,
       "price_to_sales": 18.680868,
       "price_to_book": 12.298027,
       "enterprise_to_ebitda": 74.893,
@@ -438,10 +438,10 @@ window.theBriefFundamentals = {
       "return_52w_high": -8.27,
       "return_52w_low": 40.18,
       "realized_vol_30d_pct": 1.75,
-      "trailing_pe": 18.338963,
-      "forward_pe": 16.969297,
+      "trailing_pe": 17.73995,
+      "forward_pe": 16.793303,
       "price_to_sales": 0.6989558,
-      "price_to_book": 3.3539178,
+      "price_to_book": 3.3481922,
       "enterprise_to_ebitda": 12.326,
       "profit_margin": 0.03963,
       "gross_margin": 0.31311,

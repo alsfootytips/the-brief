@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-20T00:30:32.057810+00:00",
+  "generated_at": "2026-12-20T05:34:00.708274+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 5.69,
       "price": 15.5,
       "is_watchlist": true,
-      "timestamp": "2026-12-20T00:30:32.054727+00:00",
+      "timestamp": "2026-12-20T05:34:00.706292+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": 5.22,
       "price": 13.27,
       "is_watchlist": false,
-      "timestamp": "2026-12-20T00:30:32.054724+00:00",
+      "timestamp": "2026-12-20T05:34:00.706290+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": 5.29,
       "price": 205.1,
       "is_watchlist": false,
-      "timestamp": "2026-12-20T00:30:32.054721+00:00",
+      "timestamp": "2026-12-20T05:34:00.706288+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": 4.44,
       "price": 106.88,
       "is_watchlist": true,
-      "timestamp": "2026-12-20T00:30:32.054717+00:00",
+      "timestamp": "2026-12-20T05:34:00.706285+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -56,7 +56,7 @@ window.theBriefLive = {
       "change_pct": 9.41,
       "price": 56.47,
       "is_watchlist": true,
-      "timestamp": "2026-12-20T00:30:32.054705+00:00",
+      "timestamp": "2026-12-20T05:34:00.706276+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -68,7 +68,7 @@ window.theBriefLive = {
       "change_pct": 3.04,
       "price": 40.33,
       "is_watchlist": true,
-      "timestamp": "2026-12-20T00:30:32.054695+00:00",
+      "timestamp": "2026-12-20T05:34:00.706269+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -76,22 +76,155 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Tech\u2019s perfect storm isn\u2019t over: Why Yorkville is still betting on AI",
+      "headline": "Grace Meng reports Alphabet purchases and L3Harris sale",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+      "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096825",
       "is_watchlist": false,
-      "timestamp": "2026-12-19T23:55:00+00:00",
+      "timestamp": "2026-12-20T05:05:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Sempreon major owner Catherine N. Lux sells $688,602 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/sempreon-major-owner-catherine-n-lux-sells-688602-in-stock-93CH-5096823",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T05:01:06+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:58:53+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UniUni delivery crisis leaves over 100,000 packages stranded - Bloomberg",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/company-news/uniuni-delivery-crisis-leaves-over-100000-packages-stranded--bloomberg-5096810",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:45:01+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "eastern director James Mitarotonda acquires $35,956 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/eastern-director-james-mitarotonda-acquires-35956-in-stock-93CH-5096808",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:30:52+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Jordan executes three men over deadly church attack, state media says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:17:42+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Big Digital Energy insiders buy $137,009 in common shares",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/big-digital-energy-insiders-buy-137009-in-common-shares-93CH-5096802",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:16:08+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "eastern co director Peggy Scott buys $25,162 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/eastern-co-director-peggy-scott-buys-25162-in-stock-93CH-5096801",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:15:46+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Marvell Technology CEO Matthew Murphy sells $1.14M in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/marvell-technology-ceo-matthew-murphy-sells-114m-in-stock-93CH-5096796",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:01:06+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "RBC Bearings director Edward Stewart sells $2.08M in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/rbc-bearings-director-edward-stewart-sells-208m-in-stock-93CH-5096795",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T04:01:01+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "iShares iBonds Oct 2028 Term TIPS ETF declares quarterly distribution of $0.4079",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4684852-ishares-ibonds-oct-2028-term-tips-etf-declares-quarterly-distribution-of-04079?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T03:07:35+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "\"iShares iBonds Oct 2027 Term TIPS ETF declares quarterly distribution of $0.364054\t\"",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4684851-ishares-ibonds-oct-2027-term-tips-etf-declares-quarterly-distribution-of-0364054?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-20T03:05:42+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": "NVDA",
-      "headline": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
+      "headline": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ed768e54222ea0a80a2830fb945dbe830877743134824dd605f254dffe27fd7f",
+      "url": "https://finnhub.io/api/news?id=6da815cc47f3588b0f3dd4b591d2772c68875d3a43bbff8c808a24c10ac138b1",
       "is_watchlist": true,
-      "timestamp": "2026-12-19T23:50:01+00:00",
+      "timestamp": "2026-12-20T02:50:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Wells Fargo resets Nvidia stock price target",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3d1c624e2a5e1f02da59dfedbe7f919293c28f5c72c9333a24767284e650c45e",
+      "is_watchlist": true,
+      "timestamp": "2026-12-20T02:47:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -99,44 +232,22 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Sezzle director sells $88,635 in common stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
+      "headline": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4684850-key-deals-this-week-endeavour-silver-cgi-astrazeneca-gsk-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-19T23:45:59+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "TFS Financial CFO sells $115,218 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/tfs-financial-cfo-sells-115218-in-company-stock-93CH-5096646",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T23:31:01+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Beta Bionics officer sells $7,015 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-7015-in-company-stock-93CH-5096645",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T23:31:00+00:00",
+      "timestamp": "2026-12-20T02:45:32+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": "NVDA",
-      "headline": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
+      "headline": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=33b23d64ac2c01f715a65b933d60e79d7deaf4c97ed1c1580a8c5feed8dcee21",
+      "url": "https://finnhub.io/api/news?id=fefb56708bb69dad17dbd698d1ac1906c283924b6a70780b4631d7d0aef288a7",
       "is_watchlist": true,
-      "timestamp": "2026-12-19T23:24:02+00:00",
+      "timestamp": "2026-12-20T02:03:02+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -144,58 +255,51 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Beta Bionics officer Mark Hopman sells $619,639 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/beta-bionics-officer-mark-hopman-sells-619639-in-stock-93CH-5096639",
+      "headline": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-19T23:15:48+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-20T01:44:57+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": true,
+      "timestamp": "2026-12-20T01:25:49+00:00",
+      "relevance_score": 5.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Grace Meng reports Alphabet purchases, L3Harris sale",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096632",
+      "headline": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "source": "NPR Business",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
       "is_watchlist": false,
-      "timestamp": "2026-12-19T23:06:04+00:00",
+      "timestamp": "2026-12-20T00:38:41+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+      "ticker": "CRWV",
+      "headline": "In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=77c9949ae5013d05b48266bafd53910429db01f67f42f557843faf5a5ec95ba2",
+      "url": "https://finnhub.io/api/news?id=87553b264670ceb0732619b9bb17d2878680d10ca8f0138abd93d94013460e12",
       "is_watchlist": true,
-      "timestamp": "2026-12-19T23:05:01+00:00",
+      "timestamp": "2026-12-20T00:01:53+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Expro CEO buys $257,625 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/expro-ceo-buys-257625-in-stock-93CH-5096627",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T23:01:14+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Arcutis Biotherapeutics director sells $152,241 in common stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/arcutis-biotherapeutics-director-sells-152241-in-common-stock-93CH-5096628",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T23:01:14+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -241,28 +345,6 @@ window.theBriefLive = {
       "relevance_score": 3.0,
       "relevance_tier": "medium",
       "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Jordan to execute three men over deadly church attack, state media says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T22:07:41+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T22:01:18+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -395,18 +477,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "CRWV",
-      "headline": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=df028b0cd58baa374bc2a33b0800315878f6f45ccc2809f6ddc075d84a97a411",
-      "is_watchlist": true,
-      "timestamp": "2026-12-19T19:06:36+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "source": "CNBC",
@@ -429,17 +499,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Gaza\u2019s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T16:38:36+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "AMD",
       "headline": "The Top Stocks to Double Up on for 2027",
       "source": "Yahoo",
@@ -449,72 +508,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Hims & Hers adds Novo's Glemway as new weight loss option",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4684847-hims-and-hers-adds-novo-glemway-new-weight-loss-option?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T16:07:54+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Insider trades: Walt Disney, Adobe, Costco among notable names",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4684659-insider-trades-walt-disney-adobe-costco-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T16:03:08+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T15:58:27+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Anthropic boosting safeguards for using Claude in AI research",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T15:53:29+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T15:53:20+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4684846-battle-of-the-bots-spacexs-grok-bot-wins-early-ai-agent-ranking-over-metas-muse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-19T15:49:36+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -585,6 +578,28 @@ window.theBriefLive = {
       "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
       "is_watchlist": false,
       "timestamp": "2026-12-19T14:30:01+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T14:17:35+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-19T14:02:39+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },
@@ -1192,17 +1207,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
-      "source": "NPR Business",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
-      "is_watchlist": false,
-      "timestamp": "2026-12-16T22:50:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
