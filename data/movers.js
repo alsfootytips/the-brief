@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-20T16:10:18.848463+00:00",
+  "generated_at": "2026-12-20T23:34:48.271214+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Is Down 33% in a Year. What Will It Take to Get ORCL Stock Back to $175?\""
+      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
     },
     {
       "ticker": "TTD",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trade Desk (TTD) Retires Solimar As Kokai Takes Over And Valuation Questions Return\""
+      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
     },
     {
       "ticker": "PLTR",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
+      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
     },
     {
       "ticker": "MSFT",
@@ -83,7 +83,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Equinor & Eni Secure 10-Year Gas Supply Deal for the French Market\""
+      "move_reason": "Tracking XLE sector (+2.42% today)"
     },
     {
       "ticker": "NVDA",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win\""
+      "move_reason": "Tracking XLK sector (+1.69% today)"
     },
     {
       "ticker": "XLC",
@@ -118,7 +118,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
+      "move_reason": ""
     },
     {
       "ticker": "XLY",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"NuScale Is Down 21% in a Month. What Will It Take to Get SMR Stock Back to $3.91?\""
+      "move_reason": "Tracking XLI sector (+1.43% today)"
     },
     {
       "ticker": "VUAG.L",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"4 IDEAL 'Safer' DiviDogs Lead Barron's Pix Pack Of 26/27\""
+      "move_reason": "Tracking XLE sector (+2.42% today)"
     },
     {
       "ticker": "XLK",
@@ -190,21 +190,20 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Best Growth Stocks to Buy for December 18th\""
+      "move_reason": ""
     }
   ],
   "watchlist": [
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "price": 514.52,
-      "change_pct": 1.45,
+      "price": 512.84,
+      "change_pct": 1.12,
       "volume_ratio": 1.22,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 202...\""
+      "move_reason": "Tracking XLK sector (+1.69% today)"
     },
     {
       "ticker": "APA",
@@ -216,7 +215,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Equinor & Eni Secure 10-Year Gas Supply Deal for the French Market\""
+      "move_reason": "Tracking XLE sector (+2.42% today)"
     },
     {
       "ticker": "CRWV",
@@ -228,7 +227,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Is Down 33% in a Year. What Will It Take to Get ORCL Stock Back to $175?\""
+      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
     },
     {
       "ticker": "DG",
@@ -240,7 +239,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"3 Retail Stocks That Could Benefit From Higher For Longer Rates\""
+      "move_reason": "Tracking XLP sector (+1.27% today)"
     },
     {
       "ticker": "GEV",
@@ -252,7 +251,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"NuScale Is Down 21% in a Month. What Will It Take to Get SMR Stock Back to $3.91?\""
+      "move_reason": "Tracking XLI sector (+1.43% today)"
     },
     {
       "ticker": "IWM",
@@ -264,7 +263,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"This Week's Stock Market Rally May Not Last For Very Long\""
+      "move_reason": ""
     },
     {
       "ticker": "NBIS",
@@ -276,7 +275,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?\""
+      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
     },
     {
       "ticker": "NVDA",
@@ -288,7 +287,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win\""
+      "move_reason": "Tracking XLK sector (+1.69% today)"
     },
     {
       "ticker": "OSCR",
@@ -300,7 +299,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Best Growth Stocks to Buy for December 18th\""
+      "move_reason": ""
     },
     {
       "ticker": "OXY",
@@ -312,7 +311,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"4 IDEAL 'Safer' DiviDogs Lead Barron's Pix Pack Of 26/27\""
+      "move_reason": "Tracking XLE sector (+2.42% today)"
     },
     {
       "ticker": "PWR",
@@ -324,7 +323,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Quanta Services Has a Record $63.7 Billion Backlog and These 3 Infrastructure Stocks Grow ...\""
+      "move_reason": "Tracking XLI sector (+1.43% today)"
     },
     {
       "ticker": "TPL",
@@ -336,7 +335,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Higher Friday Afternoon\""
+      "move_reason": "Tracking XLE sector (+2.42% today)"
     },
     {
       "ticker": "TTD",
@@ -348,7 +347,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trade Desk (TTD) Retires Solimar As Kokai Takes Over And Valuation Questions Return\""
+      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
     },
     {
       "ticker": "XLE",
@@ -360,7 +359,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
+      "move_reason": ""
     }
   ],
   "indices": [
@@ -525,10 +524,9 @@ window.theBriefMovers = {
       "name": "CoreWeave",
       "price": 56.47,
       "change_pct": 9.41,
-      "score": 8.0,
+      "score": 6.5,
       "signals": [
         "Moved +9.41% \u2014 a 1.0\u03c3 move",
-        "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Down -35.0% over 3 months \u2014 deep drawdown",
@@ -536,14 +534,12 @@ window.theBriefMovers = {
       ],
       "reasons": [
         "Moved +9.41% \u2014 a 1.0\u03c3 move",
-        "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Down -35.0% over 3 months \u2014 deep drawdown",
         "-59.8% from 52-week high"
       ],
       "tags": [
-        "news-flow",
         "filing",
         "insider-selling",
         "drawdown",
@@ -557,23 +553,20 @@ window.theBriefMovers = {
       "name": "Texas Pacific Land",
       "price": 278.44,
       "change_pct": 1.41,
-      "score": 6.5,
+      "score": 5.0,
       "signals": [
-        "3 news items in the last 3 days",
         "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.7 (cheap on absolute basis)",
         "Down -25.4% over 3 months \u2014 deep drawdown",
         "-49.2% from 52-week high"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
         "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.7 (cheap on absolute basis)",
         "Down -25.4% over 3 months \u2014 deep drawdown",
         "-49.2% from 52-week high"
       ],
       "tags": [
-        "news-flow",
         "insider-buying",
         "cheap",
         "drawdown",
@@ -587,23 +580,20 @@ window.theBriefMovers = {
       "name": "The Trade Desk",
       "price": 15.5,
       "change_pct": 5.69,
-      "score": 5.5,
+      "score": 4.0,
       "signals": [
         "Moved +5.69% \u2014 a 1.2\u03c3 move",
-        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 13.0 (cheap on absolute basis)",
         "-61.4% from 52-week high"
       ],
       "reasons": [
         "Moved +5.69% \u2014 a 1.2\u03c3 move",
-        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 13.0 (cheap on absolute basis)",
         "-61.4% from 52-week high"
       ],
       "tags": [
-        "news-flow",
         "insider-selling",
         "cheap",
         "off-highs"
@@ -616,21 +606,18 @@ window.theBriefMovers = {
       "name": "APA Corp",
       "price": 40.33,
       "change_pct": 3.04,
-      "score": 5.5,
+      "score": 4.0,
       "signals": [
         "Moved +3.04% \u2014 a 1.1\u03c3 move",
-        "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
         "Forward P/E 7.1 (cheap on absolute basis)"
       ],
       "reasons": [
         "Moved +3.04% \u2014 a 1.1\u03c3 move",
-        "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
         "Forward P/E 7.1 (cheap on absolute basis)"
       ],
       "tags": [
-        "news-flow",
         "insider-buying",
         "cheap"
       ],
@@ -642,23 +629,20 @@ window.theBriefMovers = {
       "name": "NVIDIA",
       "price": 141.77,
       "change_pct": 2.9,
-      "score": 5.5,
+      "score": 4.0,
       "signals": [
-        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 8.5 (cheap on absolute basis)",
         "Down -37.8% over 3 months \u2014 deep drawdown",
         "-40.9% from 52-week high"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 8.5 (cheap on absolute basis)",
         "Down -37.8% over 3 months \u2014 deep drawdown",
         "-40.9% from 52-week high"
       ],
       "tags": [
-        "news-flow",
         "insider-selling",
         "cheap",
         "drawdown",
@@ -672,51 +656,24 @@ window.theBriefMovers = {
       "name": "Nebius Group",
       "price": 106.88,
       "change_pct": 4.44,
-      "score": 4.5,
+      "score": 3.0,
       "signals": [
-        "3 news items in the last 3 days",
         "9 insider sells vs 1 buys (last 90 days)",
         "Down -54.4% over 3 months \u2014 deep drawdown",
         "-63.0% from 52-week high"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
         "9 insider sells vs 1 buys (last 90 days)",
         "Down -54.4% over 3 months \u2014 deep drawdown",
         "-63.0% from 52-week high"
       ],
       "tags": [
-        "news-flow",
         "insider-selling",
         "drawdown",
         "off-highs"
       ],
       "narrative": "<strong>NBIS</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLK"
-    },
-    {
-      "ticker": "DG",
-      "name": "Dollar General",
-      "price": 141.21,
-      "change_pct": 0.55,
-      "score": 4.0,
-      "signals": [
-        "3 news items in the last 3 days",
-        "7 insider sells vs 3 buys (last 90 days)",
-        "+2 analyst buy recs added recently"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "7 insider sells vs 3 buys (last 90 days)",
-        "+2 analyst buy recs added recently"
-      ],
-      "tags": [
-        "news-flow",
-        "insider-selling",
-        "analyst-upgrade"
-      ],
-      "narrative": "<strong>DG</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLP"
     }
   ],
   "sectors_radar": [
