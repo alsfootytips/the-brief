@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-21T09:43:51+00:00",
+  "generated_at": "2026-12-21T19:30:32+00:00",
   "by_date": {
     "2026-12-21": [
       {
@@ -77,7 +77,7 @@ window.theBriefEarnings = {
       {
         "ticker": "EBF",
         "date": "2026-12-21",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.404,
         "revenue_estimate": 101909000,
         "is_watchlist": false
@@ -126,16 +126,16 @@ window.theBriefEarnings = {
         "ticker": "MSS",
         "date": "2026-12-21",
         "hour": "",
-        "eps_estimate": 0.202,
-        "revenue_estimate": 22013960,
+        "eps_estimate": 0.5757,
+        "revenue_estimate": 26314035,
         "is_watchlist": false
       },
       {
         "ticker": "MSS",
         "date": "2026-12-21",
         "hour": "",
-        "eps_estimate": 0.5757,
-        "revenue_estimate": 26314035,
+        "eps_estimate": 0.202,
+        "revenue_estimate": 22013960,
         "is_watchlist": false
       },
       {
@@ -144,22 +144,6 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "OCC",
-        "date": "2026-12-21",
-        "hour": "",
-        "eps_estimate": 0.2222,
-        "revenue_estimate": 25755000,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "OPXS",
-        "date": "2026-12-21",
-        "hour": "",
-        "eps_estimate": 0.2754,
-        "revenue_estimate": 14586000,
         "is_watchlist": false
       },
       {
@@ -470,16 +454,16 @@ window.theBriefEarnings = {
         "ticker": "MODV",
         "date": "2026-12-28",
         "hour": "",
-        "eps_estimate": -0.1326,
-        "revenue_estimate": 694666920,
+        "eps_estimate": -0.2652,
+        "revenue_estimate": 691031640,
         "is_watchlist": false
       },
       {
         "ticker": "MODV",
         "date": "2026-12-28",
         "hour": "",
-        "eps_estimate": -0.2652,
-        "revenue_estimate": 691031640,
+        "eps_estimate": -0.1326,
+        "revenue_estimate": 694666920,
         "is_watchlist": false
       },
       {
