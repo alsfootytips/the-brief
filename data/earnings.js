@@ -1,4 +1,745 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-20T23:34:48+00:00",
-  "by_date": {}
+  "generated_at": "2026-12-21T02:41:53+00:00",
+  "by_date": {
+    "2026-12-21": [
+      {
+        "ticker": "AIMUF",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AOREF",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ARKR",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BNBX",
+        "date": "2026-12-21",
+        "hour": "amc",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CCTG",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CTXR",
+        "date": "2026-12-21",
+        "hour": "amc",
+        "eps_estimate": -0.4182,
+        "revenue_estimate": 3003900,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "DPG",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "DTF",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "DTGI",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EBF",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": 0.404,
+        "revenue_estimate": 101909000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HTD",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "IXAQF",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JHI",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JOCM",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "KCRD",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MSS",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": 0.202,
+        "revenue_estimate": 22013960,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MSS",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": 0.5757,
+        "revenue_estimate": 26314035,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MWG",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OCC",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": 0.2222,
+        "revenue_estimate": 25755000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OPXS",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": 0.2754,
+        "revenue_estimate": 14586000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PDT",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RTEZ",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RTEZ",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TCCO",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VPLM",
+        "date": "2026-12-21",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-22": [
+      {
+        "ticker": "CRZY",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EFR",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ENGN",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": -0.472,
+        "revenue_estimate": 0,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EPAC",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": 0.3502,
+        "revenue_estimate": 170217600,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JHS",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MBAI",
+        "date": "2026-12-22",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-23": [
+      {
+        "ticker": "MLEC",
+        "date": "2026-12-23",
+        "hour": "bmo",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TRCK",
+        "date": "2026-12-23",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WS",
+        "date": "2026-12-23",
+        "hour": "",
+        "eps_estimate": 1.0197,
+        "revenue_estimate": 3030414500,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-24": [
+      {
+        "ticker": "AFB",
+        "date": "2026-12-24",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-28": [
+      {
+        "ticker": "AGSS",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AVK",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CCD",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CHW",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CLRI",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CLWT",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CMPD",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CVM",
+        "date": "2026-12-28",
+        "hour": "amc",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "DJCO",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ETG",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ETO",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EVT",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EZGO",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FUST",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GTLL",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HIX",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "IBAC",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MFM",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MFON",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MIN",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MKDW",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MMT",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MODV",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": -0.1326,
+        "revenue_estimate": 694666920,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MODV",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": -0.2652,
+        "revenue_estimate": 691031640,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NROM",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NWGL",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PMM",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PMO",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RGBP",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WDSP",
+        "date": "2026-12-28",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-29": [
+      {
+        "ticker": "AIXI",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CHNR",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NRT",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SRL",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TAYD",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": 0.9384,
+        "revenue_estimate": 14280000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VWAV",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VWAV",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WFF",
+        "date": "2026-12-29",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-30": [
+      {
+        "ticker": "YMT",
+        "date": "2026-12-30",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2026-12-31": [
+      {
+        "ticker": "BRW",
+        "date": "2026-12-31",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OWPC",
+        "date": "2026-12-31",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SABA",
+        "date": "2026-12-31",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-01": [
+      {
+        "ticker": "NBH",
+        "date": "2027-01-01",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-04": [
+      {
+        "ticker": "AIR",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": 1.3854,
+        "revenue_estimate": 904912863,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AMPG",
+        "date": "2027-01-04",
+        "hour": "amc",
+        "eps_estimate": -0.0918,
+        "revenue_estimate": 8160000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ANGO",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": -0.0663,
+        "revenue_estimate": 85879155,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EAD",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ERC",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GLV",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "LW",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": 0.8926,
+        "revenue_estimate": 1693259322,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NMI",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NMZ",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NOBH",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PENG",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": 1.0651,
+        "revenue_estimate": 583189722,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SRAX",
+        "date": "2027-01-04",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ]
+  }
 };

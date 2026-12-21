@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-20T23:34:48.271214+00:00",
+  "generated_at": "2026-12-21T02:41:53.016561+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
+      "move_reason": "News: \"3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules\""
     },
     {
       "ticker": "TTD",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
+      "move_reason": "News: \"Trade Desk (TTD) Retires Solimar As Kokai Takes Over And Valuation Questions Return\""
     },
     {
       "ticker": "PLTR",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
+      "move_reason": "News: \"3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules\""
     },
     {
       "ticker": "MSFT",
@@ -95,7 +95,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLK sector (+1.69% today)"
+      "move_reason": "News: \"Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.\""
     },
     {
       "ticker": "XLC",
@@ -118,7 +118,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
     },
     {
       "ticker": "XLY",
@@ -141,7 +141,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLI sector (+1.43% today)"
+      "move_reason": "News: \"Quanta Services Just Gained 18% in a Month. Take Profits, or Buy More?\""
     },
     {
       "ticker": "VUAG.L",
@@ -165,7 +165,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLE sector (+2.42% today)"
+      "move_reason": "News: \"4 IDEAL 'Safer' DiviDogs Lead Barron's Pix Pack Of 26/27\""
     },
     {
       "ticker": "XLK",
@@ -197,13 +197,14 @@ window.theBriefMovers = {
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "price": 512.84,
-      "change_pct": 1.12,
+      "price": 514.52,
+      "change_pct": 1.45,
       "volume_ratio": 1.22,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
-      "move_reason": "Tracking XLK sector (+1.69% today)"
+      "market_state": null,
+      "move_reason": "News: \"Chip Stocks Are the Cheapest vs. the Market in 30 Years\""
     },
     {
       "ticker": "APA",
@@ -227,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
+      "move_reason": "News: \"3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules\""
     },
     {
       "ticker": "DG",
@@ -239,7 +240,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLP sector (+1.27% today)"
+      "move_reason": "News: \"3 Retail Stocks That Could Benefit From Higher For Longer Rates\""
     },
     {
       "ticker": "GEV",
@@ -251,7 +252,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLI sector (+1.43% today)"
+      "move_reason": "News: \"Quanta Services Just Gained 18% in a Month. Take Profits, or Buy More?\""
     },
     {
       "ticker": "IWM",
@@ -263,7 +264,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"The Market Correction Is Pricing A Slowdown, Not A Recession\""
     },
     {
       "ticker": "NBIS",
@@ -275,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
+      "move_reason": "News: \"3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules\""
     },
     {
       "ticker": "NVDA",
@@ -287,7 +288,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLK sector (+1.69% today)"
+      "move_reason": "News: \"Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.\""
     },
     {
       "ticker": "OSCR",
@@ -311,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLE sector (+2.42% today)"
+      "move_reason": "News: \"4 IDEAL 'Safer' DiviDogs Lead Barron's Pix Pack Of 26/27\""
     },
     {
       "ticker": "PWR",
@@ -323,7 +324,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "Tracking XLI sector (+1.43% today)"
+      "move_reason": "News: \"Quanta Services Just Gained 18% in a Month. Take Profits, or Buy More?\""
     },
     {
       "ticker": "TPL",
@@ -347,7 +348,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "No clear catalyst \u2014 possibly flow or technical move."
+      "move_reason": "News: \"Trade Desk (TTD) Retires Solimar As Kokai Takes Over And Valuation Questions Return\""
     },
     {
       "ticker": "XLE",
@@ -359,7 +360,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"Roth Conversions: A 2026 Year End Guide To Pay Less Tax\""
     }
   ],
   "indices": [
@@ -524,9 +525,10 @@ window.theBriefMovers = {
       "name": "CoreWeave",
       "price": 56.47,
       "change_pct": 9.41,
-      "score": 6.5,
+      "score": 8.0,
       "signals": [
         "Moved +9.41% \u2014 a 1.0\u03c3 move",
+        "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Down -35.0% over 3 months \u2014 deep drawdown",
@@ -534,12 +536,14 @@ window.theBriefMovers = {
       ],
       "reasons": [
         "Moved +9.41% \u2014 a 1.0\u03c3 move",
+        "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Down -35.0% over 3 months \u2014 deep drawdown",
         "-59.8% from 52-week high"
       ],
       "tags": [
+        "news-flow",
         "filing",
         "insider-selling",
         "drawdown",
@@ -553,20 +557,23 @@ window.theBriefMovers = {
       "name": "Texas Pacific Land",
       "price": 278.44,
       "change_pct": 1.41,
-      "score": 5.0,
+      "score": 6.5,
       "signals": [
+        "3 news items in the last 3 days",
         "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.7 (cheap on absolute basis)",
         "Down -25.4% over 3 months \u2014 deep drawdown",
         "-49.2% from 52-week high"
       ],
       "reasons": [
+        "3 news items in the last 3 days",
         "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.7 (cheap on absolute basis)",
         "Down -25.4% over 3 months \u2014 deep drawdown",
         "-49.2% from 52-week high"
       ],
       "tags": [
+        "news-flow",
         "insider-buying",
         "cheap",
         "drawdown",
@@ -580,25 +587,85 @@ window.theBriefMovers = {
       "name": "The Trade Desk",
       "price": 15.5,
       "change_pct": 5.69,
-      "score": 4.0,
+      "score": 5.5,
       "signals": [
         "Moved +5.69% \u2014 a 1.2\u03c3 move",
+        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 13.0 (cheap on absolute basis)",
         "-61.4% from 52-week high"
       ],
       "reasons": [
         "Moved +5.69% \u2014 a 1.2\u03c3 move",
+        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 13.0 (cheap on absolute basis)",
         "-61.4% from 52-week high"
       ],
       "tags": [
+        "news-flow",
         "insider-selling",
         "cheap",
         "off-highs"
       ],
       "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.77,
+      "change_pct": 2.9,
+      "score": 5.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Forward P/E 8.5 (cheap on absolute basis)",
+        "Down -37.8% over 3 months \u2014 deep drawdown",
+        "-40.9% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Forward P/E 8.5 (cheap on absolute basis)",
+        "Down -37.8% over 3 months \u2014 deep drawdown",
+        "-40.9% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-selling",
+        "cheap",
+        "drawdown",
+        "off-highs"
+      ],
+      "narrative": "<strong>NVDA</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "price": 106.88,
+      "change_pct": 4.44,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "9 insider sells vs 1 buys (last 90 days)",
+        "Down -54.4% over 3 months \u2014 deep drawdown",
+        "-63.0% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "9 insider sells vs 1 buys (last 90 days)",
+        "Down -54.4% over 3 months \u2014 deep drawdown",
+        "-63.0% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-selling",
+        "drawdown",
+        "off-highs"
+      ],
+      "narrative": "<strong>NBIS</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLK"
     },
     {
@@ -625,55 +692,28 @@ window.theBriefMovers = {
       "sector_etf": "XLE"
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.77,
-      "change_pct": 2.9,
+      "ticker": "DG",
+      "name": "Dollar General",
+      "price": 141.21,
+      "change_pct": 0.55,
       "score": 4.0,
       "signals": [
-        "10 insider sells vs 0 buys (last 90 days)",
-        "Forward P/E 8.5 (cheap on absolute basis)",
-        "Down -37.8% over 3 months \u2014 deep drawdown",
-        "-40.9% from 52-week high"
+        "3 news items in the last 3 days",
+        "7 insider sells vs 3 buys (last 90 days)",
+        "+2 analyst buy recs added recently"
       ],
       "reasons": [
-        "10 insider sells vs 0 buys (last 90 days)",
-        "Forward P/E 8.5 (cheap on absolute basis)",
-        "Down -37.8% over 3 months \u2014 deep drawdown",
-        "-40.9% from 52-week high"
+        "3 news items in the last 3 days",
+        "7 insider sells vs 3 buys (last 90 days)",
+        "+2 analyst buy recs added recently"
       ],
       "tags": [
+        "news-flow",
         "insider-selling",
-        "cheap",
-        "drawdown",
-        "off-highs"
+        "analyst-upgrade"
       ],
-      "narrative": "<strong>NVDA</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
-      "sector_etf": "XLK"
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group",
-      "price": 106.88,
-      "change_pct": 4.44,
-      "score": 3.0,
-      "signals": [
-        "9 insider sells vs 1 buys (last 90 days)",
-        "Down -54.4% over 3 months \u2014 deep drawdown",
-        "-63.0% from 52-week high"
-      ],
-      "reasons": [
-        "9 insider sells vs 1 buys (last 90 days)",
-        "Down -54.4% over 3 months \u2014 deep drawdown",
-        "-63.0% from 52-week high"
-      ],
-      "tags": [
-        "insider-selling",
-        "drawdown",
-        "off-highs"
-      ],
-      "narrative": "<strong>NBIS</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLK"
+      "narrative": "<strong>DG</strong> is accumulating signals worth tracking.",
+      "sector_etf": "XLP"
     }
   ],
   "sectors_radar": [
