@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-22T02:58:21.650249+00:00",
+  "generated_at": "2026-12-22T08:31:40.831360+00:00",
   "gainers": [
     {
       "ticker": "OSCR",
@@ -154,23 +154,22 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "VUAG.L",
-      "name": "VUAG.L",
-      "price": 111.28,
-      "change_pct": 0.54,
-      "volume_ratio": 1.01,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
       "ticker": "XLU",
       "name": "Utilities Select Sector",
       "price": 42.84,
       "change_pct": 0.52,
       "volume_ratio": 0.67,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true,
+      "move_reason": ""
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financial Select Sector",
+      "price": 54.95,
+      "change_pct": 0.46,
+      "volume_ratio": 0.7,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
@@ -200,7 +199,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"28 of 30 Chip Stocks Are Now Beating Nvidia\""
+      "move_reason": "News: \"MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Short...\""
     },
     {
       "ticker": "CRWV",
@@ -212,7 +211,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 \u201cA Stock-Pick...\""
+      "move_reason": "News: \"Michael Burry Vs. Steve Eisman \u2014 The \u2018Big Short\u2019 Investors Saw Trouble In AI Stocks But Ha...\""
     },
     {
       "ticker": "TTD",
@@ -271,7 +270,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Th...\""
+      "move_reason": "News: \"MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Short...\""
     }
   ],
   "watchlist": [
@@ -285,7 +284,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"28 of 30 Chip Stocks Are Now Beating Nvidia\""
+      "move_reason": "News: \"MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Short...\""
     },
     {
       "ticker": "APA",
@@ -309,7 +308,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 \u201cA Stock-Pick...\""
+      "move_reason": "News: \"Michael Burry Vs. Steve Eisman \u2014 The \u2018Big Short\u2019 Investors Saw Trouble In AI Stocks But Ha...\""
     },
     {
       "ticker": "DG",
@@ -345,7 +344,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Consumer Sentiment Jumps To 10-Month High In December\""
+      "move_reason": "News: \"Details Matter And Absence More - Weekly Blog #972\""
     },
     {
       "ticker": "NBIS",
@@ -369,7 +368,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Th...\""
+      "move_reason": "News: \"MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Short...\""
     },
     {
       "ticker": "OSCR",
