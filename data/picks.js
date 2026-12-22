@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-22T01:47:54.287815+00:00",
+  "generated_at": "2026-12-22T02:58:22.282783+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -712,9 +712,9 @@ window.theBriefPicks = {
       "pick_type": "strategic",
       "horizon_label": "Medium-term",
       "direction": "long",
-      "current_price": 57.37,
-      "current_pct": 10.69,
-      "change_pct_today": -2.5,
+      "current_price": 51.1,
+      "current_pct": -1.41,
+      "change_pct_today": 1.91,
       "name": "Occidental Petroleum",
       "news_count": 3,
       "days_elapsed": 42,

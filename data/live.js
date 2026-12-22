@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-22T01:47:54.161390+00:00",
+  "generated_at": "2026-12-22T02:58:21.818252+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 5.22,
       "price": 26.4,
       "is_watchlist": true,
-      "timestamp": "2026-12-22T01:47:54.159700+00:00",
+      "timestamp": "2026-12-22T02:58:21.651731+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -6.34,
       "price": 99.44,
       "is_watchlist": true,
-      "timestamp": "2026-12-22T01:47:54.159694+00:00",
+      "timestamp": "2026-12-22T02:58:21.651725+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -28,35 +28,186 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "South Korea sees stronger economic growth next year, aims to target inequality",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/south-korea-sees-stronger-economic-growth-next-year-aims-to-target-inequality-5099299",
+      "headline": "US passes bill to ban prediction market bets on death and war",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "is_watchlist": false,
-      "timestamp": "2026-12-22T01:42:36+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Asian shares drift as US chip curb sours AI mood",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:42:23+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:36:11+00:00",
+      "timestamp": "2026-12-22T02:55:57+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:53:49+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump",
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "is_watchlist": true,
+      "timestamp": "2026-12-22T02:52:26+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:48:32+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Binance Irish holding company reports \u20ac2.8 billion pre-tax profit",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/binance-irish-holding-company-reports-28-billion-pretax-profit-5099359",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:45:16+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:43:08+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Oil holds steady as Middle East risks offset rising supply",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:36:24+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Viant Technology CEO Timothy Vanderhook sells $303,900 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/viant-technology-ceo-timothy-vanderhook-sells-303900-in-stock-93CH-5099352",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:30:50+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "SpaceX targets historic Starship recovery after Flight 16 booster catch",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:29:49+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "543% and counting: Our AI\u2019s best 2026 pick isn\u2019t sold yet. 10 doubles already are",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:17:30+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:16:41+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Dorman Products director Steven L Berman sells $365,708 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-365708-in-stock-93CH-5099334",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:16:11+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Natera director Jonathan Sheena sells $480,052 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/natera-director-jonathan-sheena-sells-480052-in-stock-93CH-5099333",
+      "is_watchlist": false,
+      "timestamp": "2026-12-22T02:16:01+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4d07fb48ead3de3dba6b28a441978796157502dd22bd3ac24270f62c417e925c",
+      "is_watchlist": true,
+      "timestamp": "2026-12-22T01:43:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Here's What I'm Doing to Prepare for the Next Bear Market",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9e73a6a63fe143217a3875d2be6d320a13e5e7596d35399d4b032507c32892f6",
+      "is_watchlist": true,
+      "timestamp": "2026-12-22T01:43:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Nvidia faces uncertain future as Senate targets AI exports",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=42fbb2aafe0d5a131983c04ef0f9fd0fcdaac6739e78d7efa343f333ba02d365",
+      "is_watchlist": true,
+      "timestamp": "2026-12-22T01:37:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -77,61 +228,6 @@ window.theBriefLive = {
       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-22T01:35:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Corcept Therapeutics officer Gary Charles Robb sells $1.2M in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/corcept-therapeutics-officer-gary-charles-robb-sells-12m-in-stock-93CH-5099294",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:30:55+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Palantir CFO sells $1.68 million in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/palantir-cfo-sells-168-million-in-stock-93CH-5099293",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:30:50+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Oil holds steady as Middle East risks offset rising supply",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:30:23+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Agora CEO Bin Zhao buys $148,600 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-148600-in-company-stock-93CH-5099281",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:15:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "DCVC funds sell $5.03 million in Agility Robotics stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/dcvc-funds-sell-503-million-in-agility-robotics-stock-93CH-5099280",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T01:15:51+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -171,17 +267,6 @@ window.theBriefLive = {
       "relevance_score": 6.5,
       "relevance_tier": "high",
       "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Nike ends lifetime deal with Kevin Durant",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T00:41:06+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -229,18 +314,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Why Mineralys Therapeutics Zoomed More Than 8% Higher Today",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=597d21d1a072d9f9d3ab81d2e11bcc7dd3c75476522405347d3ab178ba87f9ff",
-      "is_watchlist": true,
-      "timestamp": "2026-12-21T23:52:03+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
       "source": "MarketWatch",
@@ -249,18 +322,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-21T23:45:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=40cfe920c169462d161fe8b5e943adcac50e7ef65f3b883db5036f7d3faf5f97",
-      "is_watchlist": true,
-      "timestamp": "2026-12-21T23:40:48+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -280,17 +341,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-21T23:37:11+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
@@ -298,18 +348,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-21T23:35:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over \u2018Laughable\u2019 Valuation",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2b608f92ef6c64b51f7c1d12393964499530103c3bdfbe3306accdc9af1484d7",
-      "is_watchlist": true,
-      "timestamp": "2026-12-21T23:26:49+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -353,6 +391,17 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-21T23:17:04+00:00",
       "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-21T23:16:37+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -481,17 +530,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-21T21:36:03+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
@@ -533,17 +571,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-21T21:13:10+00:00",
       "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-21T21:07:17+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -840,17 +867,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-21T15:09:00+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "DG",
       "headline": "Will Target's Roundel Advertising Growth Drive Higher Margins in 2027?",
       "source": "Yahoo",
@@ -920,17 +936,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "South East Water shareholders exploring possible sale",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-21T10:50:14+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
