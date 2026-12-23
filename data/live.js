@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-23T01:39:45.704172+00:00",
+  "generated_at": "2026-12-23T01:54:27.109970+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -3.93,
       "price": 135.88,
       "is_watchlist": true,
-      "timestamp": "2026-12-23T01:39:45.701747+00:00",
+      "timestamp": "2026-12-23T01:54:26.936081+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -5.09,
       "price": 94.32,
       "is_watchlist": true,
-      "timestamp": "2026-12-23T01:39:45.701744+00:00",
+      "timestamp": "2026-12-23T01:54:26.936078+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -32,7 +32,7 @@ window.theBriefLive = {
       "change_pct": -3.82,
       "price": 52.76,
       "is_watchlist": true,
-      "timestamp": "2026-12-23T01:39:45.701733+00:00",
+      "timestamp": "2026-12-23T01:54:26.936069+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -44,7 +44,7 @@ window.theBriefLive = {
       "change_pct": -4.98,
       "price": 479.8,
       "is_watchlist": true,
-      "timestamp": "2026-12-23T01:39:45.701723+00:00",
+      "timestamp": "2026-12-23T01:54:26.936062+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -52,90 +52,114 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Oil steadies after 3% jump as Middle East attacks threaten supplies",
+      "headline": "Upwork chief accounting officer sells $9,089 in stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
+      "url": "https://www.investing.com/news/insider-trading-news/upwork-chief-accounting-officer-sells-9089-in-stock-93CH-5101796",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:26:13+00:00",
+      "timestamp": "2026-12-23T01:46:02+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Relay Therapeutics officer sells $375,425 in company stock",
+      "headline": "ChargePoint officer sells $60,357 in stock to cover taxes",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/relay-therapeutics-officer-sells-375425-in-company-stock-93CH-5101743",
+      "url": "https://www.investing.com/news/insider-trading-news/chargepoint-officer-sells-60357-in-stock-to-cover-taxes-93CH-5101795",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:16:17+00:00",
+      "timestamp": "2026-12-23T01:45:52+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Owl Creek buys $1.74 million in Pyxus International stock",
+      "headline": "ChargePoint general counsel sells $46,729 in stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/owl-creek-buys-174-million-in-pyxus-international-stock-93CH-5101742",
+      "url": "https://www.investing.com/news/insider-trading-news/chargepoint-general-counsel-sells-46729-in-stock-93CH-5101794",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:16:15+00:00",
+      "timestamp": "2026-12-23T01:45:44+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "United Natural Foods officer sells $1.18 million in stock",
+      "headline": "Saba Capital buys $1.7M in BNY Mellon strategic municipals",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/united-natural-foods-officer-sells-118-million-in-stock-93CH-5101741",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-17m-in-bny-mellon-strategic-municipals-93CH-5101792",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:16:01+00:00",
+      "timestamp": "2026-12-23T01:45:43+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "FitLife Brands president sells $150,592 in company stock",
+      "headline": "ChargePoint CAO sells $16,097 in company stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/fitlife-brands-president-sells-150592-in-company-stock-93CH-5101740",
+      "url": "https://www.investing.com/news/insider-trading-news/chargepoint-cao-sells-16097-in-company-stock-93CH-5101793",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:15:58+00:00",
+      "timestamp": "2026-12-23T01:45:43+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Pro-Dex CEO sells $257,052 in company stock",
+      "headline": "ChargePoint CFO sells $53,530 in common stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/prodex-ceo-sells-257052-in-company-stock-93CH-5101739",
+      "url": "https://www.investing.com/news/insider-trading-news/chargepoint-cfo-sells-53530-in-common-stock-93CH-5101791",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:15:55+00:00",
+      "timestamp": "2026-12-23T01:45:42+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Cathie Wood\u2019s ARK adds Archer Aviation stock, trims Palantir",
+      "headline": "Saba Capital buys $92,740 of BlackRock TCP Capital stock",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/cathie-woods-ark-adds-archer-aviation-stock-trims-palantir-93CH-5101738",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-92740-of-blackrock-tcp-capital-stock-93CH-5101790",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:15:50+00:00",
+      "timestamp": "2026-12-23T01:45:41+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Saba Capital sells $285,292 in BlackRock ESG stock",
+      "headline": "Starlo Ventures names new CFO and corporate secretary after AGM",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-285292-in-blackrock-esg-stock-93CH-5101737",
+      "url": "https://www.investing.com/news/company-news/starlo-ventures-names-new-cfo-and-corporate-secretary-after-agm-93CH-5101783",
       "is_watchlist": false,
-      "timestamp": "2026-12-23T01:15:39+00:00",
+      "timestamp": "2026-12-23T01:44:29+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=79e99f93025741da3f5cfdaa98367d02b96d15c71108ce9de493cfe33da4eab1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T01:21:27+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ad5ce5b4ea909999e8081f0f5891d9b0fc5da630a81e8fa5ef006bc85db60073",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T01:20:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -147,6 +171,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-23T01:07:28+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5dff06d01542b93b775263f54d9dfc38831cfdc6b2d516fefbbc00277354da0c",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T01:05:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -295,18 +331,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Trump signals skepticism on chip export bill in WSJ interview",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=700e1e5c98f36967f181043c03cf66a63175a64fcdca33e27e5a41d34d0f3234",
-      "is_watchlist": true,
-      "timestamp": "2026-12-22T23:31:42+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
       "source": "CNBC Markets",
@@ -337,18 +361,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-22T23:20:18+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "5 Most Valuable Companies in the World Right Now",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=10d8eff31d3c2ff3600c7b811e2b7cd64ddef8f831551d6f0b3319a6d36c8fc4",
-      "is_watchlist": true,
-      "timestamp": "2026-12-22T23:16:30+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -408,18 +420,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": "AMD",
-      "headline": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60",
-      "is_watchlist": true,
-      "timestamp": "2026-12-22T22:40:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
       "headline": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60",

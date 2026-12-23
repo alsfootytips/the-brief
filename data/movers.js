@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-23T01:39:45.699749+00:00",
+  "generated_at": "2026-12-23T01:54:26.934770+00:00",
   "gainers": [
     {
       "ticker": "OXY",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trump signals skepticism on chip export bill in WSJ interview\""
+      "move_reason": "News: \"Strategist picks Chevron & Pfizer for dividends as S&P risks rise\""
     },
     {
       "ticker": "CRWV",
@@ -222,6 +222,18 @@ window.theBriefMovers = {
       "is_sector": false,
       "market_state": null,
       "move_reason": "News: \"Nvidia\u2019s credit downgrade tightens financing risks for neoclouds: analysis\""
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "price": 803.99,
+      "change_pct": -2.21,
+      "volume_ratio": 0.7,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks\""
     },
     {
       "ticker": "XLP",
@@ -357,6 +369,18 @@ window.theBriefMovers = {
       "move_reason": "News: \"Costco Or Coca-Cola Stock? 47x Vs 27x Profit\""
     },
     {
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "price": 803.99,
+      "change_pct": -2.21,
+      "volume_ratio": 0.7,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks\""
+    },
+    {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
       "price": 265.85,
@@ -390,7 +414,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trump signals skepticism on chip export bill in WSJ interview\""
+      "move_reason": "News: \"Strategist picks Chevron & Pfizer for dividends as S&P risks rise\""
     },
     {
       "ticker": "OSCR",

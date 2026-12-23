@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-23T01:39:45.909236+00:00",
+  "generated_at": "2026-12-23T01:54:27.537358+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -506,12 +506,12 @@ window.theBriefPicks = {
       "pick_type": "long-term",
       "horizon_label": "Long-term hold",
       "direction": "long",
-      "current_price": 948.77,
-      "current_pct": -9.81,
-      "change_pct_today": 0.9,
+      "current_price": 803.99,
+      "current_pct": -23.58,
+      "change_pct_today": -2.21,
       "name": "GE Vernova",
       "news_count": 3,
-      "days_elapsed": 132,
+      "days_elapsed": 224,
       "days_remaining": null
     },
     {
