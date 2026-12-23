@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-23T01:54:27.537358+00:00",
+  "generated_at": "2026-12-23T07:52:40.277107+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -27,7 +27,7 @@ window.theBriefPicks = {
       "current_pct": 18.06,
       "change_pct_today": 0.72,
       "name": "Oscar Health",
-      "news_count": 0,
+      "news_count": 1,
       "days_elapsed": 22,
       "days_remaining": 34,
       "pick_type": "strategic",
@@ -750,7 +750,7 @@ window.theBriefPicks = {
       "current_pct": 24.77,
       "change_pct_today": 1.42,
       "name": "APA Corp",
-      "news_count": 1,
+      "news_count": 2,
       "days_elapsed": 35,
       "days_remaining": 0,
       "closed_at": "2026-07-24",
@@ -852,7 +852,7 @@ window.theBriefPicks = {
       "current_pct": -12.2,
       "change_pct_today": 0.72,
       "name": "Oscar Health",
-      "news_count": 0,
+      "news_count": 1,
       "days_elapsed": 28,
       "days_remaining": 0,
       "closed_at": "2026-07-29",
@@ -954,7 +954,7 @@ window.theBriefPicks = {
       "current_pct": 1.45,
       "change_pct_today": 1.42,
       "name": "APA Corp",
-      "news_count": 1,
+      "news_count": 2,
       "days_elapsed": 35,
       "days_remaining": 14,
       "closed_at": "2026-09-15",

@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-23T01:54:26.934770+00:00",
+  "generated_at": "2026-12-23T07:52:40.144623+00:00",
   "gainers": [
     {
       "ticker": "OXY",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall\""
+      "move_reason": "News: \"The Winners Inside SCHD - December 2026\""
     },
     {
       "ticker": "XLC",
@@ -105,7 +105,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"Here's Why Investors Should Stay Neutral on Primerica Stock for Now\""
     },
     {
       "ticker": "XLB",
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trump signals skepticism on chip export bill in WSJ interview\""
+      "move_reason": "News: \"Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain\""
     },
     {
       "ticker": "NVDA",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Strategist picks Chevron & Pfizer for dividends as S&P risks rise\""
+      "move_reason": "News: \"Dan Ives Says Jensen Huang Has The \u2018Wrong View\u2019 On Nvidia Succession \u2014 Warns Battle Will S...\""
     },
     {
       "ticker": "CRWV",
@@ -221,7 +221,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia\u2019s credit downgrade tightens financing risks for neoclouds: analysis\""
+      "move_reason": "News: \"CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle\""
     },
     {
       "ticker": "GEV",
@@ -233,7 +233,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks\""
+      "move_reason": "News: \"Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power\""
     },
     {
       "ticker": "XLP",
@@ -268,7 +268,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Risks To The U.S. Economic Recovery\""
+      "move_reason": "News: \"GDPNow Validates Our 1.5% 2027 GDP Growth Forecast\""
     },
     {
       "ticker": "VUAG.L",
@@ -330,7 +330,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trump signals skepticism on chip export bill in WSJ interview\""
+      "move_reason": "News: \"Why Advanced Micro Devices (AMD) Doubters Were Wrong Before A 121% Gain\""
     },
     {
       "ticker": "APA",
@@ -342,7 +342,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall\""
+      "move_reason": "News: \"The Winners Inside SCHD - December 2026\""
     },
     {
       "ticker": "CRWV",
@@ -354,7 +354,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia\u2019s credit downgrade tightens financing risks for neoclouds: analysis\""
+      "move_reason": "News: \"CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle\""
     },
     {
       "ticker": "DG",
@@ -378,7 +378,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks\""
+      "move_reason": "News: \"Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power\""
     },
     {
       "ticker": "IWM",
@@ -390,7 +390,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Risks To The U.S. Economic Recovery\""
+      "move_reason": "News: \"GDPNow Validates Our 1.5% 2027 GDP Growth Forecast\""
     },
     {
       "ticker": "NBIS",
@@ -414,7 +414,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Strategist picks Chevron & Pfizer for dividends as S&P risks rise\""
+      "move_reason": "News: \"Dan Ives Says Jensen Huang Has The \u2018Wrong View\u2019 On Nvidia Succession \u2014 Warns Battle Will S...\""
     },
     {
       "ticker": "OSCR",
@@ -426,7 +426,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"Here's Why Investors Should Stay Neutral on Primerica Stock for Now\""
     },
     {
       "ticker": "OXY",
@@ -788,6 +788,30 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
+      "ticker": "APA",
+      "name": "APA Corp",
+      "price": 41.4,
+      "change_pct": 1.42,
+      "score": 4.5,
+      "signals": [
+        "2 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.3 (cheap on absolute basis)"
+      ],
+      "reasons": [
+        "2 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.3 (cheap on absolute basis)"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-buying",
+        "cheap"
+      ],
+      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
+    },
+    {
       "ticker": "DG",
       "name": "Dollar General",
       "price": 140.48,
@@ -832,27 +856,6 @@ window.theBriefMovers = {
         "cheap"
       ],
       "narrative": "<strong>OXY</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLE"
-    },
-    {
-      "ticker": "APA",
-      "name": "APA Corp",
-      "price": 41.4,
-      "change_pct": 1.42,
-      "score": 3.0,
-      "signals": [
-        "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.3 (cheap on absolute basis)"
-      ],
-      "reasons": [
-        "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.3 (cheap on absolute basis)"
-      ],
-      "tags": [
-        "insider-buying",
-        "cheap"
-      ],
-      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
       "sector_etf": "XLE"
     }
   ],
