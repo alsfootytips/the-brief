@@ -1,120 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-22T21:29:11+00:00",
+  "generated_at": "2026-12-23T01:39:45+00:00",
   "by_date": {
-    "2026-12-22": [
-      {
-        "ticker": "AHRO",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BTAI",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": -1.0302,
-        "revenue_estimate": 193800,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "BZYR",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CBIH",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CRZY",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "EESE",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "EFR",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "ENGN",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": -0.472,
-        "revenue_estimate": 0,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "EPAC",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": 0.3502,
-        "revenue_estimate": 170217600,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "JF",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "JHS",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "LVVV",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "PPYA",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "WALD",
-        "date": "2026-12-22",
-        "hour": "",
-        "eps_estimate": -0.1734,
-        "revenue_estimate": 75677880,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-23": [
       {
         "ticker": "CYBL",
@@ -770,6 +656,208 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": 2.3015,
         "revenue_estimate": 654338600,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-06": [
+      {
+        "ticker": "AEHR",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 0.238,
+        "revenue_estimate": 37998396,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AIR",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.3794,
+        "revenue_estimate": 903606892,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "APOG",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 0.8228,
+        "revenue_estimate": 378731610,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AXIL",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "AYI",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 5.1404,
+        "revenue_estimate": 1182592436,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BKSC",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CALM",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": -0.969,
+        "revenue_estimate": 587036775,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CMC",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.7142,
+        "revenue_estimate": 2590834537,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EACO",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FAX",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "GBX",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 0.3838,
+        "revenue_estimate": 640774300,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "IAF",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "LNN",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.2347,
+        "revenue_estimate": 150438742,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NEOG",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": -0.051,
+        "revenue_estimate": 227511000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NMCO",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "NTIC",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 0.0612,
+        "revenue_estimate": 25296000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OAKU",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PSMT",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.4647,
+        "revenue_estimate": 1585945980,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "QTRX",
+        "date": "2027-01-06",
+        "hour": "amc",
+        "eps_estimate": -0.4131,
+        "revenue_estimate": 39666096,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RPM",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.2831,
+        "revenue_estimate": 2013452553,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SLP",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 0.0455,
+        "revenue_estimate": 18742236,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SNX",
+        "date": "2027-01-06",
+        "hour": "bmo",
+        "eps_estimate": 6.0716,
+        "revenue_estimate": 22470150063,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TLRY",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": -0.1862,
+        "revenue_estimate": 270002047,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WDFC",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.3184,
+        "revenue_estimate": 170671500,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WS",
+        "date": "2027-01-06",
+        "hour": "",
+        "eps_estimate": 1.0197,
+        "revenue_estimate": 3030414500,
         "is_watchlist": false
       }
     ]
