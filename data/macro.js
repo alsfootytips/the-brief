@@ -1,17 +1,17 @@
 window.theBriefMacro = {
-  "generated_at": "2026-12-24T15:02:29.071554+00:00",
+  "generated_at": "2026-12-24T18:05:34.706666+00:00",
   "snapshot": {
     "^TNX": {
       "name": "10Y Treasury yield",
       "value": 5.03,
-      "change_pct_1d": 0.0,
-      "change_pct_1w": 0.98
+      "change_pct_1d": 0.04,
+      "change_pct_1w": 1.02
     },
     "^FVX": {
       "name": "5Y Treasury yield",
-      "value": 4.87,
-      "change_pct_1d": -0.02,
-      "change_pct_1w": 1.04
+      "value": 4.86,
+      "change_pct_1d": -0.1,
+      "change_pct_1w": 0.95
     },
     "^IRX": {
       "name": "13W T-Bill yield",
@@ -22,38 +22,38 @@ window.theBriefMacro = {
     "^TYX": {
       "name": "30Y Treasury yield",
       "value": 5.43,
-      "change_pct_1d": 0.06,
-      "change_pct_1w": 1.06
+      "change_pct_1d": 0.15,
+      "change_pct_1w": 1.15
     },
     "^VIX": {
       "name": "VIX (volatility)",
-      "value": 15.34,
-      "change_pct_1d": -2.17,
-      "change_pct_1w": -11.79
+      "value": 14.98,
+      "change_pct_1d": -4.46,
+      "change_pct_1w": -13.86
     },
     "GC=F": {
       "name": "Gold futures",
-      "value": 3651.1,
-      "change_pct_1d": 0.9,
-      "change_pct_1w": -0.73
+      "value": 3643.3,
+      "change_pct_1d": 0.68,
+      "change_pct_1w": -0.94
     },
     "CL=F": {
       "name": "WTI Crude futures",
-      "value": 80.6,
-      "change_pct_1d": -0.85,
-      "change_pct_1w": -0.8
+      "value": 80.68,
+      "change_pct_1d": -0.75,
+      "change_pct_1w": -0.7
     },
     "DX-Y.NYB": {
       "name": "US Dollar Index",
-      "value": 106.09,
-      "change_pct_1d": -0.27,
-      "change_pct_1w": -0.19
+      "value": 106.07,
+      "change_pct_1d": -0.28,
+      "change_pct_1w": -0.21
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "value": 49003.27,
-      "change_pct_1d": 4.26,
-      "change_pct_1w": 5.6
+      "value": 49281.76,
+      "change_pct_1d": 4.86,
+      "change_pct_1w": 6.2
     },
     "_yield_curve": {
       "spread_10y_13w_bps": 70,
