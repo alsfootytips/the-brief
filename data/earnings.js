@@ -1,32 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-23T20:54:36+00:00",
+  "generated_at": "2026-12-24T01:12:03+00:00",
   "by_date": {
-    "2026-12-23": [
-      {
-        "ticker": "CYBL",
-        "date": "2026-12-23",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CYCA",
-        "date": "2026-12-23",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "MLEC",
-        "date": "2026-12-23",
-        "hour": "bmo",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-24": [
       {
         "ticker": "AFB",
@@ -858,6 +832,88 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": 1.0197,
         "revenue_estimate": 3030414500,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-07": [
+      {
+        "ticker": "AXG",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CRI",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": 1.5554,
+        "revenue_estimate": 910313000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CYDY",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FPF",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HELE",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": 2.295,
+        "revenue_estimate": 511039890,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HURC",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "LW",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": 0.8926,
+        "revenue_estimate": 1693566262,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MENS",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SMPL",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": 0.2863,
+        "revenue_estimate": 276215918,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WNDW",
+        "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
         "is_watchlist": false
       }
     ]
