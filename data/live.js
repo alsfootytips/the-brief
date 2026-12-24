@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-24T02:06:53.173776+00:00",
+  "generated_at": "2026-12-24T07:27:45.018951+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 3.42,
       "price": 139.54,
       "is_watchlist": true,
-      "timestamp": "2026-12-24T02:06:53.028671+00:00",
+      "timestamp": "2026-12-24T07:27:45.016792+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": 5.85,
       "price": 55.33,
       "is_watchlist": true,
-      "timestamp": "2026-12-24T02:06:53.028659+00:00",
+      "timestamp": "2026-12-24T07:27:45.016779+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -28,100 +28,355 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Dell director Lynn Vojvodich Radakovich sells $684,730 in stock",
+      "headline": "Singapore to charge Megaspeed in court on Monday",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
+      "url": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
       "is_watchlist": false,
-      "timestamp": "2026-12-24T01:31:15+00:00",
+      "timestamp": "2026-12-24T07:18:26+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "Axogen director sells $1.42 million in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/axogen-director-sells-142-million-in-company-stock-93CH-5103587",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:31:02+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Lamar Advertising director sells $455,700 in common stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:30:59+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Beta Bionics chief commercial officer sells $30,279 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:30:55+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Frequency Electronics director sells $952,333 in common stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:30:47+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Eric L. Oliver buys $231,525 in San Juan Basin Royalty Trust units",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:30:40+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:26:57+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "NexPoint Residential Trust president reports $270,089 share sale",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/nexpoint-residential-trust-president-reports-270089-share-sale-93CH-5103554",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:16:32+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Woodside sells Browse gas stake to Abu Dhabi's XRG for up to $400M",
+      "headline": "Waton Financial files to sell up to 10M units at $0.55 per share",
       "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686514-woodside-sells-browse-gas-stake-to-abu-dhabis-xrg-for-up-to-400m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "url": "https://seekingalpha.com/news/4686536-waton-financial-files-to-sell-up-to-10m-units-at-0_55-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
-      "timestamp": "2026-12-24T01:06:11+00:00",
+      "timestamp": "2026-12-24T07:16:15+00:00",
       "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "L3Harris unit wins $49.3M Navy contract modification for undersea warfare training ranges",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686532-l3harris-unit-wins-493m-navy-contract-modification-for-undersea-warfare-training-ranges?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T07:15:04+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Primary Hydrogen names Jordan Hierath interim CFO and corporate secretary",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686529-primary-hydrogen-names-jordan-hierath-interim-cfo-and-corporate-secretary?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T07:00:38+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan stocks higher at close of trade; Nikkei 225 up 0.77%",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T07:00:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Destination XL board reiterates opposition to FullBeauty merger",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686534-destination-xl-board-reiterates-opposition-to-fullbeauty-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:47:58+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UBS sees 38% median upside across 33 European energy-transition stocks",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:42:13+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:41:17+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Lantern Pharma files 3.85M-share secondary resale prospectus, notes Nasdaq deadlines",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686528-lantern-pharma-files-385m-share-secondary-resale-prospectus-notes-nasdaq-deadlines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:37:11+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US, China trade truce lends Christmas lift to stocks",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:36:21+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "source": "NPR Business",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:33:05+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Nvidia beats investor challenge over Trump chip licensing deals",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686530-nvidia-beats-investor-challenge-over-trump-chip-licensing-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:28:21+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:22:00+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Oil extends losses as traders weigh Middle East risks against resilient supply",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:14:50+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:11:29+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:07:43+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Venture Global signs 20-year LNG supply deal with Japan\u2019s Marubeni",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686527-venture-global-signs-20-year-lng-supply-deal-with-japans-marubeni?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:04:39+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:02:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T06:00:02+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=da71845b32691b1d258425a989639a2e2e23f985dfa24796309604da3e68c7fb",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T05:37:48+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a3ef6be75c5ed0c701d66f33630bd0503a52d667177452dd5c3a4372327fc8aa",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T05:03:47+00:00",
+      "relevance_score": 3.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US and China agree to extend trade truce by six months",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T04:50:47+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Can GPGI (GPGI) Still Be Undervalued On Book Value?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=eab2335b4316ecf52458828af754977d095169a6e0d86f5157ec2408d422e5f8",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T04:20:58+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump",
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T04:03:40+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T03:20:17+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "GEV",
+      "headline": "What Is GE Vernova (GEV) Signaling With 200 SF6 Free Breakers In Poland?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=edf4efd35b7881e69492d20c1494fdec4a14cd701f14583053d4b4cb8e073dda",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T03:13:05+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "AI is getting smarter than people, Sam Altman warns \u2014\u00a0as he pitches new federal guardrails",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T02:52:00+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T02:43:35+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "PWR",
+      "headline": "How Record Backlog Will Impact Quanta Services Stock Investors",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ec9f9170c91a3fafa3aa609d60b079fa8eb07e60727dccb70393cd590177f3cd",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T02:10:56+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "GEV",
+      "headline": "Is GE Vernova (GEV) Fully Priced After Its Dividend And Buyback Boost?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fc3643ae9421f89858086d08743d277d5b49552cecc7c2913a0c86c156675b8f",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T02:10:45+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Bahrain says threat has passed after issuing security alert - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:00:52+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -160,41 +415,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "US and China agree to extend trade truce by six months",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T00:39:29+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T00:31:33+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Why Hub Group Stock Dived by Almost 12% Today",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9112f8b840af2ae1615deb9a09a540277b9512ecb4df685d4b7bf3503684d52f",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T00:31:31+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
@@ -202,33 +422,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-24T00:27:47+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Oil prices slide after Trump rules out near-term strikes on Iran",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686512-oil-prices-slide-after-trump-rules-out-near-term-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T00:10:11+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T00:08:37+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -241,29 +434,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T00:03:19+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T23:58:09+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -290,39 +460,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Shareholders approve Organigram's acquisition of Aurora Cannabis",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686511-shareholders-approve-organigram-acquisition-aurora-cannabis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T23:31:01+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "U.S. drilling rig count up 2 in latest Baker Hughes survey",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686513-us-drilling-rig-count-up-2-in-latest-baker-hughes-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T23:25:32+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Soybean futures rise as outlook for South American weather turns adverse for crops",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T23:15:09+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "AMD",
       "headline": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
       "source": "Yahoo",
@@ -332,28 +469,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686510-morguard-morguard-north-american-residential-reit-close-11b-acquisition-of-interests-in-td-asset-management-residential-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T23:02:53+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Lodestar Metals announces 1-for-5 reverse stock split",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686509-lodestar-metals-announces-1-for-5-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T22:55:42+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -491,33 +606,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T21:37:12+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-23T21:30:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T21:22:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -583,6 +676,21 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T21:03:51+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -680,17 +788,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T19:04:58+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "XLE",
       "headline": "Sector Update: Energy Stocks Edge Higher in Afternoon Trading",
       "source": "Yahoo",
@@ -712,17 +809,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Three oil tankers attacked off Iraq's Basra port - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T18:49:10+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -762,47 +848,12 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T17:56:32+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "PWR",
-      "headline": "Quanta Services, Inc. (PWR) Has a $48 Billion Backlog as Demand for Power Infrastructure Surges",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2068640e7b85164bc597b241d68b0d9cd5f2e918f300ed4d5e453d91a985ee91",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T17:39:45+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "IWM",
       "headline": "I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=84f5ebe9b97a322674fd227743ace3ce32ce201d4b8352ab84d3397809b68be6",
       "is_watchlist": true,
       "timestamp": "2026-12-23T17:33:57+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "GEV",
-      "headline": "GE Vernova (GEV) October 2026 Results Analysis: Nine-Month Free Cash Flow Hits $15.3 Billion | Grid Investment, Record Orders, and Trench Deal Fuel Growth Outlook",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fd057ed3b907698ed95dd1c1b286c294f02844dc5743c165abec5162874ca123",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T16:26:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -817,29 +868,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-23T16:22:33+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T16:04:16+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "GEV",
-      "headline": "Do You Really Understand GE Vernova Stock's Risk?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8afeca4e3ee614c4bc996d7edf3cf807a16f14aefa0ad8f99943c358005200d3",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T15:20:06+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -1061,17 +1089,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "China and EU criticise US move to restrict AI chip exports",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T14:38:28+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "DG",
       "headline": "Can Dollar General's Store Remodels Sustain Their Superior Returns?",
       "source": "Yahoo",
@@ -1203,17 +1220,6 @@ window.theBriefLive = {
       "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
       "is_watchlist": false,
       "timestamp": "2026-12-20T12:30:21+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "New York City Council passes rules restricting Amazon's use of third-party drivers",
-      "source": "NPR Business",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
-      "is_watchlist": false,
-      "timestamp": "2026-12-20T12:02:55+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
