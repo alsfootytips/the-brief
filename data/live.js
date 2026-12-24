@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-24T01:12:03.013206+00:00",
+  "generated_at": "2026-12-24T02:06:53.173776+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": 3.42,
       "price": 139.54,
       "is_watchlist": true,
-      "timestamp": "2026-12-24T01:12:03.011081+00:00",
+      "timestamp": "2026-12-24T02:06:53.028671+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,10 +20,98 @@ window.theBriefLive = {
       "change_pct": 5.85,
       "price": 55.33,
       "is_watchlist": true,
-      "timestamp": "2026-12-24T01:12:03.011067+00:00",
+      "timestamp": "2026-12-24T02:06:53.028659+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Dell director Lynn Vojvodich Radakovich sells $684,730 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:31:15+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Axogen director sells $1.42 million in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/axogen-director-sells-142-million-in-company-stock-93CH-5103587",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:31:02+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Lamar Advertising director sells $455,700 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:30:59+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Beta Bionics chief commercial officer sells $30,279 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:30:55+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Frequency Electronics director sells $952,333 in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:30:47+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Eric L. Oliver buys $231,525 in San Juan Basin Royalty Trust units",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:30:40+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:26:57+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "NexPoint Residential Trust president reports $270,089 share sale",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/nexpoint-residential-trust-president-reports-270089-share-sale-93CH-5103554",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T01:16:32+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -33,94 +121,6 @@ window.theBriefLive = {
       "url": "https://seekingalpha.com/news/4686514-woodside-sells-browse-gas-stake-to-abu-dhabis-xrg-for-up-to-400m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
       "timestamp": "2026-12-24T01:06:11+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Workday owner David Duffield sells $17.6M in class A stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/workday-owner-david-duffield-sells-176m-in-class-a-stock-93CH-5103518",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:03:34+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Applied industrial technologies CFO sells $1.45M in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/applied-industrial-technologies-cfo-sells-145m-in-stock-93CH-5103517",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:02:29+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Ibotta CEO Bryan Leach sells $843,074 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/ibotta-ceo-bryan-leach-sells-843074-in-company-stock-93CH-5103515",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:02:14+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Hinge Health president sells over $3.3 million in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/hinge-health-president-sells-over-33-million-in-company-stock-93CH-5103514",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:01:32+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Consumers Bancorp executive buys $2,629 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/consumers-bancorp-executive-buys-2629-in-stock-93CH-5103513",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:01:20+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Agora CEO Bin Zhao buys $95,181 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-95181-in-company-stock-93CH-5103512",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:01:01+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Jushi Holdings CEO buys $123,000 in common stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/jushi-holdings-ceo-buys-123000-in-common-stock-93CH-5103511",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:01:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Adaptive Biotechnologies officer sells $82,025 in company stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/adaptive-biotechnologies-officer-sells-82025-in-company-stock-93CH-5103509",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T01:00:59+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -160,7 +160,7 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "US-China trade truce extended by six months",
+      "headline": "US and China agree to extend trade truce by six months",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "is_watchlist": false,
@@ -280,6 +280,17 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-23T23:43:20+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "Shareholders approve Organigram's acquisition of Aurora Cannabis",
       "source": "Seeking Alpha Market",
       "url": "https://seekingalpha.com/news/4686511-shareholders-approve-organigram-acquisition-aurora-cannabis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -343,6 +354,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-23T22:55:42+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "TTD",
+      "headline": "The 3 Best Comeback Stocks to Buy for 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0d0d2d2f8b3d071326fb09b7708c444bc5c559de0d3ec122c2e70c6a372b2ff0",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T22:32:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -575,6 +598,18 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "IWM",
+      "headline": "Small-cap ETF comparison: costs, returns, and 2027 outlook",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a056adc93ec10513b4ae3b6bbd2692713844080994736faaa5b736b7088e642a",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T21:00:16+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
       "source": "CNBC",
@@ -630,6 +665,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-23T20:04:52+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-23T19:43:36+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -726,28 +773,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T17:48:13+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "UK stocks rise as banks rally; Imperial Brands surge - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T17:47:03+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "PWR",
       "headline": "Quanta Services, Inc. (PWR) Has a $48 Billion Backlog as Demand for Power Infrastructure Surges",
       "source": "Yahoo",
@@ -766,18 +791,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=84f5ebe9b97a322674fd227743ace3ce32ce201d4b8352ab84d3397809b68be6",
       "is_watchlist": true,
       "timestamp": "2026-12-23T17:33:57+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "My Playbook For The Export Controls Modernization Act",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=3122f0ecd7e3fedc67ea57d05ae10db3b7a15f7c35c3a3a1c741888ed44f45b8",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T17:10:42+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -803,6 +816,17 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-23T16:22:33+00:00",
       "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-23T16:04:16+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -910,14 +934,15 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-23T04:45:19+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
+      "ticker": "TTD",
+      "headline": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f34d1a49450bf554a42cf0e425c084b5aa86d9f1fa6cb54aff4c3bf681933ec4",
+      "is_watchlist": true,
+      "timestamp": "2026-12-23T03:41:45+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -1147,30 +1172,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-21T15:09:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "TTD",
-      "headline": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns for Investors Who Buy in Today",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=83c885cfc32b38a974eb96f9378e3aa0100bcab7f59467c68b57c6d5490a02c0",
-      "is_watchlist": true,
-      "timestamp": "2026-12-21T13:36:51+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "TTD",
-      "headline": "Are You Overpaying For AppLovin Stock Versus Its Rivals?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=68442b9cae7b877e4acd213f5dd5c31d9b83e02b4588c0acf7890491d02f5ede",
-      "is_watchlist": true,
-      "timestamp": "2026-12-21T11:40:11+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",

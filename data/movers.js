@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-24T01:12:03.009509+00:00",
+  "generated_at": "2026-12-24T02:06:53.027350+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -156,14 +156,14 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 267.07,
-      "change_pct": 0.56,
+      "price": 267.04,
+      "change_pct": 0.55,
       "volume_ratio": 0.6,
       "is_watchlist": true,
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Time To Find The Needle\""
+      "move_reason": "News: \"Small-cap ETF comparison: costs, returns, and 2027 outlook\""
     },
     {
       "ticker": "XLF",
@@ -188,7 +188,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"monday.com: My Top Pick In Software\""
+      "move_reason": "News: \"The 3 Best Comeback Stocks to Buy for 2027\""
     },
     {
       "ticker": "XLK",
@@ -370,14 +370,14 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 267.07,
-      "change_pct": 0.56,
+      "price": 267.04,
+      "change_pct": 0.55,
       "volume_ratio": 0.6,
       "is_watchlist": true,
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Time To Find The Needle\""
+      "move_reason": "News: \"Small-cap ETF comparison: costs, returns, and 2027 outlook\""
     },
     {
       "ticker": "NBIS",
@@ -461,7 +461,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"monday.com: My Top Pick In Software\""
+      "move_reason": "News: \"The 3 Best Comeback Stocks to Buy for 2027\""
     },
     {
       "ticker": "XLE",
@@ -490,8 +490,8 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 267.07,
-      "change_pct": 0.56,
+      "price": 267.04,
+      "change_pct": 0.55,
       "volume_ratio": 0.6,
       "is_watchlist": true,
       "is_index": true,
