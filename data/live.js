@@ -1,17 +1,149 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-25T02:01:09.897642+00:00",
+  "generated_at": "2026-12-25T07:26:58.750276+00:00",
   "events": [
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T07:05:04+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "China plans higher fiscal spending in 2027 to support economic growth",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T06:18:36+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan, China slip as most Asian and European markets remain closed for Christmas",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686702-japan-china-slip-as-most-asian-and-european-markets-remain-close-for-christmas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T06:13:00+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Western Gold raises C$1.56M; increases private placement to C$2.7M",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686703-western-gold-raises-c156m-increases-private-placement-to-c27m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:51:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan's unemployment rate rises to 2.5% in November",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686700-japan-unemployment-rate-rises-to-25-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:39:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:38:58+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "1911 Gold secures $10M gold stream to advance True North project",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686701-1911-gold-secures-10m-gold-stream-to-advance-true-north-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:38:03+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Why is Japan Tobacco stock rising today?",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:32:11+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Why is Toyo Engineering stock surging today?",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:31:07+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Carbon Streaming names new CFO, targets C$300K in annual savings",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686698-carbon-streaming-names-new-cfo-targets-c300k-in-annual-savings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:28:59+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Centerspace declares $0.004 special dividend",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686699-centerspace-declares-0004-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:22:43+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Brookfield Real Assets Income Fund declares $0.118 dividend",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4686697-brookfield-real-assets-income-fund-declares-0_118-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T05:20:03+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
     {
       "type": "mover_statement",
       "movers": [
         "Trump"
       ],
       "ticker": null,
-      "headline": "Trump says he imposed 100% tariff on anthracite coal imports",
+      "headline": "What has Trump said on bill passed by Congress to restrict China\u2019s access to AI chips?",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
+      "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
       "is_watchlist": true,
-      "timestamp": "2026-12-25T01:30:22+00:00",
+      "timestamp": "2026-12-25T05:12:22+00:00",
       "relevance_score": 7.0,
       "relevance_tier": "high",
       "relevance_label": "Market Mover"
@@ -19,34 +151,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
+      "headline": "Investors eye Fed minutes to close out volatile US stocks year",
       "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
+      "url": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739",
       "is_watchlist": false,
-      "timestamp": "2026-12-25T01:16:45+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Goldman Sachs Alternatives to take control of South Korea\u2019s TMAP Mobility in $449 million deal",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T01:00:25+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Core inflation in Japan\u2019s capital hits 1-1/2 year high, cements case for more BOJ hikes",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T00:48:18+00:00",
+      "timestamp": "2026-12-25T05:06:34+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
     },
@@ -60,32 +169,80 @@ window.theBriefLive = {
       "source": "Investing.com News",
       "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "is_watchlist": true,
-      "timestamp": "2026-12-25T00:42:23+00:00",
+      "timestamp": "2026-12-25T05:00:21+00:00",
       "relevance_score": 7.0,
       "relevance_tier": "high",
       "relevance_label": "Market Mover"
     },
     {
       "type": "news",
+      "ticker": "NVDA",
+      "headline": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=02b80fd023e1e14ed318498f648758c6c8739c045ac11cba83223bf5e3e4e099",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T04:50:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=23ce48cb820aea263f8d927d75edfe177a30aa731f27772db0f276bbf0459575",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T04:22:05+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=54ce55cbb7f73c43d61d5837bf61ce8a611f1d383c659851a8cc8098970c5fce",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T04:20:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
-      "headline": "Japan\u2019s cabinet approves record budget, raising sustainability questions",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+      "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-25T00:30:43+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-25T03:03:01+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "KPMG global bosses approve bailout of Australian business, FT reports",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
+      "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
       "is_watchlist": false,
-      "timestamp": "2026-12-25T00:30:27+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-25T02:26:05+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "Top 10 Economic Insights For 2027",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=355ee26aa4b4939655de1454607259e1c9e78916a7fb439a84e6bc7cf8ffa2fe",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T01:20:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -103,40 +260,36 @@ window.theBriefLive = {
       "relevance_label": "Market Mover"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
+      "type": "news",
       "ticker": null,
-      "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+      "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T23:44:56+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T23:42:21+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is The Next Catalyst",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9525168e19581eed9a47c1c312f4c4beccf3f425c3d9dbf4802999cae974e51b",
+      "ticker": "PWR",
+      "headline": "UTG: AI Needs Electricity",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=e47fc636c5a9c012f40bcbd549675cceb4f64bc7f02bfe25c073329c8a9be176",
       "is_watchlist": true,
-      "timestamp": "2026-12-24T23:27:17+00:00",
+      "timestamp": "2026-12-24T23:37:40+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=735968bc2f4c06071f93ea77a4365f5f1efc5731a136c800fa2a03f4da3137ea",
+      "ticker": "GEV",
+      "headline": "UTG: AI Needs Electricity",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=e47fc636c5a9c012f40bcbd549675cceb4f64bc7f02bfe25c073329c8a9be176",
       "is_watchlist": true,
-      "timestamp": "2026-12-24T23:20:02+00:00",
+      "timestamp": "2026-12-24T23:37:40+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -156,62 +309,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Main Sector Rotation ETF declares $0.1395 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686696-main-sector-rotation-etf-declares-0_1395-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:50:45+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Main Active Rotation ETF declares $0.0665 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686695-main-active-rotation-etf-declares-0_0665-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:50:18+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Main International ETF declares $0.2759 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686694-main-international-etf-declares-0_2759-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:49:45+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Main Buywrite ETF declares $0.0736 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686693-main-buywrite-etf-declares-0_0736-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:49:19+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5201abd8df29925727c7e121b718e68a2084cf085b906e7a36e974775394b8e6",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T22:36:22+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Business is booming in the year-round Christmas town",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
@@ -219,29 +316,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-24T22:35:24+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Navient claimed to have been hit by data breach",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686692-navient-claimed-to-have-been-hit-by-data-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:31:21+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:26:04+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -292,28 +366,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Saltire appoints Mark Kozlowski as SanStone CEO and chair",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686691-saltire-appoints-mark-kozlowski-as-sanstone-ceo-and-chair?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:06:15+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T21:53:43+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "OXY",
       "headline": "Occidental Petroleum (OXY) Rises Higher Than Market: Key Facts",
       "source": "Yahoo",
@@ -348,17 +400,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-24T21:15:00+00:00",
       "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4686690-anthropic-rally-helps-lift-nasdaq-12-during-christmas-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T21:05:38+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -464,17 +505,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T19:27:56+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
@@ -526,6 +556,21 @@ window.theBriefLive = {
       "timestamp": "2026-12-24T18:52:05+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T18:42:25+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -682,18 +727,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "GEV",
-      "headline": "Here\u2019s What Pressured GE Vernova (GEV) in Q3",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b58929c1b069530bb8308372f9b6ebffdbf6be7d95ee1e56cd251f83f33dcfa9",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T16:18:56+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "DG",
       "headline": "While Wall Street Chases AI, Dollar General Is Quietly Winning Back the Bulls",
       "source": "Yahoo",
@@ -771,18 +804,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-24T14:15:11+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=21382db2e07ba2c4d9b800061a5f83ec88fedd6b00aad42e2f16c1c87fd540ff",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T13:54:09+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
       "relevance_label": "Watchlist"
     },
     {
@@ -939,18 +960,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "PWR",
-      "headline": "Quanta Services: Maintaining A Buy On Record Backlog And Earnings",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=757171501c176bc7e1862dcf1a5050ad8a62ab4b0627b07f94dde86f4d93a907",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T07:05:14+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "U.S. and China agree to extend their trade truce for 6 months",
       "source": "NPR Business",
@@ -982,21 +991,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T22:19:53+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
