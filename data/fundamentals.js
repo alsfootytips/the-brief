@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-25T07:26:58.890567+00:00",
+  "generated_at": "2026-12-25T15:03:23.849082+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": 33.9,
@@ -36,11 +36,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 0,
-        "sells": 10,
-        "total": 10
       }
     },
     "NBIS": {
@@ -53,7 +48,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 28.83,
       "realized_vol_30d_pct": 8.82,
       "trailing_pe": null,
-      "forward_pe": -32.61313,
+      "forward_pe": -32.745655,
       "price_to_sales": 12.729712,
       "price_to_book": 2.266654,
       "enterprise_to_ebitda": 59.699,
@@ -78,11 +73,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 1,
-        "sells": 9,
-        "total": 10
       }
     },
     "TTD": {
@@ -120,11 +110,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 0,
-        "sells": 10,
-        "total": 10
       }
     },
     "OSCR": {
@@ -149,8 +134,8 @@ window.theBriefFundamentals = {
       "market_cap": 8077836288,
       "beta": 2.511,
       "dividend_yield": 0.0,
-      "short_ratio": 3.37,
-      "short_percent_of_float": 0.0738,
+      "short_ratio": 3.94,
+      "short_percent_of_float": 0.0748,
       "analyst_recs": {
         "strongBuy": 2,
         "buy": 8,
@@ -162,11 +147,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 4,
-        "sells": 2,
-        "total": 10
       }
     },
     "APA": {
@@ -178,7 +158,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -20.66,
       "return_52w_low": 84.3,
       "realized_vol_30d_pct": 2.59,
-      "trailing_pe": 6.620853,
+      "trailing_pe": 6.814634,
       "forward_pe": 7.408272,
       "price_to_sales": 1.5233878,
       "price_to_book": 1.9839991,
@@ -204,11 +184,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 10,
-        "sells": 0,
-        "total": 10
       }
     },
     "TPL": {
@@ -220,7 +195,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -48.0,
       "return_52w_low": 11.3,
       "realized_vol_30d_pct": 2.56,
-      "trailing_pe": 32.99882,
+      "trailing_pe": 32.76643,
       "forward_pe": 3.8179705,
       "price_to_sales": 19.895378,
       "price_to_book": 10.685115,
@@ -233,8 +208,8 @@ window.theBriefFundamentals = {
       "market_cap": 19255662592,
       "beta": 0.647,
       "dividend_yield": 0.86,
-      "short_ratio": 8.33,
-      "short_percent_of_float": 0.0908,
+      "short_ratio": 8.4,
+      "short_percent_of_float": 0.08939999,
       "analyst_recs": {
         "strongBuy": 2,
         "buy": 4,
@@ -246,11 +221,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 9,
-        "sells": 1,
-        "total": 10
       }
     },
     "OXY": {
@@ -262,7 +232,7 @@ window.theBriefFundamentals = {
       "return_52w_high": -19.54,
       "return_52w_low": 34.38,
       "realized_vol_30d_pct": 1.97,
-      "trailing_pe": 11.496717,
+      "trailing_pe": 11.70156,
       "forward_pe": 10.167117,
       "price_to_sales": 2.1035664,
       "price_to_book": 1.506005,
@@ -288,11 +258,6 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 1,
         "sell_delta": 0
-      },
-      "insider_recent_90d": {
-        "buys": 6,
-        "sells": 4,
-        "total": 10
       }
     },
     "XLE": {
@@ -355,7 +320,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 151.95,
       "realized_vol_30d_pct": 6.23,
       "trailing_pe": 102.79915,
-      "forward_pe": 27.272253,
+      "forward_pe": 27.32568,
       "price_to_sales": 17.524696,
       "price_to_book": 11.536894,
       "enterprise_to_ebitda": 70.222,
@@ -438,8 +403,8 @@ window.theBriefFundamentals = {
       "return_52w_high": -9.38,
       "return_52w_low": 38.49,
       "realized_vol_30d_pct": 1.64,
-      "trailing_pe": 17.52638,
-      "forward_pe": 16.59113,
+      "trailing_pe": 17.637167,
+      "forward_pe": 16.58056,
       "price_to_sales": 0.69054115,
       "price_to_book": 3.3078837,
       "enterprise_to_ebitda": 12.224,
@@ -451,8 +416,8 @@ window.theBriefFundamentals = {
       "market_cap": 30467420160,
       "beta": 0.173,
       "dividend_yield": 1.69,
-      "short_ratio": 2.45,
-      "short_percent_of_float": 0.027999999,
+      "short_ratio": 1.73,
+      "short_percent_of_float": 0.0252,
       "analyst_recs": {
         "strongBuy": 11,
         "buy": 11,
@@ -493,8 +458,8 @@ window.theBriefFundamentals = {
       "market_cap": 100629733376,
       "beta": 1.292,
       "dividend_yield": 0.08,
-      "short_ratio": 2.29,
-      "short_percent_of_float": 0.0301,
+      "short_ratio": 2.94,
+      "short_percent_of_float": 0.0335,
       "analyst_recs": {
         "strongBuy": 12,
         "buy": 17,
@@ -523,7 +488,7 @@ window.theBriefFundamentals = {
       "return_52w_low": 30.94,
       "realized_vol_30d_pct": 4.19,
       "trailing_pe": 21.363611,
-      "forward_pe": 30.678898,
+      "forward_pe": 30.794008,
       "price_to_sales": 4.890516,
       "price_to_book": 18.922867,
       "enterprise_to_ebitda": 40.404,
@@ -535,8 +500,8 @@ window.theBriefFundamentals = {
       "market_cap": 215378313216,
       "beta": 1.189,
       "dividend_yield": 0.49,
-      "short_ratio": 2.39,
-      "short_percent_of_float": 0.0402,
+      "short_ratio": 3.03,
+      "short_percent_of_float": 0.0435,
       "analyst_recs": {
         "strongBuy": 11,
         "buy": 24,
