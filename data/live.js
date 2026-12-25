@@ -1,6 +1,134 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-25T18:06:42.077469+00:00",
+  "generated_at": "2026-12-25T20:33:28.880107+00:00",
   "events": [
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T20:30:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T20:12:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Buffett"
+      ],
+      "ticker": "NVDA",
+      "headline": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5abf34b954e85723578f2adeab5b5b5373448e3a67b36011a63d42dcce85c9c4",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T19:50:02+00:00",
+      "relevance_score": 5.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Bitcoin nears $50k as crypto extends Christmas rebound",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T19:46:21+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fe1a0ff57e4c185719add614a4cce7d30c45c2fe24006ada92b99f454ee6af13",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T19:26:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "1 Bold Prediction for GE Vernova in 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0929a00181673137c81e7a20527d51400e64ae3ed7de53a81ab94dc1282cae4c",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T19:20:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T19:19:51+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T19:15:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Goods trade balance and retail inventories among key data due Monday",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T19:00:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T18:33:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=43a3ff4307056dbfc8a21fbdb3f6711a6dc5278e5b05f247c25b4f15250a97ee",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T17:47:51+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
     {
       "type": "news",
       "ticker": null,
@@ -91,6 +219,30 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "NBIS",
+      "headline": "Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would It Take to Get ORCL Stock Back to $150?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d6a9ea6486d01af0147e19eb6654e013d9754c8f29b79f068f20bb72bfc69899",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T17:09:18+00:00",
+      "relevance_score": 3.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NBIS",
+      "headline": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=80479e96b9ef3ce0c40c84dc418b5030471f1017a9c51303472a6adbca3e160f",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T17:06:22+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
       "source": "Investing.com News",
@@ -124,6 +276,30 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "AMD",
+      "headline": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8ddaf7424322b8d0dafd97a14a83d6ce39f3f4de58200b6b255de7ae48944ea1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T16:05:12+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8190917ad0f51f88b09f626a3e4e605872b1c61279ff3853f2d068be3d810d4c",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T15:57:38+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "Israel stocks lower at close of trade; TA 35 down 0.82%",
       "source": "Investing.com News",
@@ -135,18 +311,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=bc340de4ab04d4e10f24afb253f81f9c84bbd82cf158897c9d476ccb6703416f",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T15:38:42+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
       "source": "Investing.com News",
@@ -155,76 +319,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-25T15:30:03+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "2 Dividend Stocks to Buy Now and Never Sell",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2e39d713f30279a561af5220280f3460ecf2cece70d06e0c0790312aba39fb9d",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T15:20:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T15:10:03+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=28e766c9e968795599af6808181dff271b03becdfef69fcf8e957386280b520c",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T15:03:19+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=28e766c9e968795599af6808181dff271b03becdfef69fcf8e957386280b520c",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T15:03:19+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T14:30:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "Advanced Micro Devices (AMD) Positioned to Benefit from Expanding GPU Opportunities",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=47a617edb0716a180d361bbd383907cca2cf5a3f318d22d53d2be3fd9ab57924",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T14:08:25+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -263,57 +357,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T13:15:12+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
       "is_watchlist": false,
       "timestamp": "2026-12-25T13:10:44+00:00",
       "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Russia\u2019s Samolet secures about $2.3 bln debt restructuring deal with banks",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T12:48:16+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4543dccca067130d2713e1ae8b41cbf23afcdfc032437d533d34950c0ff1e353",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T12:37:01+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T12:30:00+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -405,18 +454,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-25T10:05:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NBIS",
-      "headline": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=32cbf894298cee0c1e74b17463769666d417ef93d2efd4a88c3e31201642614b",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T09:30:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -561,18 +598,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NBIS",
-      "headline": "Can Nebius Group (NBIS) Deliver Its $778 Million Israel AI Deal?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=cceb2e0c38fd51aca8147659d6784b8bb03741d73c7679fc661bfe39b91c5558",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T23:14:33+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Business is booming in the year-round Christmas town",
       "source": "CNBC Top",
@@ -602,28 +627,6 @@ window.theBriefLive = {
       "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-24T21:03:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T21:00:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T20:30:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },

@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-25T18:06:41.920967+00:00",
+  "generated_at": "2026-12-25T20:33:28.876860+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?\""
+      "move_reason": "News: \"Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add...\""
     },
     {
       "ticker": "DG",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"SpaceX\u2019s GPU \u201cPayback Period Is So Short\u201d Its Chips Pay for Themselves in a Year, per Trav...\""
+      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
     },
     {
       "ticker": "PLTR",
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?\""
+      "move_reason": "News: \"Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add...\""
     },
     {
       "ticker": "APA",
@@ -331,7 +331,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"SpaceX\u2019s GPU \u201cPayback Period Is So Short\u201d Its Chips Pay for Themselves in a Year, per Trav...\""
+      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
     },
     {
       "ticker": "NVDA",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once\""
+      "move_reason": "News: \"Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 pe...\""
     },
     {
       "ticker": "OSCR",
