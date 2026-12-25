@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-25T15:03:23.849082+00:00",
+  "generated_at": "2026-12-25T18:06:42.588971+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": 33.9,
@@ -36,6 +36,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 0,
+        "sells": 10,
+        "total": 10
       }
     },
     "NBIS": {
@@ -73,6 +78,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 1,
+        "sells": 9,
+        "total": 10
       }
     },
     "TTD": {
@@ -110,6 +120,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 0,
+        "sells": 10,
+        "total": 10
       }
     },
     "OSCR": {
@@ -147,6 +162,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 4,
+        "sells": 2,
+        "total": 10
       }
     },
     "APA": {
@@ -184,6 +204,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 10,
+        "sells": 0,
+        "total": 10
       }
     },
     "TPL": {
@@ -221,6 +246,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 0,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 9,
+        "sells": 1,
+        "total": 10
       }
     },
     "OXY": {
@@ -258,6 +288,11 @@ window.theBriefFundamentals = {
       "analyst_recs_change": {
         "buy_delta": 1,
         "sell_delta": 0
+      },
+      "insider_recent_90d": {
+        "buys": 6,
+        "sells": 4,
+        "total": 10
       }
     },
     "XLE": {

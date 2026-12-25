@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-25T15:03:23.656799+00:00",
+  "generated_at": "2026-12-25T18:06:41.920967+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027\""
+      "move_reason": "News: \"Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?\""
     },
     {
       "ticker": "DG",
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027\""
+      "move_reason": "News: \"Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?\""
     },
     {
       "ticker": "APA",
@@ -319,7 +319,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Top 10 Economic Insights For 2027\""
+      "move_reason": "News: \"I'm Staying Long Through The Chip Ban\""
     },
     {
       "ticker": "NBIS",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically ...\""
+      "move_reason": "News: \"New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once\""
     },
     {
       "ticker": "OSCR",
@@ -580,26 +580,29 @@ window.theBriefMovers = {
       "name": "Texas Pacific Land",
       "price": 279.78,
       "change_pct": 1.45,
-      "score": 6.0,
+      "score": 8.0,
       "signals": [
         "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
+        "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.8 (cheap on absolute basis)",
         "-48.0% from 52-week high"
       ],
       "reasons": [
         "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
+        "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.8 (cheap on absolute basis)",
         "-48.0% from 52-week high"
       ],
       "tags": [
         "news-flow",
         "filing",
+        "insider-buying",
         "cheap",
         "off-highs"
       ],
-      "narrative": "<strong>TPL</strong> just filed material disclosures with the SEC.",
+      "narrative": "<strong>TPL</strong> has notable insider conviction in the last 90 days.",
       "sector_etf": "XLE"
     },
     {
@@ -633,6 +636,111 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "price": 56.67,
+      "change_pct": 1.68,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Down -34.9% over 3 months \u2014 deep drawdown",
+        "-58.6% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Down -34.9% over 3 months \u2014 deep drawdown",
+        "-58.6% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-selling",
+        "drawdown",
+        "off-highs"
+      ],
+      "narrative": "<strong>CRWV</strong> is accumulating signals worth tracking.",
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "price": 94.87,
+      "change_pct": -0.46,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "9 insider sells vs 1 buys (last 90 days)",
+        "Down -59.9% over 3 months \u2014 deep drawdown",
+        "-66.8% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "9 insider sells vs 1 buys (last 90 days)",
+        "Down -59.9% over 3 months \u2014 deep drawdown",
+        "-66.8% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-selling",
+        "drawdown",
+        "off-highs"
+      ],
+      "narrative": "<strong>NBIS</strong> is accumulating signals worth tracking.",
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "TTD",
+      "name": "The Trade Desk",
+      "price": 15.25,
+      "change_pct": 1.53,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Forward P/E 12.9 (cheap on absolute basis)",
+        "-61.8% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Forward P/E 12.9 (cheap on absolute basis)",
+        "-61.8% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-selling",
+        "cheap",
+        "off-highs"
+      ],
+      "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Corp",
+      "price": 41.66,
+      "change_pct": 0.22,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.4 (cheap on absolute basis)"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.4 (cheap on absolute basis)"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-buying",
+        "cheap"
+      ],
+      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
+    },
+    {
       "ticker": "DG",
       "name": "Dollar General",
       "price": 139.52,
@@ -655,78 +763,6 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>DG</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLP"
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave",
-      "price": 56.67,
-      "change_pct": 1.68,
-      "score": 3.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "Down -34.9% over 3 months \u2014 deep drawdown",
-        "-58.6% from 52-week high"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "Down -34.9% over 3 months \u2014 deep drawdown",
-        "-58.6% from 52-week high"
-      ],
-      "tags": [
-        "news-flow",
-        "drawdown",
-        "off-highs"
-      ],
-      "narrative": "<strong>CRWV</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLK"
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group",
-      "price": 94.87,
-      "change_pct": -0.46,
-      "score": 3.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "Down -59.9% over 3 months \u2014 deep drawdown",
-        "-66.8% from 52-week high"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "Down -59.9% over 3 months \u2014 deep drawdown",
-        "-66.8% from 52-week high"
-      ],
-      "tags": [
-        "news-flow",
-        "drawdown",
-        "off-highs"
-      ],
-      "narrative": "<strong>NBIS</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLK"
-    },
-    {
-      "ticker": "TTD",
-      "name": "The Trade Desk",
-      "price": 15.25,
-      "change_pct": 1.53,
-      "score": 3.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "Forward P/E 12.9 (cheap on absolute basis)",
-        "-61.8% from 52-week high"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "Forward P/E 12.9 (cheap on absolute basis)",
-        "-61.8% from 52-week high"
-      ],
-      "tags": [
-        "news-flow",
-        "cheap",
-        "off-highs"
-      ],
-      "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLK"
     }
   ],
   "sectors_radar": [
