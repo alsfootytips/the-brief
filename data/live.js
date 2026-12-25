@@ -1,6 +1,70 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-25T00:48:11.608655+00:00",
+  "generated_at": "2026-12-25T02:01:09.897642+00:00",
   "events": [
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump says he imposed 100% tariff on anthracite coal imports",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T01:30:22+00:00",
+      "relevance_score": 7.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T01:16:45+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Goldman Sachs Alternatives to take control of South Korea\u2019s TMAP Mobility in $449 million deal",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T01:00:25+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Core inflation in Japan\u2019s capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T00:48:18+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T00:42:23+00:00",
+      "relevance_score": 7.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
     {
       "type": "news",
       "ticker": null,
@@ -44,21 +108,6 @@ window.theBriefLive = {
         "Trump"
       ],
       "ticker": null,
-      "headline": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T23:54:20+00:00",
-      "relevance_score": 7.0,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
       "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
@@ -67,17 +116,6 @@ window.theBriefLive = {
       "relevance_score": 6.5,
       "relevance_tier": "high",
       "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Core inflation in Japan\u2019s capital accelerates, cements case for more BOJ hikes",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T23:42:23+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -219,17 +257,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:21:47+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "AMD",
       "headline": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
       "source": "Yahoo",
@@ -239,17 +266,6 @@ window.theBriefLive = {
       "relevance_score": 3.5,
       "relevance_tier": "medium",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T22:15:37+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -288,12 +304,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Western Gold closes first tranche, raises CAD$1.56M",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+      "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-24T22:04:30+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-24T21:53:43+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -448,6 +464,17 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T19:27:56+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
@@ -481,6 +508,17 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-24T18:56:25+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
@@ -490,19 +528,16 @@ window.theBriefLive = {
       "relevance_tier": "low"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f8fc0fa250065c534100bbbc78b425e1b37bfd7985d200024f4b97a48c5e9306",
       "is_watchlist": true,
-      "timestamp": "2026-12-24T18:42:25+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
+      "timestamp": "2026-12-24T18:10:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -529,19 +564,28 @@ window.theBriefLive = {
       "relevance_label": "Watchlist"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5",
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d58a2b9c2b1cfdb43ee75db16303c5744469ace5099a1a2dc7a3142bbc134106",
       "is_watchlist": true,
-      "timestamp": "2026-12-24T17:44:36+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
+      "timestamp": "2026-12-24T17:53:29+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "XLE",
+      "headline": "Sector Update: Energy Stocks Rise Thursday Afternoon",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=01a3c9b4bdc581aa6a883f8972686da4f6f0286a3139234d6c20ad4c157d7ab1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T17:35:18+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -556,14 +600,39 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T17:06:33+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
+      "ticker": "CRWV",
+      "headline": "Brad Gerstner Buys CoreWeave Stock Again, Calling It 'Too Cheap to Ignore'",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5b67682e7259030936f9ef18c35a986bb20b3050ffc4e1f649f27945f4241aab",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T17:27:12+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "XLE",
+      "headline": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f733a34d3eb4d24cccf69ddffbaf8f4840a1c79fefe306e939079e67e20dcbe6",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T17:13:25+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "XLE",
+      "headline": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f30c5ac8b7d674f32fae09bbc1540db9cd5ac18b006d5133f8f5005079fda943",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T17:12:08+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -695,6 +764,18 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": "IWM",
+      "headline": "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5eeb7ef4e4727ee1cf52769fe0386d90943de8eb451fcf34e9786dcb44ae00b5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-24T14:15:11+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
       "headline": "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=21382db2e07ba2c4d9b800061a5f83ec88fedd6b00aad42e2f16c1c87fd540ff",
@@ -749,18 +830,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-24T13:34:28+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "5 Eerie Similarities Between 2007 And 2026",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=30fc303981b7f5bb0237ecffddb52b5a3a5a8e88a2d33b32fd436bfe343513d4",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T13:20:53+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -870,36 +939,12 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "CRWV",
-      "headline": "What's Going On With CoreWeave Stock Thursday?",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=b6114237f2479dfcff53f750697762cae5e04a7ac9d8943be8a52a51a1481c3a",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T07:20:15+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "PWR",
       "headline": "Quanta Services: Maintaining A Buy On Record Backlog And Earnings",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=757171501c176bc7e1862dcf1a5050ad8a62ab4b0627b07f94dde86f4d93a907",
       "is_watchlist": true,
       "timestamp": "2026-12-24T07:05:14+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "CRWV",
-      "headline": "What's Going On With Applied Digital Stock Thursday?",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=d14cef900e799aed3509d296239222979778bc09108e601f7aa798372aa3b0d8",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T06:49:03+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -914,33 +959,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-24T06:33:05+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "XLE",
-      "headline": "Energy Stocks Still Look Cheap Heading Into 2027",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=34c9256ad5703a20d42c469e91185a596dc7c4ee5e08b444f264d7d12ed1e2a0",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T06:29:50+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Musk"
-      ],
-      "ticker": "CRWV",
-      "headline": "Elon Musk Says Superhuman AI Is Coming by 2027, Gary Marcus Says Not So Fast: Warns AI Stocks Could \u2018Continue to Deflate\u2019",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=de1aa43c1c523c43ad1a5d4d4aaecb1fe9403b2450eb18c449d6202b417d66c3",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T05:40:53+00:00",
-      "relevance_score": 5.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -999,30 +1017,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=4b467e0b63c4471826e8239e4fe49ea5dad1b49b3877552fc38dda6fb9a76732",
       "is_watchlist": true,
       "timestamp": "2026-12-23T21:46:37+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "XLE",
-      "headline": "Sector Update: Energy Stocks Edge Higher Late Afternoon",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d8b919850d0eae1923b0c0392ec9730a4e5e10d6e4424c2b28696d52ae120492",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T21:03:24+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "XLE",
-      "headline": "Sector Update: Energy Stocks Edge Higher in Afternoon Trading",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=38ea4454c2b8e65a79a0752181841b0fa5f90c4da27a8317a53d44b0547512ea",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T19:03:19+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
