@@ -1,16 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-24T20:39:48+00:00",
+  "generated_at": "2026-12-25T00:48:11+00:00",
   "by_date": {
-    "2026-12-24": [
-      {
-        "ticker": "AFB",
-        "date": "2026-12-24",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-28": [
       {
         "ticker": "AGSS",
@@ -911,6 +901,24 @@ window.theBriefEarnings = {
       {
         "ticker": "WNDW",
         "date": "2027-01-07",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-08": [
+      {
+        "ticker": "ACP",
+        "date": "2027-01-08",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "LQWC",
+        "date": "2027-01-08",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,
