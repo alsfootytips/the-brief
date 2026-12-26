@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-26T06:42:17.917215+00:00",
+  "generated_at": "2026-12-26T13:46:14.781254+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
+      "move_reason": "News: \"What Moved Markets This Week\""
     },
     {
       "ticker": "TTD",
@@ -115,7 +115,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
+      "move_reason": "News: \"Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next\""
     },
     {
       "ticker": "DIA",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
+      "move_reason": "News: \"Cloud Infrastructure\u2019s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns...\""
     },
     {
       "ticker": "DG",
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
+      "move_reason": "News: \"Cloud Infrastructure\u2019s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns...\""
     },
     {
       "ticker": "APA",
@@ -283,7 +283,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
+      "move_reason": "News: \"What Moved Markets This Week\""
     },
     {
       "ticker": "DG",
@@ -319,7 +319,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"I'm Staying Long Through The Chip Ban\""
+      "move_reason": "News: \"How I Use Capital-Efficient ETFs Like NTSX And RSST\""
     },
     {
       "ticker": "NBIS",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's W...\""
+      "move_reason": "News: \"Should You Sell Apple Stock Like Warren Buffett Did?\""
     },
     {
       "ticker": "OSCR",
@@ -415,7 +415,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
+      "move_reason": "News: \"Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next\""
     }
   ],
   "indices": [

@@ -1,5 +1,5 @@
 window.theBriefFundamentals = {
-  "generated_at": "2026-12-26T06:42:18.053194+00:00",
+  "generated_at": "2026-12-26T13:46:14.918048+00:00",
   "by_ticker": {
     "CRWV": {
       "return_1m": 33.9,
@@ -23,8 +23,8 @@ window.theBriefFundamentals = {
       "market_cap": 32126320640,
       "beta": null,
       "dividend_yield": 0.0,
-      "short_ratio": 1.35,
-      "short_percent_of_float": 0.30629998,
+      "short_ratio": 1.74,
+      "short_percent_of_float": 0.3118,
       "analyst_recs": {
         "strongBuy": 11,
         "buy": 26,
@@ -65,8 +65,8 @@ window.theBriefFundamentals = {
       "market_cap": 27875520512,
       "beta": 1.659,
       "dividend_yield": 0.0,
-      "short_ratio": 1.66,
-      "short_percent_of_float": 0.21620001,
+      "short_ratio": 2.0,
+      "short_percent_of_float": 0.2237,
       "analyst_recs": {
         "strongBuy": 8,
         "buy": 13,
@@ -107,8 +107,8 @@ window.theBriefFundamentals = {
       "market_cap": 7249370112,
       "beta": 0.951,
       "dividend_yield": 0.0,
-      "short_ratio": 3.06,
-      "short_percent_of_float": 0.1893,
+      "short_ratio": 3.96,
+      "short_percent_of_float": 0.1766,
       "analyst_recs": {
         "strongBuy": 1,
         "buy": 4,
@@ -191,8 +191,8 @@ window.theBriefFundamentals = {
       "market_cap": 14071533568,
       "beta": 0.324,
       "dividend_yield": 2.39,
-      "short_ratio": 4.13,
-      "short_percent_of_float": 0.0912,
+      "short_ratio": 5.02,
+      "short_percent_of_float": 0.1046,
       "analyst_recs": {
         "strongBuy": 5,
         "buy": 8,
@@ -367,8 +367,8 @@ window.theBriefFundamentals = {
       "market_cap": 796252045312,
       "beta": 2.573,
       "dividend_yield": 0.0,
-      "short_ratio": 0.97,
-      "short_percent_of_float": 0.0273,
+      "short_ratio": 1.19,
+      "short_percent_of_float": 0.0251,
       "analyst_recs": {
         "strongBuy": 17,
         "buy": 34,
@@ -409,8 +409,8 @@ window.theBriefFundamentals = {
       "market_cap": 3403919917056,
       "beta": 2.318,
       "dividend_yield": 0.71,
-      "short_ratio": 0.95,
-      "short_percent_of_float": 0.014400001,
+      "short_ratio": 1.1,
+      "short_percent_of_float": 0.016,
       "analyst_recs": {
         "strongBuy": 21,
         "buy": 37,
