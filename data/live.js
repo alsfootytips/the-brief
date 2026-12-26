@@ -1,6 +1,85 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-26T01:57:30.968539+00:00",
+  "generated_at": "2026-12-26T06:42:17.920144+00:00",
   "events": [
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T06:00:01+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b02251761741efbb464c47d4f816b0ee1c3d66b0b0fc50a3db11b57e74e6f34b",
+      "is_watchlist": true,
+      "timestamp": "2026-12-26T05:24:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "South Korea starts nuclear submarine design work",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T04:36:53+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. Navy warship spotted off Cuba coast amid rising tensions - report",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T04:29:24+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T04:24:23+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=865e8ec50685d2996aa4421d22659013db15276ebec8a1f1ad3a263629061bc8",
+      "is_watchlist": true,
+      "timestamp": "2026-12-26T04:12:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "China to speed up AI data rules and build national data market",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T04:09:58+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
     {
       "type": "news",
       "ticker": null,
@@ -8,9 +87,21 @@ window.theBriefLive = {
       "source": "Investing.com News",
       "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
       "is_watchlist": false,
-      "timestamp": "2026-12-26T01:36:21+00:00",
+      "timestamp": "2026-12-26T03:54:36+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=31447ca91ae73a93431a8438e16816d1ca38d0fbe7f0e7c3dc710c17726abd00",
+      "is_watchlist": true,
+      "timestamp": "2026-12-26T01:51:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -55,18 +146,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=839b45edaef736d995ddfa667a4db87dcbf06b5704cd353afdb500331a486522",
-      "is_watchlist": true,
-      "timestamp": "2026-12-26T00:20:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
       "source": "Investing.com News",
@@ -90,52 +169,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T23:16:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Russia strikes Kyiv within hours of Christmas ceasefire end",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T23:09:31+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=82b3b983ed01d55e3bf4f316d7a3f2ba891eb5cf0335ccb069a662a3ff955327",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T22:50:01+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6adfc8672c5bf27d588cd11e7c14afa996c6fc1ad2c4406d609f5c99d3c49f4e",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T22:25:01+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
@@ -153,28 +186,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-25T21:20:09+00:00",
       "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T21:20:03+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Coinbase says bug led to theft of small amount of corporate cash",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T21:16:09+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -648,17 +659,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T02:26:05+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "IWM",
       "headline": "Top 10 Economic Insights For 2027",
       "source": "SeekingAlpha",
@@ -668,6 +668,17 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T01:00:01+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "mover_statement",
@@ -888,17 +899,6 @@ window.theBriefLive = {
       "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
       "is_watchlist": false,
       "timestamp": "2026-12-24T14:18:35+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-24T13:43:10+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },

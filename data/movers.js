@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-26T01:57:30.863031+00:00",
+  "generated_at": "2026-12-26T06:42:17.917215+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?\""
+      "move_reason": "News: \"Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's W...\""
     },
     {
       "ticker": "OSCR",
