@@ -1,6 +1,70 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-26T00:36:12.538330+00:00",
+  "generated_at": "2026-12-26T01:57:30.968539+00:00",
   "events": [
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "China\u2019s lab-grown diamond boom, fading demand squeeze global industry",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T01:36:21+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+      "is_watchlist": true,
+      "timestamp": "2026-12-26T00:36:21+00:00",
+      "relevance_score": 5.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-26T00:34:22+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Britain to ban unlicensed gambling sponsorships from August 2027",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T00:26:02+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=839b45edaef736d995ddfa667a4db87dcbf06b5704cd353afdb500331a486522",
+      "is_watchlist": true,
+      "timestamp": "2026-12-26T00:20:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
     {
       "type": "news",
       "ticker": null,
@@ -71,18 +135,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=26120c41ee122ff708d63a6e65802a303767b440f772edd658f1e0b9c3b1a301",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T22:25:01+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
       "source": "Reuters",
@@ -127,6 +179,18 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "XLE",
+      "headline": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=32da364e62562a76ee0fb71f3a629e53cc13288abecee4588fa2d9d480dfb54f",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T21:02:45+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": "AMD",
       "headline": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
       "source": "Yahoo",
@@ -138,21 +202,6 @@ window.theBriefLive = {
       "relevance_label": "Watchlist"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T21:00:20+00:00",
-      "relevance_score": 7.0,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
-    },
-    {
       "type": "news",
       "ticker": null,
       "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
@@ -162,36 +211,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-25T20:49:29+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Iran"
-      ],
-      "ticker": null,
-      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T20:36:17+00:00",
-      "relevance_score": 5.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Market Mover"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Iran"
-      ],
-      "ticker": null,
-      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T20:32:24+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -246,17 +265,6 @@ window.theBriefLive = {
       "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-25T19:15:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Goods trade balance and retail inventories among key data due Monday",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T19:00:52+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -370,6 +378,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-25T17:15:02+00:00",
       "relevance_score": 2.5,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would It Take to Get ORCL Stock Back to $150?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d6a9ea6486d01af0147e19eb6654e013d9754c8f29b79f068f20bb72bfc69899",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T17:09:18+00:00",
+      "relevance_score": 3.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -497,6 +517,42 @@ window.theBriefLive = {
       "timestamp": "2026-12-25T13:30:00+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "CoreWeave Is Down Over 20% in 2026. Is It a Buy for 2027 or a Value Trap?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=efd3f7ccab98fb3243637b394e3ed08a7dd8fa9c56b5d17352f6b3ef6ee58ee1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T13:04:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "TTD",
+      "headline": "The Trade Desk (TTD) Is a Trending Stock: Facts to Know Before Betting on It",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ba7ce602d9ec3b8c61dbb5da7c3d8499f8e5589a022c43f004a985ae50fd1174",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T13:00:04+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "CRWV",
+      "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2fc4cc8b5c4484f0679473568cfbf409046b22b409c3669dd98c597318aa1cad",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T12:37:48+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -699,30 +755,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "CRWV",
-      "headline": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f8fc0fa250065c534100bbbc78b425e1b37bfd7985d200024f4b97a48c5e9306",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T18:10:01+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "CRWV",
-      "headline": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d58a2b9c2b1cfdb43ee75db16303c5744469ace5099a1a2dc7a3142bbc134106",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T17:53:29+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "XLE",
       "headline": "Sector Update: Energy Stocks Rise Thursday Afternoon",
       "source": "Yahoo",
@@ -746,36 +778,12 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "CRWV",
-      "headline": "Brad Gerstner Buys CoreWeave Stock Again, Calling It 'Too Cheap to Ignore'",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5b67682e7259030936f9ef18c35a986bb20b3050ffc4e1f649f27945f4241aab",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T17:27:12+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "XLE",
       "headline": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=f733a34d3eb4d24cccf69ddffbaf8f4840a1c79fefe306e939079e67e20dcbe6",
       "is_watchlist": true,
       "timestamp": "2026-12-24T17:13:25+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "XLE",
-      "headline": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f30c5ac8b7d674f32fae09bbc1540db9cd5ac18b006d5133f8f5005079fda943",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T17:12:08+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -1124,18 +1132,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-23T09:40:59+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "TTD",
-      "headline": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f34d1a49450bf554a42cf0e425c084b5aa86d9f1fa6cb54aff4c3bf681933ec4",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T03:41:45+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",

@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-26T00:36:12.534695+00:00",
+  "generated_at": "2026-12-26T01:57:30.863031+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Better Neocloud Stock for 2027: Nebius vs. CoreWeave\""
+      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
     },
     {
       "ticker": "TTD",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?\""
+      "move_reason": "News: \"The Trade Desk (TTD) Is a Trending Stock: Facts to Know Before Betting on It\""
     },
     {
       "ticker": "TPL",
@@ -115,7 +115,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Rise Thursday Afternoon\""
+      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
     },
     {
       "ticker": "DIA",
@@ -283,7 +283,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Better Neocloud Stock for 2027: Nebius vs. CoreWeave\""
+      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
     },
     {
       "ticker": "DG",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027\""
+      "move_reason": "News: \"Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?\""
     },
     {
       "ticker": "OSCR",
@@ -403,7 +403,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?\""
+      "move_reason": "News: \"The Trade Desk (TTD) Is a Trending Stock: Facts to Know Before Betting on It\""
     },
     {
       "ticker": "XLE",
@@ -415,7 +415,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Rise Thursday Afternoon\""
+      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
     }
   ],
   "indices": [
