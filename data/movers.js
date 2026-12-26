@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-26T18:39:24.344499+00:00",
+  "generated_at": "2026-12-26T22:27:32.663172+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -69,6 +69,18 @@ window.theBriefMovers = {
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
+      "move_reason": ""
+    },
+    {
+      "ticker": "MSFT",
+      "name": "MSFT",
+      "price": 465.23,
+      "change_pct": 1.09,
+      "volume_ratio": 0.28,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
       "move_reason": ""
     },
     {
@@ -160,17 +172,6 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples Select",
-      "price": 89.01,
-      "change_pct": 0.72,
-      "volume_ratio": 0.35,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true,
-      "move_reason": ""
     }
   ],
   "losers": [
@@ -184,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Amazon's Chip Business Is Becoming a Moat of Its Own\""
+      "move_reason": "News: \"Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why T...\""
     },
     {
       "ticker": "DG",
@@ -258,19 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Amazon's Chip Business Is Becoming a Moat of Its Own\""
-    },
-    {
-      "ticker": "APA",
-      "name": "APA Corp",
-      "price": 41.66,
-      "change_pct": 0.22,
-      "volume_ratio": 0.32,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"APA or LNG: Which Is the Better Value Stock Right Now?\""
+      "move_reason": "News: \"Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why T...\""
     },
     {
       "ticker": "CRWV",
@@ -318,7 +307,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"How I Use Capital-Efficient ETFs Like NTSX And RSST\""
+      "move_reason": "News: \"Weekly Indicators: Little Change On The Surface\""
     },
     {
       "ticker": "NBIS",
@@ -342,7 +331,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen ...\""
+      "move_reason": "News: \"If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio\""
     },
     {
       "ticker": "OSCR",
@@ -714,30 +703,6 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLK"
-    },
-    {
-      "ticker": "APA",
-      "name": "APA Corp",
-      "price": 41.66,
-      "change_pct": 0.22,
-      "score": 4.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.4 (cheap on absolute basis)"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "10 insider buys vs 0 sells (last 90 days)",
-        "Forward P/E 7.4 (cheap on absolute basis)"
-      ],
-      "tags": [
-        "news-flow",
-        "insider-buying",
-        "cheap"
-      ],
-      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLE"
     },
     {
       "ticker": "DG",
