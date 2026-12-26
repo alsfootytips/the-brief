@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-26T13:46:14.781254+00:00",
+  "generated_at": "2026-12-26T18:39:24.344499+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"What Moved Markets This Week\""
+      "move_reason": "News: \"Super Micro Wants Permission to Issue More Than Double Its Share Count\""
     },
     {
       "ticker": "TTD",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Occidental Petroleum Stock is Up - How to Play OXY's Rebound\""
+      "move_reason": "News: \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\""
     },
     {
       "ticker": "XLC",
@@ -69,18 +69,6 @@ window.theBriefMovers = {
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
-      "move_reason": ""
-    },
-    {
-      "ticker": "MSFT",
-      "name": "MSFT",
-      "price": 465.23,
-      "change_pct": 1.09,
-      "volume_ratio": 0.28,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
       "move_reason": ""
     },
     {
@@ -172,6 +160,17 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples Select",
+      "price": 89.01,
+      "change_pct": 0.72,
+      "volume_ratio": 0.35,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true,
+      "move_reason": ""
     }
   ],
   "losers": [
@@ -185,7 +184,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Cloud Infrastructure\u2019s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns...\""
+      "move_reason": "News: \"Amazon's Chip Business Is Becoming a Moat of Its Own\""
     },
     {
       "ticker": "DG",
@@ -209,7 +208,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
+      "move_reason": "News: \"CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?\""
     },
     {
       "ticker": "PLTR",
@@ -245,7 +244,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"1 Bold Prediction for GE Vernova in 2027\""
+      "move_reason": "News: \"The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.\""
     }
   ],
   "watchlist": [
@@ -259,7 +258,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Cloud Infrastructure\u2019s AI-Linked Rally Broadens Beyond Mega-Caps as Equal-Weighted Returns...\""
+      "move_reason": "News: \"Amazon's Chip Business Is Becoming a Moat of Its Own\""
     },
     {
       "ticker": "APA",
@@ -283,7 +282,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"What Moved Markets This Week\""
+      "move_reason": "News: \"Super Micro Wants Permission to Issue More Than Double Its Share Count\""
     },
     {
       "ticker": "DG",
@@ -307,7 +306,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"1 Bold Prediction for GE Vernova in 2027\""
+      "move_reason": "News: \"The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.\""
     },
     {
       "ticker": "IWM",
@@ -331,7 +330,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Is Down 38% This Year While Michael Burry Issues a \u2018Could Fail\u2019 Warning. What Would...\""
+      "move_reason": "News: \"CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?\""
     },
     {
       "ticker": "NVDA",
@@ -343,7 +342,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Sell Apple Stock Like Warren Buffett Did?\""
+      "move_reason": "News: \"Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen ...\""
     },
     {
       "ticker": "OSCR",
@@ -367,7 +366,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Occidental Petroleum Stock is Up - How to Play OXY's Rebound\""
+      "move_reason": "News: \"Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?\""
     },
     {
       "ticker": "PWR",

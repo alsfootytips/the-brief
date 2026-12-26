@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-26T13:46:14.917213+00:00",
+  "generated_at": "2026-12-26T18:39:24.558525+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
