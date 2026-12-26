@@ -1,6 +1,198 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-25T20:33:28.880107+00:00",
+  "generated_at": "2026-12-26T00:36:12.538330+00:00",
   "events": [
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T00:04:43+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "source": "NPR Business",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+      "is_watchlist": false,
+      "timestamp": "2026-12-26T00:01:13+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T23:16:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Russia strikes Kyiv within hours of Christmas ceasefire end",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T23:09:31+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=82b3b983ed01d55e3bf4f316d7a3f2ba891eb5cf0335ccb069a662a3ff955327",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T22:50:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6adfc8672c5bf27d588cd11e7c14afa996c6fc1ad2c4406d609f5c99d3c49f4e",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T22:25:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=26120c41ee122ff708d63a6e65802a303767b440f772edd658f1e0b9c3b1a301",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T22:25:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T21:23:14+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T21:20:09+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T21:20:03+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Coinbase says bug led to theft of small amount of corporate cash",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T21:16:09+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=32da364e62562a76ee0fb71f3a629e53cc13288abecee4588fa2d9d480dfb54f",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T21:02:45+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump to sign bill restricting China\u2019s access to AI chips; Beijing threatens retaliation",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T21:00:20+00:00",
+      "relevance_score": 7.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T20:49:29+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T20:36:17+00:00",
+      "relevance_score": 5.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-25T20:32:24+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
     {
       "type": "news",
       "ticker": null,
@@ -15,6 +207,17 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T20:18:51+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -24,46 +227,8 @@ window.theBriefLive = {
       "relevance_tier": "low"
     },
     {
-      "type": "mover_statement",
-      "movers": [
-        "Buffett"
-      ],
-      "ticker": "NVDA",
-      "headline": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5abf34b954e85723578f2adeab5b5b5373448e3a67b36011a63d42dcce85c9c4",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T19:50:02+00:00",
-      "relevance_score": 5.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Market Mover"
-    },
-    {
       "type": "news",
-      "ticker": null,
-      "headline": "Bitcoin nears $50k as crypto extends Christmas rebound",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T19:46:21+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fe1a0ff57e4c185719add614a4cce7d30c45c2fe24006ada92b99f454ee6af13",
-      "is_watchlist": true,
-      "timestamp": "2026-12-25T19:26:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
+      "ticker": "GEV",
       "headline": "1 Bold Prediction for GE Vernova in 2027",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=0929a00181673137c81e7a20527d51400e64ae3ed7de53a81ab94dc1282cae4c",
@@ -72,17 +237,6 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T19:19:51+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -209,12 +363,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-25T17:18:43+00:00",
-      "relevance_score": 1.5,
+      "timestamp": "2026-12-25T17:15:02+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -244,34 +398,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+      "headline": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-25T17:06:19+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Hackers stole payment data in cyber incident at Italy\u2019s Nexi, company blog says",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T16:36:23+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Projectile strikes tanker off Saudi Arabia\u2019s Al Jubail, UKMTO says",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T16:34:02+00:00",
-      "relevance_score": 0.0,
+      "timestamp": "2026-12-25T16:24:03+00:00",
+      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -288,12 +420,45 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "AMD",
-      "headline": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+      "ticker": null,
+      "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T15:55:06+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T15:42:49+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-25T14:45:09+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "OXY",
+      "headline": "Occidental Petroleum Stock is Up - How to Play OXY's Rebound",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8190917ad0f51f88b09f626a3e4e605872b1c61279ff3853f2d068be3d810d4c",
+      "url": "https://finnhub.io/api/news?id=7a7d44231b81e78709bb63143798f489e44e8d42276f2edcc46be8a35052c1c8",
       "is_watchlist": true,
-      "timestamp": "2026-12-25T15:57:38+00:00",
+      "timestamp": "2026-12-25T14:30:03+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -301,35 +466,14 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+      "headline": "China warns of global economic chaos over US chip law",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "is_watchlist": false,
-      "timestamp": "2026-12-25T15:55:04+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T15:30:03+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T13:41:43+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
+      "timestamp": "2026-12-25T14:01:20+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -352,17 +496,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-25T13:30:00+00:00",
       "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T13:10:44+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -402,34 +535,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T11:37:43+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "is_watchlist": false,
       "timestamp": "2026-12-25T11:30:00+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "China's central bank vows to maintain financial market stability - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T11:06:20+00:00",
-      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -453,61 +564,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-25T10:05:00+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T09:27:51+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T08:40:47+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T08:39:43+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T08:19:43+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-25T07:35:36+00:00",
-      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -649,18 +705,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=f8fc0fa250065c534100bbbc78b425e1b37bfd7985d200024f4b97a48c5e9306",
       "is_watchlist": true,
       "timestamp": "2026-12-24T18:10:01+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "GEV",
-      "headline": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=cc268729be0bc1fccc6840e156e6b8dacd04e6463e0792e3272672aa1f4e8449",
-      "is_watchlist": true,
-      "timestamp": "2026-12-24T17:57:28+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -1027,18 +1071,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "OXY",
-      "headline": "Here\u2019s What Drove Occidental Petroleum\u2019s (OXY) Outperformance",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=34c7f985567a7931877070c47f6aa1ff347887f19ec77bcfff23723219181bf0",
-      "is_watchlist": true,
-      "timestamp": "2026-12-23T18:43:32+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
       "source": "CNBC Markets",
@@ -1129,29 +1161,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "OSCR",
-      "headline": "Here's Why Investors Should Stay Neutral on Primerica Stock for Now",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7f2e1ba14ba4bd358d1ad7333a6a09add8865123f09cdebb076d268733ac355d",
-      "is_watchlist": true,
-      "timestamp": "2026-12-22T16:06:00+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Festive 1p supermarket veg sale causes farmer fury",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T15:02:11+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
       "source": "NPR Business",
@@ -1159,17 +1168,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-22T11:00:00+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-      "source": "NPR Business",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-      "is_watchlist": false,
-      "timestamp": "2026-12-22T07:19:02+00:00",
-      "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {

@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-25T20:33:28.876860+00:00",
+  "generated_at": "2026-12-26T00:36:12.534695+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -47,7 +47,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Occidental Petroleum (OXY) Rises Higher Than Market: Key Facts\""
+      "move_reason": "News: \"Occidental Petroleum Stock is Up - How to Play OXY's Rebound\""
     },
     {
       "ticker": "XLC",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add...\""
+      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
     },
     {
       "ticker": "DG",
@@ -245,7 +245,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI\u2019s Build-Out Reaches \u201cat Least 60% of the S&P 500,\u201d per Steve Eisman. Index Holders Own ...\""
+      "move_reason": "News: \"1 Bold Prediction for GE Vernova in 2027\""
     }
   ],
   "watchlist": [
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add...\""
+      "move_reason": "News: \"Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Do...\""
     },
     {
       "ticker": "APA",
@@ -307,7 +307,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI\u2019s Build-Out Reaches \u201cat Least 60% of the S&P 500,\u201d per Steve Eisman. Index Holders Own ...\""
+      "move_reason": "News: \"1 Bold Prediction for GE Vernova in 2027\""
     },
     {
       "ticker": "IWM",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 pe...\""
+      "move_reason": "News: \"Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027\""
     },
     {
       "ticker": "OSCR",
@@ -367,7 +367,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Occidental Petroleum (OXY) Rises Higher Than Market: Key Facts\""
+      "move_reason": "News: \"Occidental Petroleum Stock is Up - How to Play OXY's Rebound\""
     },
     {
       "ticker": "PWR",

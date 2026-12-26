@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-25T20:33:29.017929+00:00",
+  "generated_at": "2026-12-26T00:36:12.715374+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -27,7 +27,7 @@ window.theBriefPicks = {
       "current_pct": 16.05,
       "change_pct_today": -0.19,
       "name": "Oscar Health",
-      "news_count": 3,
+      "news_count": 2,
       "days_elapsed": 22,
       "days_remaining": 34,
       "pick_type": "strategic",
@@ -511,7 +511,7 @@ window.theBriefPicks = {
       "change_pct_today": -0.14,
       "name": "GE Vernova",
       "news_count": 3,
-      "days_elapsed": 226,
+      "days_elapsed": 227,
       "days_remaining": null
     },
     {
@@ -544,7 +544,7 @@ window.theBriefPicks = {
       "change_pct_today": 0.45,
       "name": "Quanta Services",
       "news_count": 3,
-      "days_elapsed": 226,
+      "days_elapsed": 227,
       "days_remaining": null
     },
     {
@@ -577,7 +577,7 @@ window.theBriefPicks = {
       "change_pct_today": -0.2,
       "name": "PLTR",
       "news_count": 0,
-      "days_elapsed": 226,
+      "days_elapsed": 227,
       "days_remaining": null
     },
     {
@@ -852,7 +852,7 @@ window.theBriefPicks = {
       "current_pct": -13.69,
       "change_pct_today": -0.19,
       "name": "Oscar Health",
-      "news_count": 3,
+      "news_count": 2,
       "days_elapsed": 28,
       "days_remaining": 0,
       "closed_at": "2026-07-29",
