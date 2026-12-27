@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-26T22:27:32.663172+00:00",
+  "generated_at": "2026-12-27T01:48:18.199298+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Super Micro Wants Permission to Issue More Than Double Its Share Count\""
+      "move_reason": "News: \"Long or Short, CoreWeave\u2019s Leveraged ETFs Crushed Everyone Who Held Them All of 2026\""
     },
     {
       "ticker": "TTD",
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"While Wall Street Chases AI, Dollar General Is Quietly Winning Back the Bulls\""
+      "move_reason": ""
     },
     {
       "ticker": "NBIS",
@@ -233,7 +233,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Oscar Health (OSCR) Stock Undervalued Right Now?\""
+      "move_reason": ""
     },
     {
       "ticker": "GEV",
@@ -262,6 +262,18 @@ window.theBriefMovers = {
       "move_reason": "News: \"Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why T...\""
     },
     {
+      "ticker": "APA",
+      "name": "APA Corp",
+      "price": 41.66,
+      "change_pct": 0.22,
+      "volume_ratio": 0.32,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "Tracking XLE sector (+0.88% today)"
+    },
+    {
       "ticker": "CRWV",
       "name": "CoreWeave",
       "price": 56.67,
@@ -271,7 +283,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Super Micro Wants Permission to Issue More Than Double Its Share Count\""
+      "move_reason": "News: \"Long or Short, CoreWeave\u2019s Leveraged ETFs Crushed Everyone Who Held Them All of 2026\""
     },
     {
       "ticker": "DG",
@@ -283,7 +295,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"While Wall Street Chases AI, Dollar General Is Quietly Winning Back the Bulls\""
+      "move_reason": ""
     },
     {
       "ticker": "GEV",
@@ -331,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio\""
+      "move_reason": "News: \"A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's ...\""
     },
     {
       "ticker": "OSCR",
@@ -343,7 +355,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Is Oscar Health (OSCR) Stock Undervalued Right Now?\""
+      "move_reason": ""
     },
     {
       "ticker": "OXY",
@@ -684,13 +696,13 @@ window.theBriefMovers = {
       "change_pct": 1.53,
       "score": 4.5,
       "signals": [
-        "3 news items in the last 3 days",
+        "2 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 12.9 (cheap on absolute basis)",
         "-61.8% from 52-week high"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
+        "2 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 12.9 (cheap on absolute basis)",
         "-61.8% from 52-week high"
@@ -703,6 +715,30 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLK"
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Corp",
+      "price": 41.66,
+      "change_pct": 0.22,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.4 (cheap on absolute basis)"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.4 (cheap on absolute basis)"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-buying",
+        "cheap"
+      ],
+      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
     },
     {
       "ticker": "DG",
