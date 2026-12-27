@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-27T15:31:46.704737+00:00",
+  "generated_at": "2026-12-27T20:03:33.108146+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -115,7 +115,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next\""
+      "move_reason": "News: \"The Santa Rally Reclaims The 200-Day\""
     },
     {
       "ticker": "DIA",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cAnother 100x\u201d in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?\""
+      "move_reason": "News: \"Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.\""
     },
     {
       "ticker": "DG",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Why Nebius Stock Is Likely to Struggle in 2027\""
+      "move_reason": "News: \"Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201ca...\""
     },
     {
       "ticker": "PLTR",
@@ -245,7 +245,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.\""
+      "move_reason": "News: \"Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019...\""
     }
   ],
   "watchlist": [
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cAnother 100x\u201d in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?\""
+      "move_reason": "News: \"Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.\""
     },
     {
       "ticker": "APA",
@@ -307,7 +307,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.\""
+      "move_reason": "News: \"Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019...\""
     },
     {
       "ticker": "IWM",
@@ -319,7 +319,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022\""
+      "move_reason": "News: \"The Santa Rally Reclaims The 200-Day\""
     },
     {
       "ticker": "NBIS",
@@ -331,7 +331,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Why Nebius Stock Is Likely to Struggle in 2027\""
+      "move_reason": "News: \"Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201ca...\""
     },
     {
       "ticker": "NVDA",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now\""
+      "move_reason": "News: \"Nvidia Stock Is Cheaper Than Walmart And 90 Giants\""
     },
     {
       "ticker": "OSCR",
@@ -415,7 +415,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next\""
+      "move_reason": "News: \"The Santa Rally Reclaims The 200-Day\""
     }
   ],
   "indices": [
