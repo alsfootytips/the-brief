@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-27T01:48:18.199298+00:00",
+  "generated_at": "2026-12-27T08:17:59.014526+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -55,17 +55,6 @@ window.theBriefMovers = {
       "price": 118.03,
       "change_pct": 1.21,
       "volume_ratio": 0.53,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true,
-      "move_reason": ""
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate Select Sector",
-      "price": 45.17,
-      "change_pct": 1.19,
-      "volume_ratio": 0.49,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
@@ -172,6 +161,17 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples Select",
+      "price": 89.01,
+      "change_pct": 0.72,
+      "volume_ratio": 0.35,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true,
+      "move_reason": ""
     }
   ],
   "losers": [
@@ -197,7 +197,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"3 Defensive Stocks for Sticky Inflation Including Costco Stock\""
     },
     {
       "ticker": "NBIS",
@@ -295,7 +295,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": ""
+      "move_reason": "News: \"3 Defensive Stocks for Sticky Inflation Including Costco Stock\""
     },
     {
       "ticker": "GEV",
@@ -319,7 +319,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Weekly Indicators: Little Change On The Surface\""
+      "move_reason": "News: \"Weekend Commentary: Just The Facts For Now\""
     },
     {
       "ticker": "NBIS",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's ...\""
+      "move_reason": "News: \"The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What...\""
     },
     {
       "ticker": "OSCR",
@@ -468,16 +468,6 @@ window.theBriefMovers = {
       "price": 118.03,
       "change_pct": 1.21,
       "volume_ratio": 0.53,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate Select Sector",
-      "price": 45.17,
-      "change_pct": 1.19,
-      "volume_ratio": 0.49,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -771,13 +761,6 @@ window.theBriefMovers = {
       "name": "Communication Services Select",
       "change_pct": 1.21,
       "price": 118.03,
-      "watchlist_members": []
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate Select Sector",
-      "change_pct": 1.19,
-      "price": 45.17,
       "watchlist_members": []
     },
     {
