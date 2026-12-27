@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-27T08:17:59.014526+00:00",
+  "generated_at": "2026-12-27T15:31:46.704737+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Long or Short, CoreWeave\u2019s Leveraged ETFs Crushed Everyone Who Held Them All of 2026\""
+      "move_reason": "News: \"Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. Th...\""
     },
     {
       "ticker": "TTD",
@@ -23,7 +23,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Trade Desk (TTD) Is a Trending Stock: Facts to Know Before Betting on It\""
+      "move_reason": "News: \"The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash\""
     },
     {
       "ticker": "TPL",
@@ -55,6 +55,17 @@ window.theBriefMovers = {
       "price": 118.03,
       "change_pct": 1.21,
       "volume_ratio": 0.53,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true,
+      "move_reason": ""
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate Select Sector",
+      "price": 45.17,
+      "change_pct": 1.19,
+      "volume_ratio": 0.49,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
@@ -161,17 +172,6 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples Select",
-      "price": 89.01,
-      "change_pct": 0.72,
-      "volume_ratio": 0.35,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true,
-      "move_reason": ""
     }
   ],
   "losers": [
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why T...\""
+      "move_reason": "News: \"\u201cAnother 100x\u201d in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?\""
     },
     {
       "ticker": "DG",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?\""
+      "move_reason": "News: \"Why Nebius Stock Is Likely to Struggle in 2027\""
     },
     {
       "ticker": "PLTR",
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why T...\""
+      "move_reason": "News: \"\u201cAnother 100x\u201d in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?\""
     },
     {
       "ticker": "APA",
@@ -283,7 +283,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Long or Short, CoreWeave\u2019s Leveraged ETFs Crushed Everyone Who Held Them All of 2026\""
+      "move_reason": "News: \"Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. Th...\""
     },
     {
       "ticker": "DG",
@@ -319,7 +319,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Weekend Commentary: Just The Facts For Now\""
+      "move_reason": "News: \"A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022\""
     },
     {
       "ticker": "NBIS",
@@ -331,7 +331,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?\""
+      "move_reason": "News: \"Why Nebius Stock Is Likely to Struggle in 2027\""
     },
     {
       "ticker": "NVDA",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What...\""
+      "move_reason": "News: \"1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now\""
     },
     {
       "ticker": "OSCR",
@@ -403,7 +403,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Trade Desk (TTD) Is a Trending Stock: Facts to Know Before Betting on It\""
+      "move_reason": "News: \"The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash\""
     },
     {
       "ticker": "XLE",
@@ -468,6 +468,16 @@ window.theBriefMovers = {
       "price": 118.03,
       "change_pct": 1.21,
       "volume_ratio": 0.53,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate Select Sector",
+      "price": 45.17,
+      "change_pct": 1.19,
+      "volume_ratio": 0.49,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true
@@ -686,13 +696,13 @@ window.theBriefMovers = {
       "change_pct": 1.53,
       "score": 4.5,
       "signals": [
-        "2 news items in the last 3 days",
+        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 12.9 (cheap on absolute basis)",
         "-61.8% from 52-week high"
       ],
       "reasons": [
-        "2 news items in the last 3 days",
+        "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 12.9 (cheap on absolute basis)",
         "-61.8% from 52-week high"
@@ -761,6 +771,13 @@ window.theBriefMovers = {
       "name": "Communication Services Select",
       "change_pct": 1.21,
       "price": 118.03,
+      "watchlist_members": []
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate Select Sector",
+      "change_pct": 1.19,
+      "price": 45.17,
       "watchlist_members": []
     },
     {

@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-27T08:17:59.153655+00:00",
+  "generated_at": "2026-12-27T15:31:46.916515+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -784,7 +784,7 @@ window.theBriefPicks = {
       "current_pct": -17.75,
       "change_pct_today": 1.53,
       "name": "The Trade Desk",
-      "news_count": 2,
+      "news_count": 3,
       "days_elapsed": 49,
       "days_remaining": 7,
       "closed_at": "2026-08-07",
@@ -920,7 +920,7 @@ window.theBriefPicks = {
       "current_pct": 14.83,
       "change_pct_today": 1.53,
       "name": "The Trade Desk",
-      "news_count": 2,
+      "news_count": 3,
       "days_elapsed": 42,
       "days_remaining": 0,
       "closed_at": "2026-09-22",
