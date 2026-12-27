@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-27T20:03:33.108146+00:00",
+  "generated_at": "2026-12-27T23:53:51.618763+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.\""
+      "move_reason": "News: \"5 Stocks Jim Cramer Prefers Over Their Rivals\""
     },
     {
       "ticker": "DG",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201ca...\""
+      "move_reason": "News: \"\u201cAt Least Four Neocloud Acquisitions\u201d Are Coming in 2027, per SemiAnalysis. So Where Does ...\""
     },
     {
       "ticker": "PLTR",
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.\""
+      "move_reason": "News: \"5 Stocks Jim Cramer Prefers Over Their Rivals\""
     },
     {
       "ticker": "APA",
@@ -319,7 +319,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Santa Rally Reclaims The 200-Day\""
+      "move_reason": "News: \"2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%\""
     },
     {
       "ticker": "NBIS",
@@ -331,7 +331,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201ca...\""
+      "move_reason": "News: \"\u201cAt Least Four Neocloud Acquisitions\u201d Are Coming in 2027, per SemiAnalysis. So Where Does ...\""
     },
     {
       "ticker": "NVDA",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Stock Is Cheaper Than Walmart And 90 Giants\""
+      "move_reason": "News: \"How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm\""
     },
     {
       "ticker": "OSCR",
