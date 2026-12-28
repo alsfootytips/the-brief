@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-28T21:50:23.754436+00:00",
+  "generated_at": "2026-12-28T23:49:58.760413+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,10 +8,212 @@ window.theBriefLive = {
       "change_pct": 3.52,
       "price": 144.42,
       "is_watchlist": true,
-      "timestamp": "2026-12-28T21:50:23.624848+00:00",
+      "timestamp": "2026-12-28T23:49:58.758626+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US judge closes Musk, Tesla fund created through SEC settlement",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-5105443",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:36:17+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Samsara CTO John Bicket sells over $12 million in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/samsara-cto-john-bicket-sells-over-12-million-in-company-stock-93CH-5105457",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:31:25+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Chiron Real Estate director Philip L. Hawkins buys $113,962 in stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/chiron-real-estate-director-philip-l-hawkins-buys-113962-in-stock-93CH-5105455",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:31:12+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Coliseum Capital buys $25.2M in Universal Technical Institute stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/coliseum-capital-buys-252m-in-universal-technical-institute-stock-93CH-5105454",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:31:06+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Arthur J. Gallagher VP sells $3.5 million in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/arthur-j-gallagher-vp-sells-35-million-in-company-stock-93CH-5105452",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:30:57+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Snowflake SVP of engineering sells $1.6M in common stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/snowflake-svp-of-engineering-sells-16m-in-common-stock-93CH-5105451",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:30:52+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Snowflake chief accounting officer sells $1.37M in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/snowflake-chief-accounting-officer-sells-137m-in-company-stock-93CH-5105450",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:30:50+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Snowflake CRO Jonathan Beaulier sells $4.92M in company stock",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/insider-trading-news/snowflake-cro-jonathan-beaulier-sells-492m-in-company-stock-93CH-5105449",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:30:49+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Jensen Huang gifts Nvidia shares to foundation started by him and his wife",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:11:31+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T23:01:33+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Verastem enrolls first-line pancreatic cancer patients in late-stage VS-7375 trial",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4687060-verastem-enrolls-first-line-pancreatic-cancer-patients-in-late-stage-vs-7375-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T22:54:56+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump"
+      ],
+      "ticker": null,
+      "headline": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T22:49:48+00:00",
+      "relevance_score": 6.5,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T22:43:11+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Southland secures NYSE American compliance extension through March 2028",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4687059-southland-secures-nyse-american-compliance-extension-through-march-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T22:24:30+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T22:20:42+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T22:02:35+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T21:58:25+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Block gets preliminary court approval for $150M shareholder suit settlement",
+      "source": "Seeking Alpha Market",
+      "url": "https://seekingalpha.com/news/4687058-block-gets-preliminary-court-approval-for-150m-shareholder-suit-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T21:57:39+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -38,13 +240,14 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "First Trust Intermediate Duration Preferred & Income Fund trustee to retire",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fund-trustee-to-retire-93CH-5105212",
+      "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-28T21:41:02+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
+      "timestamp": "2026-12-28T21:41:01+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -59,146 +262,50 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "StubHub Holdings announces change in executive roles for Nayaab Islam",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/sec-filings/stubhub-holdings-announces-change-in-executive-roles-for-nayaab-islam-93CH-5105211",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:37:26+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
+      "ticker": "NVDA",
+      "headline": "Is There a Future for NuScale Power (SMR) After Losing Romania?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1253ce0b4c0007a5cf2db9f60679b3ce547de0b6075a01f1a18baa82e41c66de",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T21:35:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
       "ticker": null,
-      "headline": "First Trust Mortgage Income Fund announces trustee retirement",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/sec-filings/first-trust-mortgage-income-fund-announces-trustee-retirement-93CH-5105199",
+      "headline": "US prepared for Cuba retaliation that never came - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-28T21:34:30+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "US strikes, Cuban airspace bans raise fears of regional flight delays",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:31:08+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.11%",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:31:02+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Vertiv Holdings executive sells $19.7M in stock under trading plan",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/vertiv-holdings-executive-sells-197m-in-stock-under-trading-plan-93CH-5105187",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:30:59+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Wall Street ends lower as Cuba attack dampens risk appetite",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:30:56+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Immunovant director Atul Pande sells $54,375 in stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/immunovant-director-atul-pande-sells-54375-in-stock-93CH-5105186",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:30:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:20:46+00:00",
+      "timestamp": "2026-12-28T21:30:53+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "ARMOUR Residential REIT declares $0.24 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4687052-armour-residential-reit-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:20:30+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
+      "ticker": "NVDA",
+      "headline": "The bull market looks strong, but an earnings shock could send stocks tumbling",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f00026be193ba578bc7104cadfb6cc8c77c3f2ff988ed8dd720269cffef0e755",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T21:28:00+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "First Trust Enhanced Short Maturity ETF declares $0.215 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4687051-first-trust-enhanced-short-maturity-etf-declares-0_215-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:19:30+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4687050-ft-vest-laddered-autocallable-barrr-and-res-inc-etf-declares-0_1324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:18:52+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "FT Vest Autocallable Barrier & High Income ETF declares $0.2186 dividend",
-      "source": "Seeking Alpha Market",
-      "url": "https://seekingalpha.com/news/4687049-ft-vest-autocallable-barrier-and-high-income-etf-declares-0_2186-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:18:15+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T21:16:26+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
+      "ticker": "NVDA",
+      "headline": "Megaspeed now faces criminal charges in Singapore",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1f92b9efece9076aba7e9585ec93c720383173e3d0e8a31d3c08bdbca77bdcbd",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T21:24:37+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "mover_statement",
@@ -228,6 +335,42 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "NBIS",
+      "headline": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=25b4fa440ea34e15b8f6b93b88761e26ab7d1e2f8ad99105b43ff00f359cc8fb",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T20:50:20+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=25b4fa440ea34e15b8f6b93b88761e26ab7d1e2f8ad99105b43ff00f359cc8fb",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T20:50:20+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "GEV",
+      "headline": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=71e8326917cb5c7c29e9b34e4b1db0829728b7c27523fe0aac30b5944f621eb6",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T20:50:17+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
       "source": "Reuters",
@@ -239,6 +382,30 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": "GEV",
+      "headline": "AI Is Gobbling Up Electricity. 3 Power and Utility Stocks to Buy for 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=634cae2d44ac23a7ce309b68910ced25ba61241cc83ea26a370b4bda51953a69",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T20:39:02+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=12148bab3b0bd18a5cd7429704d6ccae3972ace2c58571873fa88184dc7c97a1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T20:37:51+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
       "ticker": null,
       "headline": "The housing market is still struggling, but prices keep rising. Here's why",
       "source": "CNBC Top",
@@ -247,6 +414,18 @@ window.theBriefLive = {
       "timestamp": "2026-12-28T19:56:55+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "AMD",
+      "headline": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=dfe757f8d6a3d9fe5841ebf1888bab71f5bc0a272ea4128fb4139b53a21eb36c",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T19:56:05+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -262,29 +441,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "US prepared for Cuba retaliation that never came - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T19:39:02+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4b5e4311971abd02a7c2dc0d1908d0949e99dac86ef521a6691a332c110431a6",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T19:33:17+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "The \u2018Dogs of the Dow\u2019 have lagged the S&P 500 for years. This blue-chip strategy does better.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
@@ -295,15 +451,14 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Micron Stock Looks Incredibly Cheap Heading Into 2027. Here's What Investors Might Be Missing.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=486d7c3544816f7132f13d107f7fe9658a750f7a9f76f0bd7b1f8ec6645e947f",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T19:22:02+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
+      "ticker": null,
+      "headline": "Macron calls US strikes on Cuba a violation of international law - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-28T19:23:52+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -315,18 +470,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-28T19:15:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia \u2018Counted Every One\u2019 of Its GPUs",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T19:00:12+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -342,29 +485,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Reuters | Breaking International News & Views - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T18:59:17+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "Sector Update: Tech Stocks Fall Monday Afternoon",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=80f4180d25d822f2c59ecb1fa5bf44c179119d9408baa27a8e4febeceb51146c",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T18:35:42+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "The housing market is still struggling, but prices keep rising. Here's why",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
@@ -376,11 +496,11 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+      "headline": "Reuters | Breaking International News & Views - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
       "is_watchlist": false,
-      "timestamp": "2026-12-28T18:35:06+00:00",
+      "timestamp": "2026-12-28T18:35:03+00:00",
       "relevance_score": 1.0,
       "relevance_tier": "low"
     },
@@ -399,53 +519,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T18:30:05+00:00",
-      "relevance_score": 4.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory\u2019s Boom Still Trails Nvidia\u2019s",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4ff7ec4c09cdf57b0e71f0963341ca823c3e3e7a4470676c4dd20c7cf288169f",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T18:26:18+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T18:25:07+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "AMD",
-      "headline": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ed0247875ed8911f869046049a3e24ef5c9f889d14651e3acf40af14cabdcbdc",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T18:15:11+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
@@ -453,21 +526,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-28T18:13:00+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "mover_statement",
-      "movers": [
-        "Trump"
-      ],
-      "ticker": null,
-      "headline": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T18:11:48+00:00",
-      "relevance_score": 6.5,
-      "relevance_tier": "high",
-      "relevance_label": "Market Mover"
     },
     {
       "type": "news",
@@ -489,6 +547,18 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=dae1e6bcebfe2d554bc838da47038ed57eb32bc14f4aac49341660e957c94767",
       "is_watchlist": true,
       "timestamp": "2026-12-28T18:06:27+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "2027 Market Outlook - I'm Betting On Value Over The S&P 500",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=0dd293354003d498b9aa720f1b9e845642cb31ed3cd79f02158104a710c3a6c1",
+      "is_watchlist": true,
+      "timestamp": "2026-12-28T17:50:26+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -529,48 +599,15 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T16:59:21+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NBIS",
-      "headline": "Innodata vs. Nebius: Choosing Which Artificial Intelligence Stock to Buy for 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=13e00739d3119b8d74cdf250e1fc3e7ec9361d2b5d8ca3467889f677997d3aca",
+      "ticker": "IWM",
+      "headline": "2027: Stagflation Is Becoming A Distinct Possibility",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=83e409a81b7c4d5ac0f3f320fd06df00f83b591233d7cf1868482bacff6d67ff",
       "is_watchlist": true,
-      "timestamp": "2026-12-28T16:59:00+00:00",
+      "timestamp": "2026-12-28T16:51:28+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Six wounded in shooting at Sikh temple in California - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T16:58:39+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-28T16:52:31+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -622,18 +659,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "GEV",
-      "headline": "How Investors Are Reacting To GE Vernova Stock As Backlog Grows",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a455909b1e73dd650c9ddc97160a41c78730ed604ac24ceb22e8165e662c7833",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T15:09:24+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "CRWV",
       "headline": "Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade)",
       "source": "SeekingAlpha",
@@ -659,30 +684,6 @@ window.theBriefLive = {
       "relevance_score": 8.0,
       "relevance_tier": "high",
       "relevance_label": "Market Mover"
-    },
-    {
-      "type": "news",
-      "ticker": "GEV",
-      "headline": "How Far Can GE Vernova Stock Fall?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8e8d2e2ea225267ba5d9c6f7c404a91a7d0c37a8155539b898c3802307c23403",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T14:30:37+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "S&P 500 Outlook 2027: Why I See 8,500 Within Reach",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=1629369b093c3aa2cf8aa631fb973250601b7c9e3cee387ac545e1d9ac0f230c",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T14:00:12+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -740,18 +741,6 @@ window.theBriefLive = {
       "url": "https://finnhub.io/api/news?id=bac9c8ad75b1cb3e648e6b5fbc8c3edf14670c841c3b72f88dc1e2e8ea453fac",
       "is_watchlist": true,
       "timestamp": "2026-12-28T12:41:40+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "My 2027 S&P Outlook: More Of What 2026 Started",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=d1a941776866a8a92fb91973d220080902c7af46b95234c8058d53d07f8313d6",
-      "is_watchlist": true,
-      "timestamp": "2026-12-28T12:30:00+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
@@ -895,6 +884,17 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-27T08:03:38+00:00",
       "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-27T06:00:01+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {

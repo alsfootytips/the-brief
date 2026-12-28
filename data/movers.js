@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-28T21:50:23.622433+00:00",
+  "generated_at": "2026-12-28T23:49:58.757176+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -16,9 +16,9 @@ window.theBriefMovers = {
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 57.9,
-      "change_pct": 1.49,
-      "volume_ratio": 0.96,
+      "price": 57.89,
+      "change_pct": 1.47,
+      "volume_ratio": 0.97,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -30,7 +30,7 @@ window.theBriefMovers = {
       "name": "APA Corp",
       "price": 42.4,
       "change_pct": 1.17,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.85,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -52,8 +52,8 @@ window.theBriefMovers = {
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 53.06,
-      "change_pct": 0.99,
+      "price": 53.04,
+      "change_pct": 0.95,
       "volume_ratio": 0.9,
       "is_watchlist": true,
       "is_index": false,
@@ -86,16 +86,40 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 483.0,
+      "change_pct": 0.39,
+      "volume_ratio": 0.87,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal\""
+    },
+    {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 62.36,
-      "change_pct": 0.46,
+      "price": 62.28,
+      "change_pct": 0.33,
       "volume_ratio": 0.76,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": true,
       "market_state": null,
       "move_reason": "News: \"I'm Buying 3 AI Power Stocks While Yields Scare Others\""
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "price": 816.25,
+      "change_pct": 0.31,
+      "volume_ratio": 0.82,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside\""
     },
     {
       "ticker": "XLP",
@@ -109,18 +133,6 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices",
-      "price": 482.45,
-      "change_pct": 0.28,
-      "volume_ratio": 0.84,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"Sector Update: Tech Stocks Fall Monday Afternoon\""
-    },
-    {
       "ticker": "XLB",
       "name": "Materials Select Sector",
       "price": 49.87,
@@ -130,18 +142,6 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "move_reason": ""
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova",
-      "price": 815.69,
-      "change_pct": 0.24,
-      "volume_ratio": 0.82,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"Musk: AI\u2019s Limiting Factor Is \u201cFundamentally Electric Power.\u201d That\u2019s Good News for GE Vern...\""
     },
     {
       "ticker": "PWR",
@@ -167,15 +167,16 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "XLI",
-      "name": "Industrial Select Sector",
-      "price": 169.66,
-      "change_pct": 0.0,
-      "volume_ratio": 0.82,
-      "is_watchlist": false,
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.84,
+      "change_pct": 0.01,
+      "volume_ratio": 0.77,
+      "is_watchlist": true,
       "is_index": false,
-      "is_sector": true,
-      "move_reason": ""
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"Is There a Future for NuScale Power (SMR) After Losing Romania?\""
     }
   ],
   "losers": [
@@ -192,18 +193,6 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "NBIS",
-      "name": "Nebius Group",
-      "price": 93.69,
-      "change_pct": -1.56,
-      "volume_ratio": 0.97,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"\u201cMoney Is the New Bottleneck\u201d: SemiAnalysis Sees an AI Cloud Shakeout in 2027\""
-    },
-    {
       "ticker": "SOFI",
       "name": "SOFI",
       "price": 13.16,
@@ -218,14 +207,26 @@ window.theBriefMovers = {
     {
       "ticker": "META",
       "name": "META",
-      "price": 728.13,
-      "change_pct": -1.19,
+      "price": 726.6,
+      "change_pct": -1.4,
       "volume_ratio": 0.9,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
       "move_reason": ""
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "price": 93.9,
+      "change_pct": -1.33,
+      "volume_ratio": 0.97,
+      "is_watchlist": true,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": "News: \"\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal\""
     },
     {
       "ticker": "XLC",
@@ -239,22 +240,10 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "PLTR",
-      "name": "PLTR",
-      "price": 206.52,
-      "change_pct": -0.79,
-      "volume_ratio": 0.75,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": ""
-    },
-    {
       "ticker": "TTD",
       "name": "The Trade Desk",
       "price": 15.21,
-      "change_pct": -0.78,
+      "change_pct": -0.76,
       "volume_ratio": 0.58,
       "is_watchlist": true,
       "is_index": false,
@@ -263,11 +252,11 @@ window.theBriefMovers = {
       "move_reason": "News: \"The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash\""
     },
     {
-      "ticker": "MSFT",
-      "name": "MSFT",
-      "price": 464.37,
-      "change_pct": -0.48,
-      "volume_ratio": 0.71,
+      "ticker": "PLTR",
+      "name": "PLTR",
+      "price": 206.67,
+      "change_pct": -0.72,
+      "volume_ratio": 0.75,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": false,
@@ -286,6 +275,18 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
+      "ticker": "MSFT",
+      "name": "MSFT",
+      "price": 465.1,
+      "change_pct": -0.33,
+      "volume_ratio": 0.71,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": false,
+      "market_state": null,
+      "move_reason": ""
+    },
+    {
       "ticker": "QQQ",
       "name": "Invesco QQQ Trust",
       "price": 678.67,
@@ -297,16 +298,16 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.5,
-      "change_pct": -0.23,
-      "volume_ratio": 0.77,
+      "ticker": "IWM",
+      "name": "iShares Russell 2000 ETF",
+      "price": 267.31,
+      "change_pct": -0.28,
+      "volume_ratio": 0.84,
       "is_watchlist": true,
-      "is_index": false,
+      "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally\""
+      "move_reason": "News: \"2027 Market Outlook - I'm Betting On Value Over The S&P 500\""
     },
     {
       "ticker": "SPY",
@@ -331,23 +332,22 @@ window.theBriefMovers = {
       "move_reason": ""
     },
     {
-      "ticker": "IWM",
-      "name": "iShares Russell 2000 ETF",
-      "price": 267.56,
-      "change_pct": -0.19,
-      "volume_ratio": 0.84,
-      "is_watchlist": true,
-      "is_index": true,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"2027 Outlook: The Market Is Pessimistic On The Wrong Side Of The AI Trade\""
-    },
-    {
       "ticker": "XLU",
       "name": "Utilities Select Sector",
       "price": 43.63,
       "change_pct": -0.14,
       "volume_ratio": 0.78,
+      "is_watchlist": false,
+      "is_index": false,
+      "is_sector": true,
+      "move_reason": ""
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology Select Sector",
+      "price": 167.34,
+      "change_pct": -0.13,
+      "volume_ratio": 0.81,
       "is_watchlist": false,
       "is_index": false,
       "is_sector": true,
@@ -358,21 +358,21 @@ window.theBriefMovers = {
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "price": 482.45,
-      "change_pct": 0.28,
-      "volume_ratio": 0.84,
+      "price": 483.0,
+      "change_pct": 0.39,
+      "volume_ratio": 0.87,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Tech Stocks Fall Monday Afternoon\""
+      "move_reason": "News: \"\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal\""
     },
     {
       "ticker": "APA",
       "name": "APA Corp",
       "price": 42.4,
       "change_pct": 1.17,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.85,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -382,9 +382,9 @@ window.theBriefMovers = {
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 57.9,
-      "change_pct": 1.49,
-      "volume_ratio": 0.96,
+      "price": 57.89,
+      "change_pct": 1.47,
+      "volume_ratio": 0.97,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
@@ -406,50 +406,50 @@ window.theBriefMovers = {
     {
       "ticker": "GEV",
       "name": "GE Vernova",
-      "price": 815.69,
-      "change_pct": 0.24,
+      "price": 816.25,
+      "change_pct": 0.31,
       "volume_ratio": 0.82,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Musk: AI\u2019s Limiting Factor Is \u201cFundamentally Electric Power.\u201d That\u2019s Good News for GE Vern...\""
+      "move_reason": "News: \"SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside\""
     },
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 267.56,
-      "change_pct": -0.19,
+      "price": 267.31,
+      "change_pct": -0.28,
       "volume_ratio": 0.84,
       "is_watchlist": true,
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"2027 Outlook: The Market Is Pessimistic On The Wrong Side Of The AI Trade\""
+      "move_reason": "News: \"2027 Market Outlook - I'm Betting On Value Over The S&P 500\""
     },
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 93.69,
-      "change_pct": -1.56,
+      "price": 93.9,
+      "change_pct": -1.33,
       "volume_ratio": 0.97,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cMoney Is the New Bottleneck\u201d: SemiAnalysis Sees an AI Cloud Shakeout in 2027\""
+      "move_reason": "News: \"\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal\""
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 141.5,
-      "change_pct": -0.23,
+      "price": 141.84,
+      "change_pct": 0.01,
       "volume_ratio": 0.77,
       "is_watchlist": true,
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally\""
+      "move_reason": "News: \"Is There a Future for NuScale Power (SMR) After Losing Romania?\""
     },
     {
       "ticker": "OSCR",
@@ -466,8 +466,8 @@ window.theBriefMovers = {
     {
       "ticker": "OXY",
       "name": "Occidental Petroleum",
-      "price": 53.06,
-      "change_pct": 0.99,
+      "price": 53.04,
+      "change_pct": 0.95,
       "volume_ratio": 0.9,
       "is_watchlist": true,
       "is_index": false,
@@ -503,7 +503,7 @@ window.theBriefMovers = {
       "ticker": "TTD",
       "name": "The Trade Desk",
       "price": 15.21,
-      "change_pct": -0.78,
+      "change_pct": -0.76,
       "volume_ratio": 0.58,
       "is_watchlist": true,
       "is_index": false,
@@ -514,8 +514,8 @@ window.theBriefMovers = {
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 62.36,
-      "change_pct": 0.46,
+      "price": 62.28,
+      "change_pct": 0.33,
       "volume_ratio": 0.76,
       "is_watchlist": true,
       "is_index": false,
@@ -538,8 +538,8 @@ window.theBriefMovers = {
     {
       "ticker": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 267.56,
-      "change_pct": -0.19,
+      "price": 267.31,
+      "change_pct": -0.28,
       "volume_ratio": 0.84,
       "is_watchlist": true,
       "is_index": true,
@@ -571,8 +571,8 @@ window.theBriefMovers = {
     {
       "ticker": "XLE",
       "name": "Energy Select Sector",
-      "price": 62.36,
-      "change_pct": 0.46,
+      "price": 62.28,
+      "change_pct": 0.33,
       "volume_ratio": 0.76,
       "is_watchlist": true,
       "is_index": false,
@@ -741,8 +741,8 @@ window.theBriefMovers = {
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "price": 141.5,
-      "change_pct": -0.23,
+      "price": 141.84,
+      "change_pct": 0.01,
       "score": 5.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -771,8 +771,8 @@ window.theBriefMovers = {
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "price": 57.9,
-      "change_pct": 1.49,
+      "price": 57.89,
+      "change_pct": 1.47,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -798,8 +798,8 @@ window.theBriefMovers = {
     {
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "price": 93.69,
-      "change_pct": -1.56,
+      "price": 93.9,
+      "change_pct": -1.33,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
@@ -826,7 +826,7 @@ window.theBriefMovers = {
       "ticker": "TTD",
       "name": "The Trade Desk",
       "price": 15.21,
-      "change_pct": -0.78,
+      "change_pct": -0.76,
       "score": 4.5,
       "signals": [
         "2 news items in the last 3 days",
@@ -883,22 +883,22 @@ window.theBriefMovers = {
       "watchlist_members": []
     },
     {
-      "ticker": "XLE",
-      "name": "Energy Select Sector",
-      "change_pct": 0.46,
-      "price": 62.36,
-      "watchlist_members": [
-        "APA",
-        "TPL",
-        "OXY"
-      ]
-    },
-    {
       "ticker": "XLY",
       "name": "Consumer Discretionary Select",
       "change_pct": -0.42,
       "price": 118.51,
       "watchlist_members": []
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy Select Sector",
+      "change_pct": 0.33,
+      "price": 62.28,
+      "watchlist_members": [
+        "APA",
+        "TPL",
+        "OXY"
+      ]
     },
     {
       "ticker": "XLP",
