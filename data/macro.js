@@ -1,47 +1,47 @@
 window.theBriefMacro = {
-  "generated_at": "2026-12-28T14:03:37.241480+00:00",
+  "generated_at": "2026-12-28T21:50:24.349940+00:00",
   "snapshot": {
     "^TNX": {
       "name": "10Y Treasury yield",
-      "value": 5.02,
-      "change_pct_1d": -0.14,
-      "change_pct_1w": 0.22
+      "value": 5.04,
+      "change_pct_1d": 0.16,
+      "change_pct_1w": 0.52
     },
     "^FVX": {
       "name": "5Y Treasury yield",
-      "value": 4.85,
-      "change_pct_1d": -0.19,
-      "change_pct_1w": -0.02
+      "value": 4.87,
+      "change_pct_1d": 0.16,
+      "change_pct_1w": 0.33
     },
     "^IRX": {
       "name": "13W T-Bill yield",
-      "value": 4.33,
-      "change_pct_1d": 0.05,
-      "change_pct_1w": 0.67
+      "value": 4.31,
+      "change_pct_1d": -0.46,
+      "change_pct_1w": 0.16
     },
     "^TYX": {
       "name": "30Y Treasury yield",
-      "value": 5.43,
-      "change_pct_1d": 0.02,
-      "change_pct_1w": 0.63
+      "value": 5.44,
+      "change_pct_1d": 0.11,
+      "change_pct_1w": 0.72
     },
     "^VIX": {
       "name": "VIX (volatility)",
-      "value": 17.05,
-      "change_pct_1d": 15.05,
-      "change_pct_1w": 0.29
+      "value": 15.43,
+      "change_pct_1d": 4.12,
+      "change_pct_1w": -9.24
     },
     "GC=F": {
       "name": "Gold futures",
-      "value": 3601.4,
-      "change_pct_1d": -1.24,
-      "change_pct_1w": -0.95
+      "value": 3606.4,
+      "change_pct_1d": -1.11,
+      "change_pct_1w": -0.81
     },
     "CL=F": {
       "name": "WTI Crude futures",
-      "value": 81.36,
-      "change_pct_1d": 0.53,
-      "change_pct_1w": -0.71
+      "value": 80.12,
+      "change_pct_1d": -1.0,
+      "change_pct_1w": -2.22
     },
     "DX-Y.NYB": {
       "name": "US Dollar Index",
@@ -51,12 +51,12 @@ window.theBriefMacro = {
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "value": 48555.59,
-      "change_pct_1d": -1.38,
-      "change_pct_1w": -1.28
+      "value": 48626.93,
+      "change_pct_1d": -1.24,
+      "change_pct_1w": -1.14
     },
     "_yield_curve": {
-      "spread_10y_13w_bps": 69,
+      "spread_10y_13w_bps": 73,
       "inverted": false
     }
   }
