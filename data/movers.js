@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-27T23:53:51.618763+00:00",
+  "generated_at": "2026-12-28T04:59:41.735446+00:00",
   "gainers": [
     {
       "ticker": "CRWV",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. Th...\""
+      "move_reason": "News: \"Musk: Space Will Be \u201cby Far the Cheapest Place to Put AI\u201d Within 36 Months. That\u2019s Bad New...\""
     },
     {
       "ticker": "TTD",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Best Investing Advice I Ever Got - 4 Stocks I'd Buy\""
+      "move_reason": "Tracking XLE sector (+0.88% today)"
     },
     {
       "ticker": "OXY",
@@ -115,7 +115,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"The Santa Rally Reclaims The 200-Day\""
+      "move_reason": "News: \"Energy Stocks Are Up 43% And Still The Cheapest\""
     },
     {
       "ticker": "DIA",
@@ -185,7 +185,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"5 Stocks Jim Cramer Prefers Over Their Rivals\""
+      "move_reason": "News: \"Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC S...\""
     },
     {
       "ticker": "DG",
@@ -209,7 +209,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cAt Least Four Neocloud Acquisitions\u201d Are Coming in 2027, per SemiAnalysis. So Where Does ...\""
+      "move_reason": "News: \"Musk: Space Will Be \u201cby Far the Cheapest Place to Put AI\u201d Within 36 Months. That\u2019s Bad New...\""
     },
     {
       "ticker": "PLTR",
@@ -245,7 +245,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019...\""
+      "move_reason": "News: \"GE Vernova Has Gas Turbine Reservations Through 2032. Is That a Moat or a Risk Heading Int...\""
     }
   ],
   "watchlist": [
@@ -259,7 +259,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"5 Stocks Jim Cramer Prefers Over Their Rivals\""
+      "move_reason": "News: \"Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC S...\""
     },
     {
       "ticker": "APA",
@@ -283,7 +283,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. Th...\""
+      "move_reason": "News: \"Musk: Space Will Be \u201cby Far the Cheapest Place to Put AI\u201d Within 36 Months. That\u2019s Bad New...\""
     },
     {
       "ticker": "DG",
@@ -307,7 +307,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019...\""
+      "move_reason": "News: \"GE Vernova Has Gas Turbine Reservations Through 2032. Is That a Moat or a Risk Heading Int...\""
     },
     {
       "ticker": "IWM",
@@ -331,7 +331,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cAt Least Four Neocloud Acquisitions\u201d Are Coming in 2027, per SemiAnalysis. So Where Does ...\""
+      "move_reason": "News: \"Musk: Space Will Be \u201cby Far the Cheapest Place to Put AI\u201d Within 36 Months. That\u2019s Bad New...\""
     },
     {
       "ticker": "NVDA",
@@ -343,7 +343,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm\""
+      "move_reason": "News: \"Singapore charges Megaspeed over alleged handling of criminal proceeds\""
     },
     {
       "ticker": "OSCR",
@@ -379,7 +379,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Dividend Champion, Contender, And Challenger Highlights: Week Of December 27\""
+      "move_reason": "Tracking XLI sector (+0.65% today)"
     },
     {
       "ticker": "TPL",
@@ -391,7 +391,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Best Investing Advice I Ever Got - 4 Stocks I'd Buy\""
+      "move_reason": "Tracking XLE sector (+0.88% today)"
     },
     {
       "ticker": "TTD",
@@ -415,7 +415,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"The Santa Rally Reclaims The 200-Day\""
+      "move_reason": "News: \"Energy Stocks Are Up 43% And Still The Cheapest\""
     }
   ],
   "indices": [
@@ -580,23 +580,20 @@ window.theBriefMovers = {
       "name": "Texas Pacific Land",
       "price": 279.78,
       "change_pct": 1.45,
-      "score": 8.0,
+      "score": 6.5,
       "signals": [
-        "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
         "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.8 (cheap on absolute basis)",
         "-48.0% from 52-week high"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
         "1 SEC filing in the last 7 days",
         "9 insider buys vs 1 sells (last 90 days)",
         "Forward P/E 3.8 (cheap on absolute basis)",
         "-48.0% from 52-week high"
       ],
       "tags": [
-        "news-flow",
         "filing",
         "insider-buying",
         "cheap",
@@ -696,13 +693,13 @@ window.theBriefMovers = {
       "change_pct": 1.53,
       "score": 4.5,
       "signals": [
-        "3 news items in the last 3 days",
+        "2 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 12.9 (cheap on absolute basis)",
         "-61.8% from 52-week high"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
+        "2 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
         "Forward P/E 12.9 (cheap on absolute basis)",
         "-61.8% from 52-week high"
@@ -721,48 +718,21 @@ window.theBriefMovers = {
       "name": "APA Corp",
       "price": 41.66,
       "change_pct": 0.22,
-      "score": 4.5,
+      "score": 3.0,
       "signals": [
-        "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
         "Forward P/E 7.4 (cheap on absolute basis)"
       ],
       "reasons": [
-        "3 news items in the last 3 days",
         "10 insider buys vs 0 sells (last 90 days)",
         "Forward P/E 7.4 (cheap on absolute basis)"
       ],
       "tags": [
-        "news-flow",
         "insider-buying",
         "cheap"
       ],
       "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
       "sector_etf": "XLE"
-    },
-    {
-      "ticker": "DG",
-      "name": "Dollar General",
-      "price": 139.52,
-      "change_pct": -0.8,
-      "score": 4.0,
-      "signals": [
-        "3 news items in the last 3 days",
-        "7 insider sells vs 3 buys (last 90 days)",
-        "+2 analyst buy recs added recently"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "7 insider sells vs 3 buys (last 90 days)",
-        "+2 analyst buy recs added recently"
-      ],
-      "tags": [
-        "news-flow",
-        "insider-selling",
-        "analyst-upgrade"
-      ],
-      "narrative": "<strong>DG</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLP"
     }
   ],
   "sectors_radar": [

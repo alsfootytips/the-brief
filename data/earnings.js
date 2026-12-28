@@ -1,5 +1,5 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-27T23:53:51+00:00",
+  "generated_at": "2026-12-28T04:59:41+00:00",
   "by_date": {
     "2026-12-28": [
       {
@@ -919,6 +919,224 @@ window.theBriefEarnings = {
       {
         "ticker": "LQWC",
         "date": "2027-01-08",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-11": [
+      {
+        "ticker": "ANIX",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": -0.085,
+        "revenue_estimate": 0,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ATTT",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BBCP",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": 0.119,
+        "revenue_estimate": 119289000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BNY",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 2.3689,
+        "revenue_estimate": 5785188766,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BPTH",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BRLL",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BZYR",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CNXC",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": 2.9784,
+        "revenue_estimate": 2489572650,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "DAL",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": 1.418,
+        "revenue_estimate": 17729441555,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "ENRT",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EVOH",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "INSP",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": 0.89,
+        "revenue_estimate": 263773132,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "KSPI",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 1596.0528,
+        "revenue_estimate": 1234439799623,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "LEXX",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": -0.2958,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OM",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": -0.6764,
+        "revenue_estimate": 35432000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "OPCH",
+        "date": "2027-01-11",
+        "hour": "bmo",
+        "eps_estimate": 0.5559,
+        "revenue_estimate": 1529844450,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PKE",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 0.1717,
+        "revenue_estimate": 22033655,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "PXED",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 1.1351,
+        "revenue_estimate": 255011944,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RMCF",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SBOX",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SCPX",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SIFY",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 0.0102,
+        "revenue_estimate": 206856000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SOTK",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 0.0102,
+        "revenue_estimate": 5202000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TGTX",
+        "date": "2027-01-11",
+        "hour": "amc",
+        "eps_estimate": 0.5986,
+        "revenue_estimate": 297054600,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "TRX",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 0,
+        "revenue_estimate": 24525325,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "UNTY",
+        "date": "2027-01-11",
+        "hour": "",
+        "eps_estimate": 1.5879,
+        "revenue_estimate": 37835543,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "VMAR",
+        "date": "2027-01-11",
         "hour": "",
         "eps_estimate": null,
         "revenue_estimate": null,

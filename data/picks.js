@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-27T23:53:51.808486+00:00",
+  "generated_at": "2026-12-28T04:59:41.930512+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -27,7 +27,7 @@ window.theBriefPicks = {
       "current_pct": 16.05,
       "change_pct_today": -0.19,
       "name": "Oscar Health",
-      "news_count": 1,
+      "news_count": 0,
       "days_elapsed": 22,
       "days_remaining": 34,
       "pick_type": "strategic",
@@ -511,7 +511,7 @@ window.theBriefPicks = {
       "change_pct_today": -0.14,
       "name": "GE Vernova",
       "news_count": 3,
-      "days_elapsed": 228,
+      "days_elapsed": 229,
       "days_remaining": null
     },
     {
@@ -543,8 +543,8 @@ window.theBriefPicks = {
       "current_pct": -11.55,
       "change_pct_today": 0.45,
       "name": "Quanta Services",
-      "news_count": 3,
-      "days_elapsed": 228,
+      "news_count": 1,
+      "days_elapsed": 229,
       "days_remaining": null
     },
     {
@@ -577,7 +577,7 @@ window.theBriefPicks = {
       "change_pct_today": -0.2,
       "name": "PLTR",
       "news_count": 0,
-      "days_elapsed": 228,
+      "days_elapsed": 229,
       "days_remaining": null
     },
     {
@@ -716,7 +716,7 @@ window.theBriefPicks = {
       "current_pct": 1.52,
       "change_pct_today": 1.33,
       "name": "Occidental Petroleum",
-      "news_count": 3,
+      "news_count": 2,
       "days_elapsed": 42,
       "days_remaining": 0,
       "closed_at": "2026-07-31",
@@ -750,7 +750,7 @@ window.theBriefPicks = {
       "current_pct": 25.56,
       "change_pct_today": 0.22,
       "name": "APA Corp",
-      "news_count": 3,
+      "news_count": 0,
       "days_elapsed": 35,
       "days_remaining": 0,
       "closed_at": "2026-07-24",
@@ -784,7 +784,7 @@ window.theBriefPicks = {
       "current_pct": -17.75,
       "change_pct_today": 1.53,
       "name": "The Trade Desk",
-      "news_count": 3,
+      "news_count": 2,
       "days_elapsed": 49,
       "days_remaining": 7,
       "closed_at": "2026-08-07",
@@ -818,7 +818,7 @@ window.theBriefPicks = {
       "current_pct": -35.01,
       "change_pct_today": 1.45,
       "name": "Texas Pacific Land",
-      "news_count": 3,
+      "news_count": 1,
       "days_elapsed": 37,
       "days_remaining": 19,
       "closed_at": "2026-08-07",
@@ -852,7 +852,7 @@ window.theBriefPicks = {
       "current_pct": -13.69,
       "change_pct_today": -0.19,
       "name": "Oscar Health",
-      "news_count": 1,
+      "news_count": 0,
       "days_elapsed": 28,
       "days_remaining": 0,
       "closed_at": "2026-07-29",
@@ -920,7 +920,7 @@ window.theBriefPicks = {
       "current_pct": 14.83,
       "change_pct_today": 1.53,
       "name": "The Trade Desk",
-      "news_count": 3,
+      "news_count": 2,
       "days_elapsed": 42,
       "days_remaining": 0,
       "closed_at": "2026-09-22",
@@ -954,7 +954,7 @@ window.theBriefPicks = {
       "current_pct": 2.08,
       "change_pct_today": 0.22,
       "name": "APA Corp",
-      "news_count": 3,
+      "news_count": 0,
       "days_elapsed": 35,
       "days_remaining": 14,
       "closed_at": "2026-09-15",
