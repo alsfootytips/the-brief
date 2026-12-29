@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-29T04:05:23.174360+00:00",
+  "generated_at": "2026-12-29T06:06:58.101168+00:00",
   "gainers": [
     {
       "ticker": "DG",
@@ -59,7 +59,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal\""
+      "move_reason": "News: \"What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?\""
     },
     {
       "ticker": "OXY",
@@ -295,7 +295,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"2027 Market Outlook - I'm Betting On Value Over The S&P 500\""
+      "move_reason": "News: \"AI Data Center Mania Blows Out Trade Deficit\""
     },
     {
       "ticker": "QQQ",
@@ -364,7 +364,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal\""
+      "move_reason": "News: \"What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?\""
     },
     {
       "ticker": "APA",
@@ -424,7 +424,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"2027 Market Outlook - I'm Betting On Value Over The S&P 500\""
+      "move_reason": "News: \"AI Data Center Mania Blows Out Trade Deficit\""
     },
     {
       "ticker": "NBIS",
@@ -448,7 +448,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Did Anthropic Just Say \"Checkmate\" to Nvidia?\""
+      "move_reason": "News: \"Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could ...\""
     },
     {
       "ticker": "OSCR",
