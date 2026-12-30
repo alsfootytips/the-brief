@@ -1,72 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-29T21:48:03+00:00",
+  "generated_at": "2026-12-30T02:21:26+00:00",
   "by_date": {
-    "2026-12-29": [
-      {
-        "ticker": "AIXI",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "CHNR",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NRT",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SRL",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "TAYD",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": 0.9384,
-        "revenue_estimate": 14280000,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "VWAV",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "VWAV",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "WFF",
-        "date": "2026-12-29",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-30": [
       {
         "ticker": "DVLT",
@@ -327,7 +261,7 @@ window.theBriefEarnings = {
       {
         "ticker": "PENG",
         "date": "2027-01-05",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 1.0651,
         "revenue_estimate": 583189722,
         "is_watchlist": false
@@ -1044,6 +978,104 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": 0.8354,
         "revenue_estimate": 293045773,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-13": [
+      {
+        "ticker": "AMBK",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BLK",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": 15.4501,
+        "revenue_estimate": 8061312757,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BMNR",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": 0.1224,
+        "revenue_estimate": 92310000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BSVN",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": 1.1866,
+        "revenue_estimate": 35421876,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FHN",
+        "date": "2027-01-13",
+        "hour": "bmo",
+        "eps_estimate": 0.549,
+        "revenue_estimate": 905424004,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FNGR",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HLFN",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JBHT",
+        "date": "2027-01-13",
+        "hour": "amc",
+        "eps_estimate": 2.0775,
+        "revenue_estimate": 3817419645,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "RR",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": 0,
+        "revenue_estimate": 1545000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "STME",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WABC",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": 1.2444,
+        "revenue_estimate": 65994000,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WAFD",
+        "date": "2027-01-13",
+        "hour": "",
+        "eps_estimate": 0.8084,
+        "revenue_estimate": 196546350,
         "is_watchlist": false
       }
     ]
