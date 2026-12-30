@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-30T02:21:26.213583+00:00",
+  "generated_at": "2026-12-30T02:28:14.466136+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -3.02,
       "price": 14.78,
       "is_watchlist": true,
-      "timestamp": "2026-12-30T02:21:26.083167+00:00",
+      "timestamp": "2026-12-30T02:28:14.463294+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -135,6 +135,17 @@ window.theBriefLive = {
       "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
       "is_watchlist": false,
       "timestamp": "2026-12-30T01:42:26+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "India's biggest corporate feuds that went public in 2026",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "is_watchlist": false,
+      "timestamp": "2026-12-30T01:40:10+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -1024,17 +1035,6 @@ window.theBriefLive = {
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
       "is_watchlist": false,
       "timestamp": "2026-12-27T19:16:26+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Historic Paris BHV department store closes after 170 years",
-      "source": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "is_watchlist": false,
-      "timestamp": "2026-12-27T16:09:39+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },

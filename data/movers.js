@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2026-12-30T02:21:26.081496+00:00",
+  "generated_at": "2026-12-30T02:28:14.460913+00:00",
   "gainers": [
     {
       "ticker": "APA",
