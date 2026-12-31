@@ -1,14 +1,14 @@
 window.theBriefLive = {
-  "generated_at": "2026-12-31T18:58:49.884363+00:00",
+  "generated_at": "2026-12-31T19:16:29.295340+00:00",
   "events": [
     {
       "type": "mover",
       "ticker": "NBIS",
       "name": "Nebius Group",
-      "change_pct": -3.38,
-      "price": 85.22,
+      "change_pct": -3.48,
+      "price": 85.13,
       "is_watchlist": true,
-      "timestamp": "2026-12-31T18:58:49.882082+00:00",
+      "timestamp": "2026-12-31T19:16:29.126188+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -17,13 +17,59 @@ window.theBriefLive = {
       "type": "mover",
       "ticker": "CRWV",
       "name": "CoreWeave",
-      "change_pct": -4.92,
-      "price": 51.17,
+      "change_pct": -5.16,
+      "price": 51.04,
       "is_watchlist": true,
-      "timestamp": "2026-12-31T18:58:49.882066+00:00",
+      "timestamp": "2026-12-31T19:16:29.126171+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T18:56:05+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump hits refined copper imports with 15% tariff",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T18:54:20+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T18:48:21+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "The Bancorp Inc stock hits 52-week low at 43.43 USD",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/company-news/the-bancorp-inc-stock-hits-52week-low-at-4343-usd-93CH-5109013",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T18:47:42+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
     },
     {
       "type": "news",
@@ -35,18 +81,6 @@ window.theBriefLive = {
       "timestamp": "2026-12-31T18:43:00+00:00",
       "relevance_score": 1.5,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
-      "is_watchlist": false,
-      "timestamp": "2026-12-31T18:42:25+00:00",
-      "relevance_score": 3.0,
-      "relevance_tier": "medium",
-      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -153,17 +187,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "China passes financial sector law to tighten oversight, protect investors",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
-      "is_watchlist": false,
-      "timestamp": "2026-12-31T18:06:26+00:00",
-      "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
@@ -181,17 +204,6 @@ window.theBriefLive = {
       "url": "https://seekingalpha.com/news/4687859-datadog-reports-security-incident-involving-partner-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "is_watchlist": false,
       "timestamp": "2026-12-31T18:01:48+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "GordonMD buys $199,205 in Pyxis Oncology stock",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/insider-trading-news/gordonmd-buys-199205-in-pyxis-oncology-stock-93CH-5108998",
-      "is_watchlist": false,
-      "timestamp": "2026-12-31T18:01:07+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -242,17 +254,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Some loyal Gucci customers shun brand as company stands by CEO",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-      "is_watchlist": false,
-      "timestamp": "2026-12-31T17:54:19+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Kiniksa, Regeneron down as FDA flags risks related to Arcalyst",
       "source": "Seeking Alpha Market",
       "url": "https://seekingalpha.com/news/4687860-kiniksa-regeneron-down-as-fda-cites-arcalyst-over-safety?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -282,6 +283,45 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-31T17:45:00+00:00",
       "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump",
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2026-12-31T17:41:57+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T17:40:49+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T17:40:14+00:00",
+      "relevance_score": 2.5,
       "relevance_tier": "low"
     },
     {
@@ -399,6 +439,29 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": null,
+      "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T16:58:36+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T16:51:25+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
       "ticker": "PWR",
       "headline": "Ken Fisher and 12 Other Big Funds Bought Quanta Services Last Quarter, While 5 Sold. Who\u2019s Right?",
       "source": "Yahoo",
@@ -418,6 +481,17 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-31T16:20:58+00:00",
       "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Stocks drop on final day of 2026 \u2014 plus, how our portfolio may change in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T16:15:11+00:00",
+      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
@@ -459,6 +533,28 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T15:27:50+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T15:27:24+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
       "source": "CNBC Top",
       "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
@@ -480,6 +576,28 @@ window.theBriefLive = {
     },
     {
       "type": "news",
+      "ticker": null,
+      "headline": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T15:02:04+00:00",
+      "relevance_score": 2.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T14:32:40+00:00",
+      "relevance_score": 1.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
       "ticker": "GEV",
       "headline": "Caterpillar Buyers Are \u201cGetting Data Centers for Free Now.\u201d Its $78 Billion Backlog Makes the Case",
       "source": "Yahoo",
@@ -489,6 +607,30 @@ window.theBriefLive = {
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "Prepare For New Lows",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=92e2c485aa521c882a91db4c5ff14a90fde42bbe497e529df6fc49a6643b84da",
+      "is_watchlist": true,
+      "timestamp": "2026-12-31T13:45:10+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "IWM",
+      "headline": "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=7eec0850bee108337cc208991d12582a671d80bf798a05806c955b78ff845e0f",
+      "is_watchlist": true,
+      "timestamp": "2026-12-31T13:40:07+00:00",
+      "relevance_score": 5.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
     },
     {
       "type": "news",
@@ -623,36 +765,12 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "IWM",
-      "headline": "The Last Free Layoff: AI And Layoffs As A Game Theory Problem",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=80d6e05598600633e2fd4f6ec67dbd871e6bb0c1e337384250c4b00ec480ff45",
-      "is_watchlist": true,
-      "timestamp": "2026-12-31T11:23:30+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": "CRWV",
       "headline": "CoreWeave Can Still Borrow at \u201cMore Like 7 Percent,\u201d Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=08f45dbef649cb2ea3b412c1119a29b048d45a5c0317ac5d2ba524d53b443665",
       "is_watchlist": true,
       "timestamp": "2026-12-31T11:05:26+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
-      "ticker": "IWM",
-      "headline": "We End The Year With A Death Cross For The S&P 500",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=05f5a3d726c3c0ccc0a388836846b2ad9cbca932cde4de4854eba1046d979da5",
-      "is_watchlist": true,
-      "timestamp": "2026-12-31T10:33:45+00:00",
       "relevance_score": 2.0,
       "relevance_tier": "low",
       "relevance_label": "Watchlist"
