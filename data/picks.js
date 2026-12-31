@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2026-12-31T02:04:39.500172+00:00",
+  "generated_at": "2026-12-31T03:26:52.137331+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -27,7 +27,7 @@ window.theBriefPicks = {
       "current_pct": 9.14,
       "change_pct_today": -4.3,
       "name": "Oscar Health",
-      "news_count": 0,
+      "news_count": 3,
       "days_elapsed": 22,
       "days_remaining": 34,
       "pick_type": "strategic",
@@ -506,12 +506,12 @@ window.theBriefPicks = {
       "pick_type": "long-term",
       "horizon_label": "Long-term hold",
       "direction": "long",
-      "current_price": 948.77,
-      "current_pct": -9.81,
-      "change_pct_today": 0.9,
+      "current_price": 802.34,
+      "current_pct": -23.73,
+      "change_pct_today": -0.86,
       "name": "GE Vernova",
       "news_count": 3,
-      "days_elapsed": 132,
+      "days_elapsed": 232,
       "days_remaining": null
     },
     {
@@ -852,7 +852,7 @@ window.theBriefPicks = {
       "current_pct": -18.83,
       "change_pct_today": -4.3,
       "name": "Oscar Health",
-      "news_count": 0,
+      "news_count": 3,
       "days_elapsed": 28,
       "days_remaining": 0,
       "closed_at": "2026-07-29",
