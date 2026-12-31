@@ -1,40 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-30T22:53:09+00:00",
+  "generated_at": "2026-12-31T02:04:38+00:00",
   "by_date": {
-    "2026-12-30": [
-      {
-        "ticker": "DVLT",
-        "date": "2026-12-30",
-        "hour": "",
-        "eps_estimate": -0.0306,
-        "revenue_estimate": 17085000,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "NIPG",
-        "date": "2026-12-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SJ",
-        "date": "2026-12-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "YMT",
-        "date": "2026-12-30",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2026-12-31": [
       {
         "ticker": "BRW",
@@ -327,7 +293,7 @@ window.theBriefEarnings = {
       {
         "ticker": "AIR",
         "date": "2027-01-06",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 1.3794,
         "revenue_estimate": 903606892,
         "is_watchlist": false
@@ -335,7 +301,7 @@ window.theBriefEarnings = {
       {
         "ticker": "APOG",
         "date": "2027-01-06",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.8228,
         "revenue_estimate": 378731610,
         "is_watchlist": false
@@ -367,7 +333,7 @@ window.theBriefEarnings = {
       {
         "ticker": "CALM",
         "date": "2027-01-06",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": -0.969,
         "revenue_estimate": 587036775,
         "is_watchlist": false
@@ -455,7 +421,7 @@ window.theBriefEarnings = {
       {
         "ticker": "PSMT",
         "date": "2027-01-06",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 1.4647,
         "revenue_estimate": 1585945980,
         "is_watchlist": false
@@ -511,7 +477,7 @@ window.theBriefEarnings = {
       {
         "ticker": "WS",
         "date": "2027-01-06",
-        "hour": "",
+        "hour": "amc",
         "eps_estimate": 1.0197,
         "revenue_estimate": 3030414500,
         "is_watchlist": false
@@ -1076,6 +1042,88 @@ window.theBriefEarnings = {
         "hour": "",
         "eps_estimate": 0.8084,
         "revenue_estimate": 196546350,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-14": [
+      {
+        "ticker": "C",
+        "date": "2027-01-14",
+        "hour": "amc",
+        "eps_estimate": 2.303,
+        "revenue_estimate": 22745691664,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CCBC",
+        "date": "2027-01-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "EDUC",
+        "date": "2027-01-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "FBSI",
+        "date": "2027-01-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "HIFS",
+        "date": "2027-01-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "JPM",
+        "date": "2027-01-14",
+        "hour": "amc",
+        "eps_estimate": 5.8682,
+        "revenue_estimate": 51733952269,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "MS",
+        "date": "2027-01-14",
+        "hour": "bmo",
+        "eps_estimate": 2.9263,
+        "revenue_estimate": 20692325316,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "SBI",
+        "date": "2027-01-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "UNTN",
+        "date": "2027-01-14",
+        "hour": "",
+        "eps_estimate": null,
+        "revenue_estimate": null,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "WFC",
+        "date": "2027-01-14",
+        "hour": "amc",
+        "eps_estimate": 1.8734,
+        "revenue_estimate": 22585022716,
         "is_watchlist": false
       }
     ]
