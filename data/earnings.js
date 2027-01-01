@@ -1,32 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2026-12-31T19:16:29+00:00",
+  "generated_at": "2027-01-01T00:05:29+00:00",
   "by_date": {
-    "2026-12-31": [
-      {
-        "ticker": "BRW",
-        "date": "2026-12-31",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "OWPC",
-        "date": "2026-12-31",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      },
-      {
-        "ticker": "SABA",
-        "date": "2026-12-31",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2027-01-01": [
       {
         "ticker": "NBH",
@@ -519,7 +493,7 @@ window.theBriefEarnings = {
       {
         "ticker": "HELE",
         "date": "2027-01-07",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 2.295,
         "revenue_estimate": 511039890,
         "is_watchlist": false
@@ -535,7 +509,7 @@ window.theBriefEarnings = {
       {
         "ticker": "LW",
         "date": "2027-01-07",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.8926,
         "revenue_estimate": 1693566262,
         "is_watchlist": false
@@ -551,7 +525,7 @@ window.theBriefEarnings = {
       {
         "ticker": "SMPL",
         "date": "2027-01-07",
-        "hour": "",
+        "hour": "bmo",
         "eps_estimate": 0.2863,
         "revenue_estimate": 276215918,
         "is_watchlist": false
@@ -1124,6 +1098,48 @@ window.theBriefEarnings = {
         "hour": "amc",
         "eps_estimate": 1.8734,
         "revenue_estimate": 22585022716,
+        "is_watchlist": false
+      }
+    ],
+    "2027-01-15": [
+      {
+        "ticker": "BAC",
+        "date": "2027-01-15",
+        "hour": "bmo",
+        "eps_estimate": 1.0998,
+        "revenue_estimate": 30647784581,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "BOKF",
+        "date": "2027-01-15",
+        "hour": "bmo",
+        "eps_estimate": 2.6274,
+        "revenue_estimate": 589185088,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "CFG",
+        "date": "2027-01-15",
+        "hour": "bmo",
+        "eps_estimate": 1.4956,
+        "revenue_estimate": 2420273675,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "STT",
+        "date": "2027-01-15",
+        "hour": "amc",
+        "eps_estimate": 3.6508,
+        "revenue_estimate": 4105584077,
+        "is_watchlist": false
+      },
+      {
+        "ticker": "USB",
+        "date": "2027-01-15",
+        "hour": "amc",
+        "eps_estimate": 1.4205,
+        "revenue_estimate": 8144474087,
         "is_watchlist": false
       }
     ]
