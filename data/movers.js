@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2027-01-01T06:55:04.458063+00:00",
+  "generated_at": "2027-01-01T15:38:23.901344+00:00",
   "gainers": [
     {
       "ticker": "TTD",
@@ -11,7 +11,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Russell 1,000's Biggest Winners And Losers Of 2026\""
+      "move_reason": "News: \"AppLovin Is Down 29% From Its 52-Week High. What Will It Take to Get Back to $690?\""
     },
     {
       "ticker": "OXY",
@@ -35,7 +35,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Lower in Late Afternoon Trading\""
+      "move_reason": "News: \"Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?\""
     }
   ],
   "losers": [
@@ -49,7 +49,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump\""
+      "move_reason": "News: \"Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?\""
     },
     {
       "ticker": "NBIS",
@@ -85,7 +85,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's Why GE Vernova (GEV) Fell More Than Broader Market\""
+      "move_reason": "News: \"Where Does Your Electric Bill Go?\""
     },
     {
       "ticker": "PLTR",
@@ -109,7 +109,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Russell 1,000's Biggest Winners And Losers Of 2026\""
+      "move_reason": "News: \"AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much\""
     },
     {
       "ticker": "NVDA",
@@ -121,7 +121,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?\""
+      "move_reason": "News: \"Nvidia Or Anthropic? Being Right Can Still Cost You\""
     },
     {
       "ticker": "PWR",
@@ -133,7 +133,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Quanta Services' $63.7 Billion Backlog, Explained\""
+      "move_reason": "News: \"Bull of the Day: Quanta Services (PWR)\""
     },
     {
       "ticker": "XLI",
@@ -202,7 +202,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Where's Santa? Why Stocks Stumbled To End 2026 And What's Next In 2027\""
+      "move_reason": "News: \"My Top Three Software Stocks In 2027\""
     },
     {
       "ticker": "OSCR",
@@ -214,7 +214,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's Why Oscar Health, Inc. (OSCR) Fell More Than Broader Market\""
+      "move_reason": "News: \"Oscar Health, Inc. (OSCR) Dips More Than Broader Market: What You Should Know\""
     }
   ],
   "watchlist": [
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Russell 1,000's Biggest Winners And Losers Of 2026\""
+      "move_reason": "News: \"AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much\""
     },
     {
       "ticker": "APA",
@@ -252,7 +252,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump\""
+      "move_reason": "News: \"Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?\""
     },
     {
       "ticker": "DG",
@@ -276,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's Why GE Vernova (GEV) Fell More Than Broader Market\""
+      "move_reason": "News: \"Where Does Your Electric Bill Go?\""
     },
     {
       "ticker": "IWM",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Where's Santa? Why Stocks Stumbled To End 2026 And What's Next In 2027\""
+      "move_reason": "News: \"My Top Three Software Stocks In 2027\""
     },
     {
       "ticker": "NBIS",
@@ -312,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?\""
+      "move_reason": "News: \"Nvidia Or Anthropic? Being Right Can Still Cost You\""
     },
     {
       "ticker": "OSCR",
@@ -324,7 +324,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Here's Why Oscar Health, Inc. (OSCR) Fell More Than Broader Market\""
+      "move_reason": "News: \"Oscar Health, Inc. (OSCR) Dips More Than Broader Market: What You Should Know\""
     },
     {
       "ticker": "OXY",
@@ -348,7 +348,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Quanta Services' $63.7 Billion Backlog, Explained\""
+      "move_reason": "News: \"Bull of the Day: Quanta Services (PWR)\""
     },
     {
       "ticker": "TPL",
@@ -372,7 +372,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"The Russell 1,000's Biggest Winners And Losers Of 2026\""
+      "move_reason": "News: \"AppLovin Is Down 29% From Its 52-Week High. What Will It Take to Get Back to $690?\""
     },
     {
       "ticker": "XLE",
@@ -384,7 +384,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": true,
       "market_state": null,
-      "move_reason": "News: \"Sector Update: Energy Stocks Lower in Late Afternoon Trading\""
+      "move_reason": "News: \"Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?\""
     }
   ],
   "indices": [
