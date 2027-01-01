@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2027-01-01T15:38:23.901344+00:00",
+  "generated_at": "2027-01-01T19:15:35.020497+00:00",
   "gainers": [
     {
       "ticker": "TTD",
@@ -61,7 +61,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?\""
+      "move_reason": "News: \"\u201cBig Short\u201d Steve Eisman Warned CoreWeave Could Go Bankrupt\u2014Brad Gerstner Just Called It \u201c...\""
     },
     {
       "ticker": "TPL",
@@ -85,7 +85,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Where Does Your Electric Bill Go?\""
+      "move_reason": "News: \"\u201cSingle Best Long Idea\u201d for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?\""
     },
     {
       "ticker": "PLTR",
@@ -109,7 +109,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much\""
+      "move_reason": "News: \"AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does Th...\""
     },
     {
       "ticker": "NVDA",
@@ -121,7 +121,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Or Anthropic? Being Right Can Still Cost You\""
+      "move_reason": "News: \"Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still...\""
     },
     {
       "ticker": "PWR",
@@ -133,7 +133,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bull of the Day: Quanta Services (PWR)\""
+      "move_reason": "News: \"This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year\""
     },
     {
       "ticker": "XLI",
@@ -202,7 +202,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"My Top Three Software Stocks In 2027\""
+      "move_reason": "News: \"Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks\""
     },
     {
       "ticker": "OSCR",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much\""
+      "move_reason": "News: \"AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does Th...\""
     },
     {
       "ticker": "APA",
@@ -276,7 +276,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Where Does Your Electric Bill Go?\""
+      "move_reason": "News: \"\u201cSingle Best Long Idea\u201d for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?\""
     },
     {
       "ticker": "IWM",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"My Top Three Software Stocks In 2027\""
+      "move_reason": "News: \"Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks\""
     },
     {
       "ticker": "NBIS",
@@ -300,7 +300,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?\""
+      "move_reason": "News: \"\u201cBig Short\u201d Steve Eisman Warned CoreWeave Could Go Bankrupt\u2014Brad Gerstner Just Called It \u201c...\""
     },
     {
       "ticker": "NVDA",
@@ -312,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Nvidia Or Anthropic? Being Right Can Still Cost You\""
+      "move_reason": "News: \"Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still...\""
     },
     {
       "ticker": "OSCR",
@@ -348,7 +348,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Bull of the Day: Quanta Services (PWR)\""
+      "move_reason": "News: \"This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year\""
     },
     {
       "ticker": "TPL",
@@ -415,16 +415,6 @@ window.theBriefMovers = {
       "price": 662.52,
       "change_pct": -1.06,
       "volume_ratio": 1.26,
-      "is_watchlist": false,
-      "is_index": true,
-      "is_sector": false
-    },
-    {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "price": 723.41,
-      "change_pct": -0.85,
-      "volume_ratio": 1.52,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false
