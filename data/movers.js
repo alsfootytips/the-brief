@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2027-01-01T19:15:35.020497+00:00",
+  "generated_at": "2027-01-01T21:50:25.167886+00:00",
   "gainers": [
     {
       "ticker": "TTD",
@@ -121,7 +121,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still...\""
+      "move_reason": "News: \"2 Quantum Computing Stocks That Could Help Make You a Fortune\""
     },
     {
       "ticker": "PWR",
@@ -312,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still...\""
+      "move_reason": "News: \"2 Quantum Computing Stocks That Could Help Make You a Fortune\""
     },
     {
       "ticker": "OSCR",
@@ -415,6 +415,16 @@ window.theBriefMovers = {
       "price": 662.52,
       "change_pct": -1.06,
       "volume_ratio": 1.26,
+      "is_watchlist": false,
+      "is_index": true,
+      "is_sector": false
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "price": 723.41,
+      "change_pct": -0.85,
+      "volume_ratio": 1.52,
       "is_watchlist": false,
       "is_index": true,
       "is_sector": false

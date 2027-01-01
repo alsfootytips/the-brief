@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2027-01-01T19:15:35.180456+00:00",
+  "generated_at": "2027-01-01T21:50:25.172125+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -3.4,
       "price": 85.2,
       "is_watchlist": true,
-      "timestamp": "2027-01-01T19:15:35.022286+00:00",
+      "timestamp": "2027-01-01T21:50:25.169659+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,10 +20,119 @@ window.theBriefLive = {
       "change_pct": -4.83,
       "price": 51.22,
       "is_watchlist": true,
-      "timestamp": "2027-01-01T19:15:35.022270+00:00",
+      "timestamp": "2027-01-01T21:50:25.169644+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "source": "CNBC Top",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "is_watchlist": false,
+      "timestamp": "2027-01-01T21:01:48+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "is_watchlist": false,
+      "timestamp": "2027-01-01T20:58:33+00:00",
+      "relevance_score": 3.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "is_watchlist": false,
+      "timestamp": "2027-01-01T20:42:21+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "is_watchlist": false,
+      "timestamp": "2027-01-01T20:30:00+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "mover_statement",
+      "movers": [
+        "Trump",
+        "Iran"
+      ],
+      "ticker": null,
+      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "is_watchlist": true,
+      "timestamp": "2027-01-01T19:55:02+00:00",
+      "relevance_score": 8.0,
+      "relevance_tier": "high",
+      "relevance_label": "Market Mover"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=20a401fc13737268e2e133ffa2efa3248c81deae16025f3e8cf94ad57232581d",
+      "is_watchlist": true,
+      "timestamp": "2027-01-01T19:50:02+00:00",
+      "relevance_score": 3.5,
+      "relevance_tier": "medium",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333",
+      "is_watchlist": true,
+      "timestamp": "2027-01-01T19:15:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+      "source": "Investing.com News",
+      "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+      "is_watchlist": false,
+      "timestamp": "2027-01-01T19:11:44+00:00",
+      "relevance_score": 1.5,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": "NVDA",
+      "headline": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1b368a408847f5d245c614c8728b54eabcced78177ba2b4685e4a3acd2cbbf92",
+      "is_watchlist": true,
+      "timestamp": "2027-01-01T19:05:01+00:00",
+      "relevance_score": 2.0,
+      "relevance_tier": "low",
+      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -72,17 +181,6 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-      "is_watchlist": false,
-      "timestamp": "2027-01-01T18:04:00+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
       "source": "MarketWatch",
       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
@@ -104,18 +202,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": "NVDA",
-      "headline": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still Buying",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=39b1ebebfea240c6d1a14edfeaca811f10d914accae516d1b6ef827efc165892",
-      "is_watchlist": true,
-      "timestamp": "2027-01-01T17:45:43+00:00",
-      "relevance_score": 2.0,
-      "relevance_tier": "low",
-      "relevance_label": "Watchlist"
-    },
-    {
-      "type": "news",
       "ticker": null,
       "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "source": "MarketWatch",
@@ -124,18 +210,6 @@ window.theBriefLive = {
       "timestamp": "2027-01-01T17:45:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "Trump\u2019s Best Big Stock Buy of 2026 Nearly Tripled",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2cad23d24d44f1a7959769f037b88b1236986500c59f4e455f7a62e289248209",
-      "is_watchlist": true,
-      "timestamp": "2027-01-01T17:43:49+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -169,18 +243,6 @@ window.theBriefLive = {
       "timestamp": "2027-01-01T17:22:00+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": "NVDA",
-      "headline": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=94fbc8846b3094e54bdc523ee94f92dc42b7039be2ed621445a549c013d9dd15",
-      "is_watchlist": true,
-      "timestamp": "2027-01-01T17:20:02+00:00",
-      "relevance_score": 3.5,
-      "relevance_tier": "medium",
-      "relevance_label": "Watchlist"
     },
     {
       "type": "news",
@@ -324,6 +386,18 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
+      "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+      "is_watchlist": false,
+      "timestamp": "2027-01-01T15:39:31+00:00",
+      "relevance_score": 4.0,
+      "relevance_tier": "medium",
+      "relevance_label": "Macro"
+    },
+    {
+      "type": "news",
+      "ticker": null,
       "headline": "Aberdeen International appoints new CFO",
       "source": "Seeking Alpha Market",
       "url": "https://seekingalpha.com/news/4687954-aberdeen-international-appoints-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -359,34 +433,12 @@ window.theBriefLive = {
     {
       "type": "news",
       "ticker": null,
-      "headline": "Nvidia sale by Cleo Fields tops reported stock transactions",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
-      "is_watchlist": false,
-      "timestamp": "2027-01-01T15:07:34+00:00",
-      "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
       "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
       "is_watchlist": false,
       "timestamp": "2027-01-01T15:05:15+00:00",
       "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "source": "Investing.com News",
-      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-      "is_watchlist": false,
-      "timestamp": "2027-01-01T14:36:31+00:00",
-      "relevance_score": 1.5,
       "relevance_tier": "low"
     },
     {
@@ -527,17 +579,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2027-01-01T11:37:33+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "XLE",
       "headline": "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?",
       "source": "Yahoo",
@@ -557,28 +598,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2027-01-01T10:43:50+00:00",
       "relevance_score": 0.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2027-01-01T10:28:34+00:00",
-      "relevance_score": 2.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-      "is_watchlist": false,
-      "timestamp": "2027-01-01T10:05:23+00:00",
-      "relevance_score": 1.0,
       "relevance_tier": "low"
     },
     {
@@ -856,17 +875,6 @@ window.theBriefLive = {
     },
     {
       "type": "news",
-      "ticker": null,
-      "headline": "Energy investing outlook for 2027: Four themes to watch",
-      "source": "CNBC Top",
-      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "is_watchlist": false,
-      "timestamp": "2026-12-31T17:02:05+00:00",
-      "relevance_score": 1.0,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
       "ticker": "NBIS",
       "headline": "Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?",
       "source": "Yahoo",
@@ -956,6 +964,17 @@ window.theBriefLive = {
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "is_watchlist": false,
       "timestamp": "2026-12-31T12:06:55+00:00",
+      "relevance_score": 0.0,
+      "relevance_tier": "low"
+    },
+    {
+      "type": "news",
+      "ticker": null,
+      "headline": "Honoring the team behind NPR's Morning Edition in 2026",
+      "source": "NPR Business",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
+      "is_watchlist": false,
+      "timestamp": "2026-12-31T09:47:56+00:00",
       "relevance_score": 0.0,
       "relevance_tier": "low"
     },
@@ -1131,17 +1150,6 @@ window.theBriefLive = {
       "is_watchlist": false,
       "timestamp": "2026-12-29T10:00:00+00:00",
       "relevance_score": 1.5,
-      "relevance_tier": "low"
-    },
-    {
-      "type": "news",
-      "ticker": null,
-      "headline": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "source": "NPR Business",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "is_watchlist": false,
-      "timestamp": "2026-12-29T10:00:00+00:00",
-      "relevance_score": 0.0,
       "relevance_tier": "low"
     },
     {
