@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2027-01-01T21:50:25.167886+00:00",
+  "generated_at": "2027-01-02T02:21:24.512060+00:00",
   "gainers": [
     {
       "ticker": "TTD",
@@ -49,7 +49,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?\""
+      "move_reason": "News: \"Applied Digital Is Down 23% in a Month. What Will It Take to Get APLD Stock Back to $13?\""
     },
     {
       "ticker": "NBIS",
@@ -109,19 +109,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does Th...\""
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.45,
-      "change_pct": -1.62,
-      "volume_ratio": 1.02,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"2 Quantum Computing Stocks That Could Help Make You a Fortune\""
+      "move_reason": "News: \"AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became\""
     },
     {
       "ticker": "PWR",
@@ -215,6 +203,17 @@ window.theBriefMovers = {
       "is_sector": false,
       "market_state": null,
       "move_reason": "News: \"Oscar Health, Inc. (OSCR) Dips More Than Broader Market: What You Should Know\""
+    },
+    {
+      "ticker": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "price": 662.52,
+      "change_pct": -1.06,
+      "volume_ratio": 1.26,
+      "is_watchlist": false,
+      "is_index": true,
+      "is_sector": false,
+      "move_reason": ""
     }
   ],
   "watchlist": [
@@ -228,7 +227,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does Th...\""
+      "move_reason": "News: \"AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became\""
     },
     {
       "ticker": "APA",
@@ -252,7 +251,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?\""
+      "move_reason": "News: \"Applied Digital Is Down 23% in a Month. What Will It Take to Get APLD Stock Back to $13?\""
     },
     {
       "ticker": "DG",
@@ -301,18 +300,6 @@ window.theBriefMovers = {
       "is_sector": false,
       "market_state": null,
       "move_reason": "News: \"\u201cBig Short\u201d Steve Eisman Warned CoreWeave Could Go Bankrupt\u2014Brad Gerstner Just Called It \u201c...\""
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.45,
-      "change_pct": -1.62,
-      "volume_ratio": 1.02,
-      "is_watchlist": true,
-      "is_index": false,
-      "is_sector": false,
-      "market_state": null,
-      "move_reason": "News: \"2 Quantum Computing Stocks That Could Help Make You a Fortune\""
     },
     {
       "ticker": "OSCR",
@@ -544,36 +531,6 @@ window.theBriefMovers = {
     }
   ],
   "watchlist_radar": [
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.45,
-      "change_pct": -1.62,
-      "score": 5.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "10 insider sells vs 0 buys (last 90 days)",
-        "Forward P/E 8.1 (cheap on absolute basis)",
-        "Down -41.5% over 3 months \u2014 deep drawdown",
-        "-43.5% from 52-week high"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "10 insider sells vs 0 buys (last 90 days)",
-        "Forward P/E 8.1 (cheap on absolute basis)",
-        "Down -41.5% over 3 months \u2014 deep drawdown",
-        "-43.5% from 52-week high"
-      ],
-      "tags": [
-        "news-flow",
-        "insider-selling",
-        "cheap",
-        "drawdown",
-        "off-highs"
-      ],
-      "narrative": "<strong>NVDA</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
-      "sector_etf": "XLK"
-    },
     {
       "ticker": "CRWV",
       "name": "CoreWeave",

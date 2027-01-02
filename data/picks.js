@@ -1,5 +1,5 @@
 window.theBriefPicks = {
-  "generated_at": "2027-01-01T21:50:25.355380+00:00",
+  "generated_at": "2027-01-02T02:21:25.172211+00:00",
   "picks": [
     {
       "id": "2026-05-12-OSCR",
@@ -511,7 +511,7 @@ window.theBriefPicks = {
       "change_pct_today": -1.81,
       "name": "GE Vernova",
       "news_count": 3,
-      "days_elapsed": 233,
+      "days_elapsed": 234,
       "days_remaining": null
     },
     {
@@ -544,7 +544,7 @@ window.theBriefPicks = {
       "change_pct_today": -1.6,
       "name": "Quanta Services",
       "news_count": 3,
-      "days_elapsed": 233,
+      "days_elapsed": 234,
       "days_remaining": null
     },
     {
@@ -577,7 +577,7 @@ window.theBriefPicks = {
       "change_pct_today": -1.76,
       "name": "PLTR",
       "news_count": 0,
-      "days_elapsed": 233,
+      "days_elapsed": 234,
       "days_remaining": null
     },
     {
@@ -604,9 +604,9 @@ window.theBriefPicks = {
       "horizon_label": "Short-term",
       "direction": "long",
       "pick_type": "tactical",
-      "current_price": 134.45,
-      "current_pct": -40.33,
-      "change_pct_today": -1.62,
+      "current_price": 227.29,
+      "current_pct": 0.87,
+      "change_pct_today": 2.26,
       "name": "NVIDIA",
       "news_count": 3,
       "days_elapsed": 14,

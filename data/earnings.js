@@ -1,16 +1,6 @@
 window.theBriefEarnings = {
-  "generated_at": "2027-01-01T21:50:25+00:00",
+  "generated_at": "2027-01-02T02:21:24+00:00",
   "by_date": {
-    "2027-01-01": [
-      {
-        "ticker": "NBH",
-        "date": "2027-01-01",
-        "hour": "",
-        "eps_estimate": null,
-        "revenue_estimate": null,
-        "is_watchlist": false
-      }
-    ],
     "2027-01-04": [
       {
         "ticker": "AMPG",
