@@ -1,5 +1,5 @@
 window.theBriefLive = {
-  "generated_at": "2027-01-02T02:21:24.667080+00:00",
+  "generated_at": "2027-01-02T02:27:03.725601+00:00",
   "events": [
     {
       "type": "mover",
@@ -8,7 +8,7 @@ window.theBriefLive = {
       "change_pct": -3.4,
       "price": 85.2,
       "is_watchlist": true,
-      "timestamp": "2027-01-02T02:21:24.513096+00:00",
+      "timestamp": "2027-01-02T02:27:03.723692+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"
@@ -20,7 +20,7 @@ window.theBriefLive = {
       "change_pct": -4.83,
       "price": 51.22,
       "is_watchlist": true,
-      "timestamp": "2027-01-02T02:21:24.513086+00:00",
+      "timestamp": "2027-01-02T02:27:03.723680+00:00",
       "relevance_score": 4.5,
       "relevance_tier": "medium",
       "relevance_label": "Big Move"

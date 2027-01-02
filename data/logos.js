@@ -1,5 +1,5 @@
 window.theBriefLogos = {
-  "generated_at": "2027-01-02T02:21:24+00:00",
+  "generated_at": "2027-01-02T02:27:03+00:00",
   "logos": {
     "AMD": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMD.png",
     "APA": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/APA.png",
