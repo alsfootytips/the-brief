@@ -1,5 +1,5 @@
 window.theBriefMovers = {
-  "generated_at": "2027-01-02T02:27:03.722526+00:00",
+  "generated_at": "2027-01-02T09:29:35.458961+00:00",
   "gainers": [
     {
       "ticker": "TTD",
@@ -109,7 +109,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became\""
+      "move_reason": "News: \"Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?\""
     },
     {
       "ticker": "NVDA",
@@ -121,7 +121,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Th...\""
+      "move_reason": "News: \"Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?\""
     },
     {
       "ticker": "PWR",
@@ -202,7 +202,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks\""
+      "move_reason": "News: \"Expensive, Euphoric, And Fragile: What 101 Years Of Stocks And Bonds Say About 2027\""
     },
     {
       "ticker": "OSCR",
@@ -228,7 +228,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became\""
+      "move_reason": "News: \"Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?\""
     },
     {
       "ticker": "APA",
@@ -288,7 +288,7 @@ window.theBriefMovers = {
       "is_index": true,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks\""
+      "move_reason": "News: \"Expensive, Euphoric, And Fragile: What 101 Years Of Stocks And Bonds Say About 2027\""
     },
     {
       "ticker": "NBIS",
@@ -312,7 +312,7 @@ window.theBriefMovers = {
       "is_index": false,
       "is_sector": false,
       "market_state": null,
-      "move_reason": "News: \"Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Th...\""
+      "move_reason": "News: \"Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?\""
     },
     {
       "ticker": "OSCR",
@@ -503,16 +503,6 @@ window.theBriefMovers = {
       "is_sector": true
     },
     {
-      "ticker": "XLF",
-      "name": "Financial Select Sector",
-      "price": 54.9,
-      "change_pct": -0.96,
-      "volume_ratio": 1.45,
-      "is_watchlist": false,
-      "is_index": false,
-      "is_sector": true
-    },
-    {
       "ticker": "XLRE",
       "name": "Real Estate Select Sector",
       "price": 43.7,
@@ -544,6 +534,36 @@ window.theBriefMovers = {
     }
   ],
   "watchlist_radar": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "price": 134.45,
+      "change_pct": -1.62,
+      "score": 5.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Forward P/E 8.1 (cheap on absolute basis)",
+        "Down -41.5% over 3 months \u2014 deep drawdown",
+        "-43.5% from 52-week high"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider sells vs 0 buys (last 90 days)",
+        "Forward P/E 8.1 (cheap on absolute basis)",
+        "Down -41.5% over 3 months \u2014 deep drawdown",
+        "-43.5% from 52-week high"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-selling",
+        "cheap",
+        "drawdown",
+        "off-highs"
+      ],
+      "narrative": "<strong>NVDA</strong> has been beaten down hard and now trades at a low valuation \u2014 value setup.",
+      "sector_etf": "XLK"
+    },
     {
       "ticker": "CRWV",
       "name": "CoreWeave",
@@ -599,31 +619,79 @@ window.theBriefMovers = {
       "sector_etf": "XLK"
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.45,
-      "change_pct": -1.62,
+      "ticker": "TTD",
+      "name": "The Trade Desk",
+      "price": 14.52,
+      "change_pct": 2.06,
       "score": 4.5,
       "signals": [
         "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
-        "Down -41.5% over 3 months \u2014 deep drawdown",
-        "-43.5% from 52-week high"
+        "Forward P/E 12.2 (cheap on absolute basis)",
+        "-63.8% from 52-week high"
       ],
       "reasons": [
         "3 news items in the last 3 days",
         "10 insider sells vs 0 buys (last 90 days)",
-        "Down -41.5% over 3 months \u2014 deep drawdown",
-        "-43.5% from 52-week high"
+        "Forward P/E 12.2 (cheap on absolute basis)",
+        "-63.8% from 52-week high"
       ],
       "tags": [
         "news-flow",
         "insider-selling",
-        "drawdown",
+        "cheap",
         "off-highs"
       ],
-      "narrative": "<strong>NVDA</strong> is accumulating signals worth tracking.",
+      "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLK"
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Corp",
+      "price": 42.6,
+      "change_pct": -0.81,
+      "score": 4.5,
+      "signals": [
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.5 (cheap on absolute basis)"
+      ],
+      "reasons": [
+        "3 news items in the last 3 days",
+        "10 insider buys vs 0 sells (last 90 days)",
+        "Forward P/E 7.5 (cheap on absolute basis)"
+      ],
+      "tags": [
+        "news-flow",
+        "insider-buying",
+        "cheap"
+      ],
+      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
+    },
+    {
+      "ticker": "TPL",
+      "name": "Texas Pacific Land",
+      "price": 275.0,
+      "change_pct": -1.99,
+      "score": 4.0,
+      "signals": [
+        "9 insider buys vs 1 sells (last 90 days)",
+        "Forward P/E 3.8 (cheap on absolute basis)",
+        "-48.8% from 52-week high"
+      ],
+      "reasons": [
+        "9 insider buys vs 1 sells (last 90 days)",
+        "Forward P/E 3.8 (cheap on absolute basis)",
+        "-48.8% from 52-week high"
+      ],
+      "tags": [
+        "insider-buying",
+        "cheap",
+        "off-highs"
+      ],
+      "narrative": "<strong>TPL</strong> has notable insider conviction in the last 90 days.",
+      "sector_etf": "XLE"
     },
     {
       "ticker": "DG",
@@ -648,72 +716,6 @@ window.theBriefMovers = {
       ],
       "narrative": "<strong>DG</strong> is accumulating signals worth tracking.",
       "sector_etf": "XLP"
-    },
-    {
-      "ticker": "TTD",
-      "name": "The Trade Desk",
-      "price": 14.52,
-      "change_pct": 2.06,
-      "score": 3.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "10 insider sells vs 0 buys (last 90 days)",
-        "-63.8% from 52-week high"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "10 insider sells vs 0 buys (last 90 days)",
-        "-63.8% from 52-week high"
-      ],
-      "tags": [
-        "news-flow",
-        "insider-selling",
-        "off-highs"
-      ],
-      "narrative": "<strong>TTD</strong> is accumulating signals worth tracking.",
-      "sector_etf": "XLK"
-    },
-    {
-      "ticker": "APA",
-      "name": "APA Corp",
-      "price": 42.6,
-      "change_pct": -0.81,
-      "score": 3.5,
-      "signals": [
-        "3 news items in the last 3 days",
-        "10 insider buys vs 0 sells (last 90 days)"
-      ],
-      "reasons": [
-        "3 news items in the last 3 days",
-        "10 insider buys vs 0 sells (last 90 days)"
-      ],
-      "tags": [
-        "news-flow",
-        "insider-buying"
-      ],
-      "narrative": "<strong>APA</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLE"
-    },
-    {
-      "ticker": "TPL",
-      "name": "Texas Pacific Land",
-      "price": 275.0,
-      "change_pct": -1.99,
-      "score": 3.0,
-      "signals": [
-        "9 insider buys vs 1 sells (last 90 days)",
-        "-48.8% from 52-week high"
-      ],
-      "reasons": [
-        "9 insider buys vs 1 sells (last 90 days)",
-        "-48.8% from 52-week high"
-      ],
-      "tags": [
-        "insider-buying",
-        "off-highs"
-      ],
-      "narrative": "<strong>TPL</strong> has notable insider conviction in the last 90 days.",
-      "sector_etf": "XLE"
     }
   ],
   "sectors_radar": [
@@ -745,13 +747,6 @@ window.theBriefMovers = {
       "name": "Real Estate Select Sector",
       "change_pct": -1.33,
       "price": 43.7,
-      "watchlist_members": []
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financial Select Sector",
-      "change_pct": -0.96,
-      "price": 54.9,
       "watchlist_members": []
     },
     {
